@@ -1,0 +1,542 @@
+{
+  "decomp": {
+    "name": "DECOMP\u2122",
+    "category": "specialty",
+    "crops": [
+      "all"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "12.8 oz/A"
+    ],
+    "analysis": ""
+  },
+  "driftlock": {
+    "name": "A LeafBond Drift Mitigation Agent",
+    "category": "adjuvant",
+    "crops": [
+      "all"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [],
+    "analysis": ""
+  },
+  "elevate-complete": {
+    "name": "ELEVATE\u2122 COMPLETE",
+    "category": "foliar",
+    "crops": [
+      "corn",
+      "soybeans",
+      "cotton"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "1 gal/A",
+      "12-16 oz/A"
+    ],
+    "analysis": "5-1-6-1.5S-.025B-.05Cu-.25Mn-.25Zn"
+  },
+  "elevate": {
+    "name": "ELEVATE\u2122",
+    "category": "foliar",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat",
+      "alfalfa",
+      "cotton"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "12-16 oz/A",
+      "1 qt/A"
+    ],
+    "analysis": "4-2-12-3S-.5Zn-.5Mn-.05B-.1 Cu"
+  },
+  "energiz-bolt": {
+    "name": "ENERGIZ\u2122 BOLT",
+    "category": "in-furrow-starter",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "in-furrow",
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "3-5 Gal/A"
+    ],
+    "analysis": "8-19-3-1S-.2Zn"
+  },
+  "energiz-spark": {
+    "name": "ENERGIZ SPARK\u00ae",
+    "category": "in-furrow-starter",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "in-furrow",
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "3-5 Gal/A",
+      "1 pt/A",
+      "4 oz/A"
+    ],
+    "analysis": "8-19-3-1 S-.2Zn"
+  },
+  "grainfiller": {
+    "name": "GRAINFILLER\u00ae",
+    "category": "foliar",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "2 qt/A"
+    ],
+    "analysis": ""
+  },
+  "headfiller": {
+    "name": "HEADFILLER\u2122",
+    "category": "foliar",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [],
+    "analysis": "2-1-16-45S-.025B-.05Cu-.25Mn-.25Zn"
+  },
+  "humibond": {
+    "name": "HUMIBOND\u2122",
+    "category": "specialty",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "in-furrow",
+      "2x2",
+      "sidedress",
+      "foliar",
+      "y-drop",
+      "dry-blend"
+    ],
+    "rates": [
+      "1 pt/A",
+      "1 qt/A"
+    ],
+    "analysis": "0-0-0"
+  },
+  "jumpstart-sb": {
+    "name": "JUMPSTART\u2122 SB",
+    "category": "in-furrow-starter",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "in-furrow",
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "12.8 oz/A"
+    ],
+    "analysis": "0-0-0"
+  },
+  "kernelfiller-complete": {
+    "name": "KERNELFILLER\u2122 COMPLETE",
+    "category": "foliar",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "1 gal/A"
+    ],
+    "analysis": "2-0-0-.88S-.068-.75Mn-.75Zn"
+  },
+  "kernelfiller": {
+    "name": "KERNELFILLER\u2122",
+    "category": "foliar",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "1 qt/A"
+    ],
+    "analysis": "8-0-0-3S-.25B-3Mn-3Zn"
+  },
+  "kickstart": {
+    "name": "KICKSTART\u2122 PLUS",
+    "category": "starter",
+    "crops": [
+      "corn",
+      "wheat"
+    ],
+    "application_type": [
+      "in-furrow",
+      "2x2",
+      "sidedress",
+      "y-drop",
+      "dry-blend"
+    ],
+    "rates": [
+      "1-3 gal/A",
+      "1-5 gal/A"
+    ],
+    "analysis": "3-12-12-12S"
+  },
+  "leaflock": {
+    "name": "A LeafBond NIS",
+    "category": "adjuvant",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [],
+    "analysis": ""
+  },
+  "nanobond-4z": {
+    "name": "Nanotech additive for better uptake",
+    "category": "nanotech-additive",
+    "crops": [
+      "soybeans"
+    ],
+    "application_type": [
+      "sidedress",
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "4-6 oz/A",
+      "2 oz/A"
+    ],
+    "analysis": ""
+  },
+  "nanobond-b": {
+    "name": "NANOBOND\u2122 B",
+    "category": "nanotech-additive",
+    "crops": [
+      "corn",
+      "soybeans"
+    ],
+    "application_type": [
+      "sidedress",
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "12 oz/A",
+      "1 pt/A",
+      "8 oz/A"
+    ],
+    "analysis": ""
+  },
+  "nanobond-ka": {
+    "name": "NANOBOND\u2122 KA",
+    "category": "nanotech-additive",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat",
+      "alfalfa"
+    ],
+    "application_type": [
+      "in-furrow",
+      "2x2",
+      "sidedress",
+      "foliar",
+      "y-drop",
+      "dry-blend"
+    ],
+    "rates": [
+      "16-32 oz/A",
+      "4 oz/A"
+    ],
+    "analysis": "0-0-25"
+  },
+  "nanobond-mn": {
+    "name": "NANOBOND\u2122 MN",
+    "category": "nanotech-additive",
+    "crops": [
+      "corn",
+      "soybeans"
+    ],
+    "application_type": [
+      "2x2",
+      "sidedress",
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [],
+    "analysis": ""
+  },
+  "nanobond-zn": {
+    "name": "NANOBOND\u2122 ZN",
+    "category": "nanotech-additive",
+    "crops": [
+      "corn",
+      "soybeans"
+    ],
+    "application_type": [
+      "2x2",
+      "sidedress",
+      "foliar",
+      "y-drop",
+      "dry-blend"
+    ],
+    "rates": [
+      "1 qt/A"
+    ],
+    "analysis": ""
+  },
+  "nanophlow": {
+    "name": "NANO PHLOW",
+    "category": "adjuvant",
+    "crops": [
+      "all"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [],
+    "analysis": ""
+  },
+  "nkrease": {
+    "name": "TESTIMONIALS",
+    "category": "sidedress",
+    "crops": [
+      "corn",
+      "wheat"
+    ],
+    "application_type": [
+      "2x2",
+      "sidedress",
+      "y-drop",
+      "dry-blend"
+    ],
+    "rates": [
+      "1-6 gal/A",
+      "4 gal/A",
+      "2 gal/A"
+    ],
+    "analysis": "7-0-6-17S"
+  },
+  "podfiller-complete": {
+    "name": "PODFILLER\u2122 COMPLETE",
+    "category": "foliar",
+    "crops": [
+      "corn",
+      "soybeans",
+      "cotton"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "1 gal/A"
+    ],
+    "analysis": "1.07-0-9.78-3.79S-.1 B-.1 Mn-.19Zn"
+  },
+  "podfiller": {
+    "name": "PODFILLER\u2122",
+    "category": "foliar",
+    "crops": [
+      "corn",
+      "soybeans",
+      "cotton"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "2 qt/A"
+    ],
+    "analysis": "2-0-20-7 .5S-.2B-.2Mn-.2Zn"
+  },
+  "revive": {
+    "name": "REVIVE\u2122",
+    "category": "specialty",
+    "crops": [
+      "corn",
+      "soybeans",
+      "wheat"
+    ],
+    "application_type": [
+      "in-furrow",
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "8-16 oz/A",
+      "4 oz/A"
+    ],
+    "analysis": "3-0-1-1Co-1 Mo"
+  },
+  "sideagvantagemax": {
+    "name": "SIDEAGVANTAGE\u2122 MAX",
+    "category": "sidedress",
+    "crops": [
+      "corn",
+      "wheat"
+    ],
+    "application_type": [
+      "2x2",
+      "sidedress",
+      "y-drop",
+      "dry-blend"
+    ],
+    "rates": [
+      "1-3 gal/A",
+      "1-2 gal/A"
+    ],
+    "analysis": "0-0-16-5S"
+  },
+  "sidemate": {
+    "name": "SIDEMATE\u00ae",
+    "category": "sidedress",
+    "crops": [
+      "corn",
+      "wheat"
+    ],
+    "application_type": [
+      "2x2",
+      "sidedress",
+      "y-drop",
+      "dry-blend"
+    ],
+    "rates": [
+      "1-4 gal/A"
+    ],
+    "analysis": "11-0-0-24S"
+  },
+  "targetlock": {
+    "name": "A LeafBond Aerial Adjuvant System",
+    "category": "adjuvant",
+    "crops": [
+      "all"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "4 oz/A"
+    ],
+    "analysis": ""
+  },
+  "triplebond": {
+    "name": "HOW TO USE IT",
+    "category": "adjuvant",
+    "crops": [
+      "all"
+    ],
+    "application_type": [
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [],
+    "analysis": ""
+  },
+  "vitaliz-gold": {
+    "name": "VITALIZ GOLD\u00ae",
+    "category": "in-furrow-starter",
+    "crops": [
+      "corn"
+    ],
+    "application_type": [
+      "in-furrow",
+      "foliar",
+      "dry-blend"
+    ],
+    "rates": [
+      "3-4 Gal/A"
+    ],
+    "analysis": "8-19-3-1S-.46Zn"
+  },
+  "vitaliz-silver": {
+    "name": "VITALIZ\u2122 SILVER",
+    "category": "in-furrow-starter",
+    "crops": [
+      "corn"
+    ],
+    "application_type": [
+      "in-furrow",
+      "dry-blend"
+    ],
+    "rates": [
+      "3-4 Gal/A"
+    ],
+    "analysis": "8-19-3-1S-.46Zn"
+  },
+  "znb": {
+    "name": "ZNB\u00ae",
+    "category": "sidedress",
+    "crops": [
+      "corn",
+      "wheat"
+    ],
+    "application_type": [
+      "2x2",
+      "sidedress",
+      "y-drop",
+      "dry-blend"
+    ],
+    "rates": [
+      "1-2 qt/A",
+      "1-3 qt/A"
+    ],
+    "analysis": ""
+  }
+}

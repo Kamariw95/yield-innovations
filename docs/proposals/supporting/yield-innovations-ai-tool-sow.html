@@ -1,0 +1,758 @@
+
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <meta charset="utf-8">
+        <title>Statement of Work - Yield Innovations</title>
+        <style>
+        
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    font-size: 11pt;
+    line-height: 1.6;
+    color: #333;
+    max-width: 100%;
+    margin: 0;
+    padding: 0.5in;
+}
+
+/* Cover page styling */
+.cover-page {
+    page-break-after: always;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 1in;
+}
+
+.cover-page .logo {
+    font-size: 28pt;
+    font-weight: 700;
+    color: #666;
+    letter-spacing: 3px;
+    margin-bottom: 2in;
+    text-transform: lowercase;
+}
+
+.cover-page h1 {
+    font-size: 32pt;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 0.3in;
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.cover-page .underline {
+    width: 200px;
+    height: 3px;
+    background: #555;
+    margin: 0 auto 0.5in auto;
+}
+
+.cover-page .client-name {
+    font-size: 18pt;
+    color: #444;
+    margin-top: 0.3in;
+}
+
+/* Headers */
+h1 {
+    font-size: 16pt;
+    font-weight: 700;
+    color: #222;
+    margin-top: 0.4in;
+    margin-bottom: 0.15in;
+    padding-bottom: 0.08in;
+    border-bottom: 2px solid #e0e0e0;
+    page-break-after: avoid;
+}
+
+h2 {
+    font-size: 13pt;
+    font-weight: 600;
+    color: #333;
+    margin-top: 0.25in;
+    margin-bottom: 0.1in;
+    page-break-after: avoid;
+}
+
+h3 {
+    font-size: 11pt;
+    font-weight: 600;
+    color: #444;
+    margin-top: 0.2in;
+    margin-bottom: 0.08in;
+    page-break-after: avoid;
+}
+
+/* Paragraphs */
+p {
+    margin-bottom: 0.12in;
+}
+
+/* Lists */
+ul, ol {
+    margin-left: 0.25in;
+    margin-bottom: 0.12in;
+    padding-left: 0;
+}
+
+li {
+    margin-bottom: 0.06in;
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.15in 0 0.2in 0;
+    font-size: 10pt;
+}
+
+th {
+    font-weight: 600;
+    text-align: left;
+    padding: 0.1in 0.12in;
+    border: 1px solid #ddd;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+td {
+    padding: 0.08in 0.12in;
+    border: 1px solid #ddd;
+    vertical-align: top;
+}
+
+tr:nth-child(even) {
+    background-color: #fafafa;
+}
+
+/* Bold in tables */
+td strong, th strong {
+    font-weight: 600;
+}
+
+/* Horizontal rules */
+hr {
+    border: none;
+    border-top: 1px solid #e0e0e0;
+    margin: 0.25in 0;
+}
+
+/* Strong text */
+strong {
+    font-weight: 600;
+}
+
+/* Project metadata box */
+.metadata {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-left: 4px solid #666;
+    padding: 0.2in;
+    margin: 0.2in 0;
+    border-radius: 0 4px 4px 0;
+}
+
+.metadata p {
+    margin: 0.04in 0;
+    text-align: left;
+}
+
+/* Blockquotes/notes */
+blockquote, .note {
+    border-left: 3px solid #ddd;
+    margin: 0.15in 0;
+    padding-left: 0.15in;
+    color: #666;
+    font-style: italic;
+    font-size: 10pt;
+}
+
+/* Italic text for notes */
+p em, li em {
+    font-style: italic;
+    color: #666;
+}
+
+/* Signature section */
+.signature-section {
+    margin-top: 0.4in;
+    page-break-inside: avoid;
+}
+
+/* Footer note */
+.confidentiality {
+    margin-top: 0.5in;
+    padding-top: 0.15in;
+    border-top: 1px solid #ddd;
+    font-size: 8pt;
+    color: #888;
+    font-style: italic;
+}
+
+/* Page number styling handled by print CSS */
+@media print {
+    body {
+        padding: 0;
+    }
+
+    .cover-page {
+        height: 100vh;
+    }
+
+    h1, h2, h3 {
+        page-break-after: avoid;
+    }
+
+    table, .signature-section {
+        page-break-inside: avoid;
+    }
+}
+
+        </style>
+    </head>
+    <body>
+        
+    <div class="cover-page">
+        <div class="logo">essential</div>
+        <h1>Statement of Work (SOW)</h1>
+        <div class="underline"></div>
+        <div class="client-name">Yield Innovations / Triag Products</div>
+    </div>
+    
+        <div class="metadata">
+<p><strong>Project Title:<strong> AI-Powered Product Recommendation System for Yield Consultants</strong></p>
+<p><strong>Client:<strong> Yield Innovations / Triag Products</strong></p>
+<p><strong>Service Provider:<strong> Build Essential Tech</strong></p>
+<p><strong>Project Start Date:<strong> February 2026</strong></p>
+<p><strong>Estimated Completion Date:<strong> September 1, 2026</strong></p>
+</div>
+<h2>1. Build Essential Tech as IT Solution Partner</h2>
+<p>Build Essential Tech specializes in solving complex business problems through AI-enabled software solutions. With experience serving small to mid-size businesses across various industries, we deliver practical, iterative solutions that grow with your business.</p>
+<h3>Team Overview</h3>
+<ul>
+<li><strong>Project Lead (Kamari Wright):</strong> Full-stack developer with expertise in AI/ML integrations, system architecture, and mobile-first application development. Previously led a 30-person development team.</li>
+</ul>
+<h3>Key Differentiators</h3>
+<ul>
+<li>AI-first approach with practical business applications</li>
+<li>Iterative development methodology - start small, validate, expand</li>
+<li>Experience with agricultural and field-service applications</li>
+<li>Mobile-first design philosophy for field use cases</li>
+</ul>
+<hr />
+<h2>2. Project Background</h2>
+<h3>The Challenge</h3>
+<p>Yield Innovations has grown from 3-4 consultants to 26, with a goal of reaching 100 consultants within five years. Currently, the 3-person sales team plus company president must personally support each consultant in making product recommendations to farmers. This model does not scale.</p>
+<p>Consultants have strong farmer relationships but lack the agronomic expertise to independently recommend the right Yield Innovations products based on:
+- Soil analysis reports
+- Equipment types (in-furrow, 2x2, Y-drop, etc.)
+- Critical nutrient levels
+- Local conditions and disease pressure</p>
+<h3>The Solution</h3>
+<p>An AI-powered recommendation tool that enables consultants to independently generate professional product recommendations during customer meetings, without requiring deep agronomic expertise.</p>
+<hr />
+<h2>3. Scope of Work</h2>
+<table>
+<thead>
+<tr>
+<th>Scope Item</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 0: Infrastructure &amp; Knowledge Base</strong></td>
+<td>Set up cloud-hosted AI model infrastructure. Ingest product guide PDF, YouTube video transcripts (25 already processed), and training materials into knowledge base. Establish secure, consultant-only access.</td>
+</tr>
+<tr>
+<td><strong>Phase 1: Recommendation Engine</strong></td>
+<td>Build mobile-first web application that accepts questionnaire inputs and soil analysis uploads. Generate PDF recommendations with soil test summary and product suggestions with rates/timing.</td>
+</tr>
+<tr>
+<td><strong>Phase 2: Unified Quoting System</strong></td>
+<td>Migrate and absorb McKenna's Replit quoting functionality into unified platform. Single app handles recommendation -&gt; quote flow. Full code ownership, no external dependencies.</td>
+</tr>
+<tr>
+<td><strong>Phase 3: Order Integration</strong></td>
+<td>Integrate with AgVend API to push orders from approved quotes. Complete data flow: Recommendation -&gt; Quote -&gt; Order -&gt; ERP.</td>
+</tr>
+</tbody>
+</table>
+<h3>Phase 1 Detailed Scope (Primary Deliverable for September 1)</h3>
+<p><strong>Inputs:</strong>
+- Soil analysis report upload (PDF parsing with AI vision)
+- Farmer questionnaire:
+  - Equipment type (in-furrow, 2x2x2, Y-drop, wide-drop, sidedress)
+  - Current products used
+  - Soil critical levels
+  - Acreage
+  - Crop type
+  - Budget constraints
+  - Local fertilizer prices
+  - Disease pressure concerns</p>
+<p><strong>Outputs:</strong>
+- Soil Test Summary (justification document)
+- Product Recommendation PDF:
+  - In-furrow products + application rates
+  - 2x2x2 products + rates
+  - Foliar products + timing (V3-V6, fungicide pass)
+  - Nitrogen/sidedress products + timing
+  - Estimated cost per acre
+  - Product explanations aligned with TAPS methodology</p>
+<p><strong>Technical Requirements:</strong>
+- Mobile-first responsive design (phone/tablet optimized)
+- Works on low-bandwidth connections
+- Photo upload capability for paper soil reports
+- Instant or near-instant response time
+- Consultant authentication (white-labeled for Yield Innovations)</p>
+<hr />
+<h2>4. Key Deliverables</h2>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Knowledge Base System</strong></td>
+<td>AI model trained on product guide, 25 video transcripts, and agronomic decision logic extracted from Ryan McAllister and sales team</td>
+</tr>
+<tr>
+<td><strong>Consultant Web Application</strong></td>
+<td>Mobile-first progressive web app for recommendation and quote generation (unified system)</td>
+</tr>
+<tr>
+<td><strong>Soil Report Parser</strong></td>
+<td>AI-powered PDF/image processing to extract soil nutrient data</td>
+</tr>
+<tr>
+<td><strong>Recommendation Engine</strong></td>
+<td>Core AI logic that matches farmer inputs to appropriate products based on TAPS methodology</td>
+</tr>
+<tr>
+<td><strong>Quoting Module</strong></td>
+<td>Integrated quote generation (migrated from Replit app), flows directly from recommendations</td>
+</tr>
+<tr>
+<td><strong>PDF Generator</strong></td>
+<td>Professional recommendation and quote documents matching Yield Innovations branding</td>
+</tr>
+<tr>
+<td><strong>Admin Dashboard</strong></td>
+<td>View consultant usage, recommendation history, quote tracking, and system analytics</td>
+</tr>
+<tr>
+<td><strong>Training Materials</strong></td>
+<td>Documentation and training guide for consultant rollout at September meeting</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>5. Project Timeline</h2>
+<table>
+<thead>
+<tr>
+<th>Task</th>
+<th>Duration</th>
+<th>Feb</th>
+<th>Mar</th>
+<th>Apr</th>
+<th>May</th>
+<th>Jun</th>
+<th>Jul</th>
+<th>Aug</th>
+<th>Sep</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phase 0: Infrastructure Setup</td>
+<td>4 weeks</td>
+<td>XXX</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Knowledge Extraction (Ryan sessions)</td>
+<td>6 weeks</td>
+<td>XX</td>
+<td>XXX</td>
+<td>X</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Phase 1: Core Development</td>
+<td>8 weeks</td>
+<td></td>
+<td></td>
+<td>XXX</td>
+<td>XXX</td>
+<td>XX</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Testing with Legacy Customers</td>
+<td>4 weeks</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>XX</td>
+<td>XX</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Refinement &amp; Training Materials</td>
+<td>4 weeks</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>XX</td>
+<td>XX</td>
+<td></td>
+</tr>
+<tr>
+<td>Beta Testing with Consultants</td>
+<td>4 weeks</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>XX</td>
+<td>XX</td>
+</tr>
+<tr>
+<td>Launch &amp; Training</td>
+<td>1 week</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td>X</td>
+</tr>
+<tr>
+<td><strong>Consultant Rollout Meeting</strong></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td><strong>Sept 2-3</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>Critical Path Dependencies</h3>
+<ol>
+<li><strong>Ryan McAllister availability</strong> - Knowledge extraction sessions are the primary bottleneck</li>
+<li><strong>Sample soil reports</strong> - Need 3-5 diverse examples for testing</li>
+<li><strong>Historical recommendation data</strong> - If available, improves model accuracy</li>
+<li><strong>Product guide PDF</strong> - Required for Phase 0 (received)</li>
+</ol>
+<hr />
+<h2>6. Pricing</h2>
+<h3>Value Context</h3>
+<p>This system enables Yield Innovations to scale from 26 to 100+ consultants without proportionally growing the sales team. Currently, 3-4 sales people are the bottleneck for every consultant recommendation. At $80-100K fully loaded per sales hire, avoiding 2-3 additional hires represents <strong>$160-300K/year in savings</strong> - meaning this tool pays for itself within 3-6 months of deployment.</p>
+<p>Market context: Custom AI recommendation systems range from $75,000-$150,000 at mid-tier agencies, and $150,000-$500,000+ at enterprise agencies. The pricing below reflects independent consultant rates while accounting for the AI complexity, knowledge extraction consulting, and the firm September 1 deadline.</p>
+<hr />
+<h3>Unified System (Recommended)</h3>
+<p>We build recommendation + quoting as one unified system, replacing the existing Replit app. This eliminates integration complexity, gives you full ownership of the codebase, and provides a seamless consultant experience.</p>
+<p><em>Note: Replit apps can be exported via Git/GitHub. We would review McKenna's existing app, extract the quoting logic, and incorporate it into the new system.</em></p>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Description</th>
+<th>Investment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phase 0: Infrastructure &amp; Knowledge Base</td>
+<td>Cloud setup, AI model configuration, product guide ingestion, video transcript processing</td>
+<td>$6,500</td>
+</tr>
+<tr>
+<td>Knowledge Extraction</td>
+<td>Sessions with Ryan/team, decision logic documentation, recommendation rules capture</td>
+<td>$8,000</td>
+</tr>
+<tr>
+<td>Phase 1: Recommendation Engine</td>
+<td>Mobile-first web app, soil report AI parsing, questionnaire system, PDF generation</td>
+<td>$28,000</td>
+</tr>
+<tr>
+<td>Replit Migration &amp; Quoting Module</td>
+<td>Review existing app, extract logic, build unified quoting into system</td>
+<td>$12,000</td>
+</tr>
+<tr>
+<td>Testing &amp; Refinement</td>
+<td>Validation against legacy customers, accuracy tuning, consultant beta testing</td>
+<td>$7,500</td>
+</tr>
+<tr>
+<td>Training &amp; Documentation</td>
+<td>Consultant training materials, admin guides, rollout support</td>
+<td>$4,000</td>
+</tr>
+<tr>
+<td><strong>Phases 0-2 Total</strong></td>
+<td></td>
+<td><strong>$66,000</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+<th>Investment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Phase 3: Order Integration</td>
+<td>AgVend API integration, order flow automation</td>
+<td>$12,000</td>
+</tr>
+<tr>
+<td><strong>Complete System Total</strong></td>
+<td></td>
+<td><strong>$78,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h3>What's Included</h3>
+<p><strong>Technical Deliverables:</strong>
+- Mobile-first progressive web app (works on phones/tablets in the field)
+- AI-powered soil report parsing (PDF upload, image capture)
+- Dynamic questionnaire system
+- Product recommendation engine based on TAPS methodology
+- Professional PDF generation (branded recommendation documents)
+- Integrated quoting module (replaces Replit app)
+- Admin dashboard (usage analytics, recommendation history)
+- AgVend API integration for order submission</p>
+<p><strong>Consulting &amp; Knowledge Work:</strong>
+- Structured sessions with Ryan McAllister to extract decision logic
+- Documentation of recommendation rules and edge cases
+- Validation against historical recommendations
+- Consultant training and rollout support for September meeting</p>
+<h3>Why Unified &gt; Integration</h3>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Unified System</th>
+<th>Integrate with Replit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Long-term maintenance</td>
+<td>Single codebase</td>
+<td>Two systems to maintain</td>
+</tr>
+<tr>
+<td>Consultant experience</td>
+<td>One app, seamless flow</td>
+<td>Switch between apps</td>
+</tr>
+<tr>
+<td>Ownership</td>
+<td>Full control, self-hosted</td>
+<td>Replit dependency</td>
+</tr>
+<tr>
+<td>Future development</td>
+<td>Easy to extend</td>
+<td>Integration overhead</td>
+</tr>
+<tr>
+<td>Ongoing costs</td>
+<td>Just hosting + AI API</td>
+<td>Plus Replit fees</td>
+</tr>
+</tbody>
+</table>
+<h3>Investment Summary</h3>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Amount</th>
+<th>Trigger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Project Kickoff</td>
+<td>$11,700 (15%)</td>
+<td>Contract signed, work begins</td>
+</tr>
+<tr>
+<td>Phase 0 Complete</td>
+<td>$9,750 (12.5%)</td>
+<td>Infrastructure + knowledge extraction complete</td>
+</tr>
+<tr>
+<td>Phase 1 Complete</td>
+<td>$15,600 (20%)</td>
+<td>Recommendation engine delivered &amp; tested</td>
+</tr>
+<tr>
+<td>Phase 2 Complete</td>
+<td>$15,600 (20%)</td>
+<td>Quoting module integrated, beta testing complete</td>
+</tr>
+<tr>
+<td>Launch</td>
+<td>$9,750 (12.5%)</td>
+<td>Training complete, consultants onboarded</td>
+</tr>
+<tr>
+<td>Phase 3 Complete</td>
+<td>$15,600 (20%)</td>
+<td>AgVend integration live, full system operational</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>$78,000</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p><em>Payments due within 30 days of milestone completion. Phase 3 can be scheduled based on AgVend readiness.</em></p>
+<h3>Assumptions</h3>
+<ul>
+<li>Client provides timely access to subject matter experts (Ryan McAllister, sales team)</li>
+<li>Product guide and training materials provided in digital format</li>
+<li>3-5 sample soil reports with known-good recommendations for validation</li>
+<li>Access to McKenna's Replit app for review and logic extraction</li>
+<li>Cloud hosting and AI API costs billed separately (see below)</li>
+</ul>
+<h3>Ongoing Costs (Post-Launch, Billed at Cost)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Monthly Estimate (26 consultants)</th>
+<th>At Scale (100 consultants)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cloud Hosting</td>
+<td>$50-150</td>
+<td>$150-400</td>
+</tr>
+<tr>
+<td>AI API Usage</td>
+<td>$150-400</td>
+<td>$500-1,200</td>
+</tr>
+<tr>
+<td>Database</td>
+<td>$20-50</td>
+<td>$50-150</td>
+</tr>
+<tr>
+<td><strong>Total Monthly</strong></td>
+<td><strong>$220-600</strong></td>
+<td><strong>$700-1,750</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Ongoing costs scale with usage. First 3 months included in project scope for monitoring and optimization.</em></p>
+<hr />
+<h2>7. Terms and Conditions</h2>
+<p><strong>Project Scope:</strong> The scope of work as defined in this proposal includes AI model development, web application development, and integration work. Any additional services or changes to the scope will be documented and may be subject to additional charges.</p>
+<p><strong>Payment Terms:</strong> Payments are aligned to project phases, with a reduced upfront commitment:
+- 15% upon project kickoff ($11,700)
+- 12.5% upon Phase 0 completion ($9,750)
+- 20% upon Phase 1 completion ($15,600)
+- 20% upon Phase 2 completion ($15,600)
+- 12.5% upon launch ($9,750)
+- 20% upon Phase 3 completion ($15,600)</p>
+<p>Payment is due within 30 days of milestone completion and invoice issuance.</p>
+<p><strong>Project Timeline:</strong> The project is to be completed within the agreed-upon timeframe, subject to delays caused by unforeseen circumstances or late delivery of required materials (sample data, SME availability, feedback). Timely feedback and approvals from the client are essential to maintain the September 1 deadline.</p>
+<p><strong>Intellectual Property Rights:</strong> Upon full payment, the client will own the application, trained models, and all project deliverables. Build Essential Tech retains the right to use general methodologies and non-proprietary techniques in future projects.</p>
+<p><strong>Confidentiality:</strong> Both parties agree to keep any shared proprietary information confidential, including the TAPS methodology, product formulations, customer data, and recommendation logic.</p>
+<p><strong>Data Security:</strong> All customer and farmer data will be stored securely with encryption at rest and in transit. Access limited to authorized consultants only.</p>
+<p><strong>Warranty and Support:</strong> Build Essential Tech provides a 30-day post-launch support period to address technical issues and minor adjustments. Extended support and maintenance agreements available upon request.</p>
+<p><strong>Termination:</strong> Either party may terminate the agreement with written notice if the other party breaches any terms and fails to correct the breach within 30 days of notice.</p>
+<hr />
+<h2>8. Next Steps</h2>
+<ol>
+<li><strong>Finalize pricing</strong> - Review estimates and adjust based on budget</li>
+<li><strong>Schedule Ryan McAllister sessions</strong> - First meeting: How to read soil analysis reports</li>
+<li><strong>Provide sample materials:</strong></li>
+<li>3-5 soil report examples with corresponding recommendations</li>
+<li>Access to training videos (consultant login)</li>
+<li>MS365 account for file sharing</li>
+<li>Replit app access</li>
+<li><strong>Sign SOW</strong> - Upon agreement, initiate Phase 0</li>
+</ol>
+<hr />
+<h2>9. Signatures</h2>
+<p><strong>Client: Yield Innovations</strong></p>
+<p>Name: <strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>____</p>
+<p>Title: <strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>____</p>
+<p>Signature: <strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong></p>
+<p>Date: <strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>____</p>
+<p><strong>Service Provider: Build Essential Tech</strong></p>
+<p>Name: Kamari Wright</p>
+<p>Title: Principal Consultant</p>
+<p>Signature: <strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong></p>
+<p>Date: <strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong><strong><em>_</em></strong>____</p>
+<hr />
+<p><em>Confidentiality Notice: This Statement of Work (SOW) and its attachments are confidential and intended solely for the use of the individual or entity to whom it is addressed.</em></p>
+        
+    <div class="confidentiality">
+        Confidentiality Notice: This Statement of Work (SOW) and its attachments are confidential
+        and intended solely for the use of the individual or entity to whom it is addressed.
+        If you are not the intended recipient, you are hereby notified that any dissemination,
+        distribution, or copying of this document is strictly prohibited.
+    </div>
+    
+    </body>
+    </html>
+    

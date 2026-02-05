@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Statement of Work - Yield Innovations</title>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Source+Serif+4:wght@400;500;600&display=swap');
+
+:root {
+    --off-black: #3A2E47;
+    --calm-purple: #5E4B6B;
+    --neutral-purple: #7B6B8A;
+}
+
+@page {
+    margin: 0.75in 0.65in;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 11pt;
+    line-height: 1.65;
+    color: var(--off-black);
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    background: white;
+}
+
+/* Top logo - centered above title */
+.top-logo {
+    text-align: center;
+    margin-bottom: 0.3in;
+}
+
+.top-logo img {
+    height: 28px;
+    opacity: 0.85;
+}
+
+h1 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18pt;
+    font-weight: 800;
+    color: var(--off-black);
+    margin-top: 0.4in;
+    margin-bottom: 0.15in;
+    padding-bottom: 0.1in;
+    border-bottom: 3px solid var(--calm-purple);
+    letter-spacing: -0.3px;
+    page-break-after: avoid;
+}
+
+h2 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13pt;
+    font-weight: 700;
+    color: var(--off-black);
+    margin-top: 0.25in;
+    margin-bottom: 0.1in;
+    page-break-after: avoid;
+}
+
+h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11pt;
+    font-weight: 600;
+    color: var(--off-black);
+    margin-top: 0.2in;
+    margin-bottom: 0.08in;
+    page-break-after: avoid;
+}
+
+h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10pt;
+    font-weight: 600;
+    color: var(--calm-purple);
+    margin-top: 0.15in;
+    margin-bottom: 0.06in;
+}
+
+p {
+    margin: 0 0 12px 0;
+}
+
+strong {
+    font-weight: 700;
+    color: var(--off-black);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.15in 0 0.2in 0;
+    font-size: 10pt;
+    font-family: 'DM Sans', sans-serif;
+}
+
+th {
+    font-weight: 700;
+    text-align: left;
+    padding: 0.12in 0.15in;
+    border: none;
+    background-color: var(--off-black);
+    color: white;
+}
+
+th:first-child {
+    border-radius: 4px 0 0 0;
+}
+
+th:last-child {
+    border-radius: 0 4px 0 0;
+}
+
+td {
+    padding: 0.1in 0.15in;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: top;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f8fa;
+}
+
+tr:last-child td {
+    border-bottom: 2px solid var(--off-black);
+}
+
+tr:last-child td:first-child {
+    border-radius: 0 0 0 4px;
+}
+
+tr:last-child td:last-child {
+    border-radius: 0 0 4px 0;
+}
+
+/* Lists */
+ul, ol {
+    margin: 8px 0;
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+/* Code blocks */
+code {
+    font-family: 'SF Mono', Consolas, monospace;
+    font-size: 9pt;
+    background: #f5f5f5;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+pre {
+    background: var(--off-black);
+    color: #e0e0e0;
+    padding: 16px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 8pt;
+    line-height: 1.4;
+    margin: 16px 0;
+}
+
+pre code {
+    background: none;
+    padding: 0;
+    color: inherit;
+}
+
+/* Blockquotes */
+blockquote {
+    border-left: 4px solid var(--calm-purple);
+    margin: 16px 0;
+    padding: 12px 20px;
+    background: rgba(94, 75, 107, 0.05);
+    font-style: italic;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+/* Horizontal rules - subtle */
+hr {
+    border: none;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 0.3in 0;
+}
+
+/* Signature lines */
+.signature-line {
+    border-bottom: 1px solid var(--off-black);
+    min-width: 3in;
+    display: inline-block;
+    margin-left: 0.1in;
+}
+
+/* Page breaks */
+.page-break {
+    page-break-after: always;
+}
+
+/* Footer - only shows on first page due to absolute positioning */
+.footer {
+    display: none;
+}
+
+/* Executive Summary specific */
+.exec-summary h1 {
+    text-align: center;
+    font-size: 24pt;
+    border-bottom: none;
+    margin-bottom: 0.1in;
+}
+
+.exec-summary h2:first-of-type {
+    text-align: center;
+    font-size: 12pt;
+    font-weight: 500;
+    border-bottom: none;
+    color: var(--calm-purple);
+    margin-top: 0;
+    margin-bottom: 0.3in;
+}
+
+/* Signature lines */
+.signature-line {
+    border-bottom: 1px solid var(--off-black);
+    min-width: 250px;
+    display: inline-block;
+}
+
+/* Checkboxes in lists */
+li input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Print optimizations */
+@media print {
+    pre {
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+
+    table {
+        page-break-inside: avoid;
+    }
+
+    h2, h3 {
+        page-break-after: avoid;
+    }
+}
+</style>
+</head>
+<body class="">
+    <div class="top-logo">
+        <img src="data:image/png;base64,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" alt="Essential">
+    </div>
+    <h1 id="statement-of-work-sow">Statement of Work (SOW)</h1>
+<h2 id="yield-innovations-ai-recommendation-system">Yield Innovations AI Recommendation System</h2>
+<p><strong>Project Title:</strong> AI-Powered Product Recommendation System for Yield Consultants</p>
+<p><strong>Client:</strong> Yield Innovations / Triag Products</p>
+<p><strong>Service Provider:</strong> Essential</p>
+<p><strong>Project Start Date:</strong> February 2026</p>
+<p><strong>Estimated Completion Date:</strong> September 1, 2026</p>
+<h2 id="1-essential-as-it-solution-partner">1. Essential as IT Solution Partner</h2>
+<p>Essential specializes in solving complex business problems through AI-enabled software solutions. With experience serving small to mid-size businesses across various industries, we deliver practical, iterative solutions that grow with your business.</p>
+<h3 id="team-overview">Team Overview</h3>
+<ul>
+<li><strong>Project Lead (Kamari Wright):</strong> Full-stack Engineer with expertise in AI/ML integrations, system architecture, and mobile-first application development.</li>
+</ul>
+<h3 id="key-differentiators">Key Differentiators</h3>
+<ul>
+<li>AI-first approach with practical business applications</li>
+<li>Iterative development methodology - start small, validate, expand</li>
+<li>Experience with agricultural and field-service applications</li>
+<li>Mobile-first design philosophy for field use cases</li>
+</ul>
+<h2 id="2-project-background">2. Project Background</h2>
+<h3 id="the-challenge">The Challenge</h3>
+<p>Yield Innovations plans to immediately grow from 3-4 consultants to 26, with a goal of reaching 100 consultants within five years. Currently, the 3-person sales team plus company president must personally support each consultant in making product recommendations to farmers. This model does not scale.</p>
+<p>Consultants have strong farmer relationships but lack the agronomic expertise to independently recommend the right Yield Innovations products. Recommendations are based primarily on:</p>
+<ul>
+<li><strong>What the farmer is doing now (80-85%):</strong> Current equipment, products, and practices</li>
+<li><strong>Soil test data (15-20%):</strong> Organic matter, CEC, and critical nutrient levels</li>
+</ul>
+<p>The challenge: "Every sales call is slightly different... those are the things that take years to teach consultants."</p>
+<h3 id="the-solution">The Solution</h3>
+<p>We build a unified AI-powered recommendation and quoting system that replaces the existing Replit app. This gives you a single mobile-first application where consultants can independently generate professional product recommendations during customer meetings—without requiring deep agronomic expertise.</p>
+<p><strong>Leveraging Existing Work:</strong> Replit apps can be exported via Git/GitHub. We will export McKenna's existing quoting app, extract the business logic and UI patterns, and incorporate them into the new unified system. This reduces development time and cost by reusing proven quoting workflows rather than rebuilding from scratch.</p>
+<p><strong>Why a Unified System:</strong></p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Unified System</th>
+<th>Integrate with Replit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Long-term maintenance</strong></td>
+<td>Single codebase</td>
+<td>Two systems to maintain</td>
+</tr>
+<tr>
+<td><strong>Consultant experience</strong></td>
+<td>One app, seamless flow</td>
+<td>Switch between apps</td>
+</tr>
+<tr>
+<td><strong>Ownership</strong></td>
+<td>Full control, self-hosted</td>
+<td>Replit dependency</td>
+</tr>
+<tr>
+<td><strong>Future development</strong></td>
+<td>Easy to extend</td>
+<td>Integration overhead</td>
+</tr>
+<tr>
+<td><strong>Ongoing costs</strong></td>
+<td>Just hosting + AI API</td>
+<td>Plus Replit fees</td>
+</tr>
+</tbody>
+</table>
+<h3 id="what-you-get">What You Get</h3>
+<h4 id="pre-launch-september-2026">Pre-Launch (September 2026)</h4>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Knowledge Base System</strong></td>
+<td>AI model trained on product guide, 25 video transcripts, and agronomic decision logic extracted from Ryan McAllister and sales team</td>
+</tr>
+<tr>
+<td><strong>Consultant Web Application</strong></td>
+<td>Mobile-first progressive web app for recommendation and quote generation (unified system)</td>
+</tr>
+<tr>
+<td><strong>Recommendation Engine</strong></td>
+<td>Core AI logic that matches farmer inputs to appropriate products based on TAPS methodology</td>
+</tr>
+<tr>
+<td><strong>Quoting Module</strong></td>
+<td>Integrated quote generation (migrated from Replit app), flows directly from recommendations</td>
+</tr>
+<tr>
+<td><strong>PDF Generator</strong></td>
+<td>Professional recommendation and quote documents matching Yield Innovations branding</td>
+</tr>
+<tr>
+<td><strong>Admin Dashboard</strong></td>
+<td>View consultant usage, recommendation history, quote tracking, and system analytics</td>
+</tr>
+<tr>
+<td><strong>Training Materials</strong></td>
+<td>Documentation and training guide for consultant rollout at September meeting</td>
+</tr>
+</tbody>
+</table>
+<h4 id="post-launch">Post-Launch</h4>
+<table>
+<thead>
+<tr>
+<th>Deliverable</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Soil Report Parser</strong> (Phase 5)</td>
+<td>AI-powered PDF/image processing to extract soil nutrient data from multiple lab formats. Field-by-field analysis. Automated soil summary generation.</td>
+</tr>
+<tr>
+<td><strong>ERP Integration</strong> (Phase 6)</td>
+<td>AgVend API integration for order submission. Complete data flow from recommendation to order.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="how-it-works">How It Works</h3>
+<p><strong>Inputs:</strong></p>
+<ul>
+<li><strong>Farmer questionnaire (primary):</strong> Standard questions that capture 95% of what's needed:</li>
+<li>Acreage by crop (corn, soybeans, wheat, specialty crops)</li>
+<li>Planter setup (in-furrow, 2x2, 2x2x2, tubular vs in-dirt)</li>
+<li>Current products and rates</li>
+<li>Nitrogen approach (up-front vs sidedress, 28%/32%/anhydrous, Y-drops)</li>
+<li>Fungicide timing and frequency</li>
+<li>
+<p>Sprayer ownership (critical: if no sprayer, eliminates YieldBuilder, LeafBond, and most Nanotech products)</p>
+</li>
+<li>
+<p><strong>Soil analysis report (secondary):</strong> Optional PDF/photo upload to extract organic matter %, CEC, and % of fields below critical levels</p>
+</li>
+</ul>
+<p><strong>Outputs:</strong></p>
+<ul>
+<li><strong>Product Recommendation:</strong> Best agronomic product for each application point (in-furrow, 2x2, sidedress, foliar) with recommended rates</li>
+<li><strong>Talking Points:</strong> Why Yield Innovations products are better than what the farmer currently uses (ingredient comparisons)</li>
+<li><strong>PDF Summary:</strong> Professional recommendation document matching Yield Innovations branding</li>
+</ul>
+<p><em>Note: The tool recommends products and rates. Consultants handle price conversations and volume adjustments (e.g., 2.5 gal instead of 3 gal to hit a budget). Future enhancement: consultant-managed pricing within the system.</em></p>
+<p><strong>Technical Requirements:</strong></p>
+<ul>
+<li>Mobile-first responsive design (phone/tablet optimized)</li>
+<li>Works on low-bandwidth connections</li>
+<li>Photo upload capability for paper soil reports</li>
+<li>Consultant authentication (white-labeled for Yield Innovations)</li>
+</ul>
+<h2 id="3-scope-of-work">3. Scope of Work</h2>
+<h3 id="pre-launch-phases-0-1">Pre-Launch (Phases 0-1)</h3>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 0:</strong> Foundations</td>
+<td>• Cloud infrastructure and hosting setup<br>• System monitoring and error tracking<br>• Process product guide, videos, and training materials into knowledge base<br>• Export and audit McKenna's Replit app<br>• Decision tree sessions with Ryan</td>
+</tr>
+<tr>
+<td><strong>Phase 1:</strong> Recommendation Engine</td>
+<td>• Mobile-first web app (works on phones/tablets)<br>• Questionnaire UI with Ryan's standard questions<br>• Decision tree logic mapping farmer inputs to products<br>• Talking points generation (why our products are better)<br>• Branded PDF generation<br>• Simple soil test input (OM%, CEC, critical levels)<br>• Testing against known-good recommendations</td>
+</tr>
+</tbody>
+</table>
+<h3 id="post-launch-phases-2-6">Post-Launch (Phases 2-6)</h3>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 2:</strong> Quoting Integration</td>
+<td>• Migrate Replit quoting logic into the app<br>• Add consultant login and authentication<br>• Single unified app: recommendation → quote</td>
+</tr>
+<tr>
+<td><strong>Phase 3:</strong> Production Hardening</td>
+<td>• Performance optimization and security review<br>• Load testing for consultant rollout<br>• Model refinement based on real feedback</td>
+</tr>
+<tr>
+<td><strong>Phase 4:</strong> Launch Preparation</td>
+<td>• Training materials and documentation<br>• Consultant onboarding sessions<br>• Go-live support</td>
+</tr>
+<tr>
+<td><strong>Phase 5:</strong> Advanced Soil Test Processing</td>
+<td>• AI-powered PDF/photo parsing of soil test reports<br>• Support for multiple lab formats<br>• Field-by-field analysis and aggregation<br>• Automated soil summary generation (replacing the manual process that takes a full day per customer)</td>
+</tr>
+<tr>
+<td><strong>Phase 6:</strong> ERP Integration</td>
+<td>• Integrate with AgVend API<br>• Push orders from approved quotes<br>• Complete data flow: Recommendation → Quote → Order → ERP</td>
+</tr>
+</tbody>
+</table>
+<h3 id="optional-phase-7">Optional (Phase 7)</h3>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 7:</strong> Audio-to-Recommendation</td>
+<td>• Record farmer conversations in the field<br>• AI-powered transcription<br>• Automatic extraction of questionnaire answers from natural conversation<br>• Hands-free operation during customer meetings</td>
+</tr>
+</tbody>
+</table>
+<h2 id="4-project-timeline">4. Project Timeline</h2>
+<h3 id="pre-launch">Pre-Launch</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Feb - Mar</th>
+<th style="text-align: center;">Mar - May</th>
+<th style="text-align: center;">May - Jun</th>
+<th style="text-align: center;">Jun - Jul</th>
+<th style="text-align: center;">Jul - Aug</th>
+<th style="text-align: center;">Sep 2-3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Phase 0</td>
+<td style="text-align: center;">Phase 1</td>
+<td style="text-align: center;">Phase 2</td>
+<td style="text-align: center;">Phase 3</td>
+<td style="text-align: center;">Phase 4</td>
+<td style="text-align: center;"><strong>Launch</strong></td>
+</tr>
+<tr>
+<td style="text-align: center;">Foundations</td>
+<td style="text-align: center;">Recommendation Engine</td>
+<td style="text-align: center;">Quoting</td>
+<td style="text-align: center;">Hardening</td>
+<td style="text-align: center;">Launch Prep</td>
+<td style="text-align: center;">Rollout Meeting</td>
+</tr>
+</tbody>
+</table>
+<h3 id="post-launch_1">Post-Launch</h3>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Q3 / Q4 2026</th>
+<th style="text-align: center;">Q4 2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">Phase 5</td>
+<td style="text-align: center;">Phase 6</td>
+</tr>
+<tr>
+<td style="text-align: center;">Soil Test Processing</td>
+<td style="text-align: center;">ERP Integration</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Target:</strong> Consultant Rollout Meeting on September 2-3, 2026</p>
+<h3 id="critical-path-dependencies">Critical Path Dependencies</h3>
+<ul>
+<li><strong>Ryan McAllister availability:</strong> Decision tree and question flow sessions are the primary bottleneck</li>
+<li><strong>Sample soil reports:</strong> Need 3-5 diverse examples for testing</li>
+<li><strong>Historical recommendation data:</strong> If available, improves model accuracy</li>
+<li><strong>Product guide PDF:</strong> Required for Phase 0 (received)</li>
+<li><strong>Replit app access:</strong> Required for Phase 0 quoting module review</li>
+</ul>
+<h2 id="5-investment">5. Investment</h2>
+<h3 id="value-context">Value Context</h3>
+<p>This system enables Yield Innovations to scale from 26 to 100+ consultants without proportionally growing the sales team. Currently, 3-4 sales people are the bottleneck for every consultant recommendation. At $80-100K fully loaded per sales hire, avoiding 2-3 additional hires represents $160-300K/year in savings, meaning this tool pays for itself within 3-6 months of deployment.</p>
+<p>Custom AI recommendation systems range from $75,000-$150,000 at mid-tier agencies, and $150,000-$500,000+ at enterprise agencies. The pricing below reflects independent consultant rates while accounting for the AI complexity, knowledge extraction consulting, and the firm September 1 deadline.</p>
+<h3 id="phase-investment">Phase Investment</h3>
+<h4 id="pre-launch-phases-0-1_1">Pre-Launch (Phases 0-1)</h4>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+<th>Investment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 0:</strong> Foundations</td>
+<td>Infrastructure, knowledge base, Ryan sessions</td>
+<td>$10,000</td>
+</tr>
+<tr>
+<td><strong>Phase 1:</strong> Recommendation Engine</td>
+<td>PWA, questionnaire, decision tree, PDF</td>
+<td>$15,000</td>
+</tr>
+<tr>
+<td><strong>Pre-Launch Total</strong></td>
+<td></td>
+<td><strong>$25,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h4 id="post-launch-phases-2-6_1">Post-Launch (Phases 2-6)</h4>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Description</th>
+<th>Investment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 2:</strong> Quoting Integration</td>
+<td>Migrate quoting, authentication, beta testing</td>
+<td>$12,000</td>
+</tr>
+<tr>
+<td><strong>Phase 3:</strong> Production Hardening</td>
+<td>Performance, security, load testing, model refinement</td>
+<td>$6,000</td>
+</tr>
+<tr>
+<td><strong>Phase 4:</strong> Launch Preparation</td>
+<td>Training materials, onboarding, documentation</td>
+<td>$7,000</td>
+</tr>
+<tr>
+<td><strong>Phase 5:</strong> Advanced Soil Test Processing</td>
+<td>AI-powered parsing, multi-format support, automated summaries</td>
+<td>$12,000</td>
+</tr>
+<tr>
+<td><strong>Phase 6:</strong> ERP Integration</td>
+<td>AgVend API, order flow automation</td>
+<td>$10,000</td>
+</tr>
+<tr>
+<td><strong>Phase 7:</strong> Audio-to-Recommendation</td>
+<td>Record conversations, AI transcription, hands-free operation</td>
+<td>TBD</td>
+</tr>
+<tr>
+<td><strong>Post-Launch Total</strong></td>
+<td></td>
+<td><strong>TBD</strong></td>
+</tr>
+</tbody>
+</table>
+<table>
+<thead>
+<tr>
+<th>Summary</th>
+<th>Investment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pre-Launch (Phases 0-1)</strong></td>
+<td>$25,000</td>
+</tr>
+<tr>
+<td><strong>Post-Launch (Phases 2-6)</strong></td>
+<td>TBH</td>
+</tr>
+<tr>
+<td><strong>Total</strong></td>
+<td><strong>$92,000</strong></td>
+</tr>
+</tbody>
+</table>
+<h3 id="whats-included">What's Included</h3>
+<p><strong>Pre-Launch Technical Deliverables:</strong></p>
+<ul>
+<li>Mobile-first progressive web app (works on phones/tablets in the field)</li>
+<li>Dynamic questionnaire system (Ryan's standard questions)</li>
+<li>Decision tree logic mapping farmer inputs to product recommendations</li>
+<li>Talking points generation (ingredient comparisons vs competitor products)</li>
+<li>Simple soil test input (manual entry of OM%, CEC, critical levels)</li>
+<li>Professional PDF generation (branded recommendation documents)</li>
+<li>Integrated quoting module (replaces Replit app)</li>
+<li>Admin dashboard (usage analytics, recommendation history)</li>
+</ul>
+<p><strong>Post-Launch Technical Deliverables:</strong></p>
+<ul>
+<li>AI-powered soil report parsing (PDF upload, image capture) - Phase 5</li>
+<li>Automated soil summary document generation - Phase 5</li>
+<li>AgVend API integration for order submission - Phase 6</li>
+</ul>
+<p><strong>Consulting &amp; Knowledge Work:</strong></p>
+<ul>
+<li>Structured sessions with Ryan McAllister to extract decision logic</li>
+<li>Documentation of recommendation rules and edge cases</li>
+<li>Validation against historical recommendations</li>
+<li>Consultant training and rollout support for September meeting</li>
+</ul>
+<h3 id="payment-schedule">Payment Schedule</h3>
+<h4 id="pre-launch_1">Pre-Launch</h4>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Amount</th>
+<th>Trigger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Project Kickoff</strong></td>
+<td>$10,500 (15%)</td>
+<td>Contract signed, work begins</td>
+</tr>
+<tr>
+<td><strong>Phase 0 Complete</strong></td>
+<td>$10,500 (15%)</td>
+<td>Infrastructure, knowledge ingestion, and Replit audit complete</td>
+</tr>
+<tr>
+<td><strong>Phase 1 Complete</strong></td>
+<td>$17,500 (25%)</td>
+<td>Recommendation engine delivered and tested</td>
+</tr>
+</tbody>
+</table>
+<h4 id="post-launch_2">Post-Launch</h4>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Amount</th>
+<th>Trigger</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 2 Complete</strong></td>
+<td>$10,500 (15%)</td>
+<td>Quoting integrated, authentication working</td>
+</tr>
+<tr>
+<td><strong>Phase 3 Complete</strong></td>
+<td>$7,000 (10%)</td>
+<td>Production hardening complete</td>
+</tr>
+<tr>
+<td><strong>Phase 4 Complete</strong></td>
+<td>$14,000 (20%)</td>
+<td>Training delivered, consultants onboarded</td>
+</tr>
+<tr>
+<td><strong>Phase 5 Complete</strong></td>
+<td>$12,000</td>
+<td>Soil test processing live, automated summaries operational</td>
+</tr>
+<tr>
+<td><strong>Phase 6 Complete</strong></td>
+<td>$10,000</td>
+<td>AgVend integration live, order flow operational</td>
+</tr>
+<tr>
+<td><strong>Post-Launch Total</strong></td>
+<td><strong>$22,000</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Payments due within 30 days of milestone completion.</p>
+<h3 id="assumptions">Assumptions</h3>
+<ul>
+<li>Client provides timely access to subject matter experts (Ryan McAllister, sales team)</li>
+<li>Product guide and training materials provided in digital format</li>
+<li>3-5 sample soil reports with known-good recommendations for validation</li>
+<li>Access to McKenna's Replit app for review and logic extraction</li>
+<li>Cloud hosting and AI API costs billed separately (see below)</li>
+<li>Consultants sell at MSRP; tool recommends products and rates, price flexibility handled through volume adjustments by salesperson</li>
+</ul>
+<h3 id="managed-platform-services-monthly">Managed Platform Services (Monthly)</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>26 Consultants</th>
+<th>100 Consultants</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cloud Hosting</strong></td>
+<td>$65-195</td>
+<td>$195-520</td>
+</tr>
+<tr>
+<td><strong>AI API Usage</strong></td>
+<td>$195-520</td>
+<td>$650-1,560</td>
+</tr>
+<tr>
+<td><strong>Database</strong></td>
+<td>$25-65</td>
+<td>$65-195</td>
+</tr>
+<tr>
+<td><strong>Email &amp; Backups</strong></td>
+<td>$15-35</td>
+<td>$25-55</td>
+</tr>
+<tr>
+<td><strong>Total Monthly</strong></td>
+<td><strong>$300-815</strong></td>
+<td><strong>$935-2,330</strong></td>
+</tr>
+</tbody>
+</table>
+<p><em>Includes infrastructure monitoring, security updates, backup management, incident response, and platform optimization.</em></p>
+<p>Costs scale with usage. First 3 months included in project scope for baseline monitoring and optimization.</p>
+<h3 id="ongoing-support-retainer-optional">Ongoing Support Retainer (Optional)</h3>
+<p>After the 30-day post-launch support period, we recommend a monthly retainer for continued platform support and enhancements:</p>
+<table>
+<thead>
+<tr>
+<th>Retainer Level</th>
+<th>Hours/Month</th>
+<th>Monthly Cost</th>
+<th>Best For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Maintenance</strong></td>
+<td>5 hours</td>
+<td>$750</td>
+<td>Bug fixes, minor updates, monitoring</td>
+</tr>
+<tr>
+<td><strong>Growth</strong></td>
+<td>10 hours</td>
+<td>$1,400</td>
+<td>Regular enhancements, new features, priority support</td>
+</tr>
+<tr>
+<td><strong>Partnership</strong></td>
+<td>20 hours</td>
+<td>$2,600</td>
+<td>Ongoing development, strategic improvements, dedicated availability</td>
+</tr>
+</tbody>
+</table>
+<p>Unused hours do not roll over. Additional hours billed at $175/hour. Retainer can be adjusted quarterly based on needs.</p>
+<h3 id="future-development">Future Development</h3>
+<p>The platform is designed to grow with Yield Innovations. Beyond the post-launch phases, potential future enhancements include:</p>
+<ul>
+<li><strong>Consultant Platform:</strong> Consultant-managed pricing and quoting, custom branding for dealer groups, farmer management and CRM features, enhanced offline mode, native mobile apps</li>
+<li><strong>Integrations:</strong> Additional ERP systems, precision ag platform connections, direct soil lab integrations</li>
+</ul>
+<p>These enhancements can be scoped as feature sprints, retainer engagements, or discovery projects.</p>
+<h2 id="6-terms-and-conditions">6. Terms and Conditions</h2>
+<p><strong>Project Scope:</strong> The scope of work as defined in this proposal includes AI model development, web application development, and integration work. Any additional services or changes to the scope will be documented and may be subject to additional charges.</p>
+<p><strong>Payment Terms:</strong> Payments are aligned to project phases, with a reduced upfront commitment. See Payment Schedule above for details. Payment is due within 30 days of milestone completion and invoice issuance.</p>
+<p><strong>Project Timeline:</strong> The project is to be completed within the agreed-upon timeframe, subject to delays caused by unforeseen circumstances or late delivery of required materials (sample data, SME availability, feedback). Timely feedback and approvals from the client are essential to maintain the September 1 deadline.</p>
+<p><strong>Intellectual Property Rights:</strong> Upon full payment, the client will own the application, trained models, and all project deliverables. Essential retains the right to use general methodologies and non-proprietary techniques in future projects.</p>
+<p><strong>Confidentiality:</strong> Both parties agree to keep any shared proprietary information confidential, including the TAPS methodology, product formulations, customer data, and recommendation logic.</p>
+<p><strong>Data Security:</strong> All customer and farmer data will be stored securely with encryption at rest and in transit. Access limited to authorized consultants only.</p>
+<p><strong>Warranty and Support:</strong> Essential provides a 30-day post-launch support period to address technical issues and minor adjustments. Extended support and maintenance agreements available upon request.</p>
+<p><strong>Termination:</strong> Either party may terminate the agreement with written notice if the other party breaches any terms and fails to correct the breach within 30 days of notice.</p>
+<h2 id="7-phase-acceptance-change-management">7. Phase Acceptance &amp; Change Management</h2>
+<h3 id="phase-acceptance">Phase Acceptance</h3>
+<p>Upon completion of each phase, Essential will provide a demonstration of deliverables. Client has five (5) business days to review and provide written acceptance or document specific deficiencies. If no response is received within the review period, the phase is deemed accepted. Acceptance triggers the associated payment milestone. Deficiencies will be addressed before re-submission; cosmetic preferences or new requirements do not constitute deficiencies.</p>
+<h3 id="change-requests">Change Requests</h3>
+<p>Changes to the agreed scope require written documentation. Essential will provide an estimate (hours and cost) within seven (7) business days. Work begins only upon written client approval. Additional work is billed at $175/hour or at a mutually agreed fixed price. Changes may impact project timeline; revised dates will be communicated with the estimate.</p>
+<h3 id="service-level-agreement-managed-platform-services">Service Level Agreement (Managed Platform Services)</h3>
+<p>Essential commits to the following service levels for clients on an ongoing support retainer:</p>
+<table>
+<thead>
+<tr>
+<th>Metric</th>
+<th>Target</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Uptime</strong></td>
+<td>99% monthly (excludes scheduled maintenance)</td>
+</tr>
+<tr>
+<td><strong>Critical Issues</strong> (system down)</td>
+<td>Response within 4 hours, resolution target 24 hours</td>
+</tr>
+<tr>
+<td><strong>High Issues</strong> (major feature broken)</td>
+<td>Response within 8 hours, resolution target 48 hours</td>
+</tr>
+<tr>
+<td><strong>Medium Issues</strong> (minor bugs)</td>
+<td>Response within 48 hours, resolution target 5 business days</td>
+</tr>
+<tr>
+<td><strong>Low Issues</strong> (questions, enhancements)</td>
+<td>Response within 3 business days</td>
+</tr>
+</tbody>
+</table>
+<p>Monitoring is automated 24/7; human response is available Monday-Friday, 9am-5pm Central Time. Scheduled maintenance will be announced at least 48 hours in advance. SLA excludes third-party service outages (cloud providers, LLM APIs) and issues caused by client actions.</p>
+<h2 id="8-technical-documentation">8. Technical Documentation</h2>
+<p>A detailed Technical Plan document has been prepared covering system design, infrastructure specifications, observability requirements, and deployment strategy. This document will be shared upon project kickoff and serves as the engineering blueprint for the platform.</p>
+<h2 id="9-next-steps">9. Next Steps</h2>
+<ol>
+<li><strong>Review proposal:</strong> Discuss scope, timeline, and investment</li>
+<li><strong>Confirm schedule:</strong> See attached Project Schedule for meeting cadence and milestones</li>
+<li><strong>Provide sample materials:</strong> 3-5 soil report examples, Replit app access, MS365 account for file sharing</li>
+<li><strong>Sign SOW:</strong> Upon agreement, initiate Phase 0 on February 10, 2026</li>
+</ol>
+<h2 id="10-signatures">10. Signatures</h2>
+<p><strong>Client: Yield Innovations</strong></p>
+<p>Name: <span class="signature-line"></span></p>
+<p>Title: <span class="signature-line"></span></p>
+<p>Signature: <span class="signature-line"></span></p>
+<p>Date: <span class="signature-line"></span></p>
+<p><strong>Service Provider: Essential</strong></p>
+<p>Name: Kamari Wright</p>
+<p>Title: Principal Consultant</p>
+<p>Signature: <span class="signature-line"></span></p>
+<p>Date: <span class="signature-line"></span></p>
+<p><em>Confidentiality Notice: This Statement of Work (SOW) and its attachments are confidential and intended solely for the use of the individual or entity to whom it is addressed.</em></p>
+</body>
+</html>

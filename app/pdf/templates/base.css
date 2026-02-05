@@ -1,0 +1,235 @@
+/* Using system fonts for PDF generation - no external font imports for WeasyPrint compatibility */
+
+:root {
+    --off-black: #3A2E47;
+    --calm-purple: #5E4B6B;
+    --neutral-purple: #7B6B8A;
+    --electric-lime: #D0F900;
+    --picton-blue: #53D1FF;
+    --light-bg: #f8f8fa;
+}
+
+@page {
+    margin: 0.6in 0.6in 0.8in 0.6in;
+    size: letter;
+    @bottom-center {
+        content: counter(page);
+        font-family: Helvetica, Arial, sans-serif;
+        font-size: 9pt;
+        color: #999;
+    }
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 10.5pt;
+    line-height: 1.6;
+    color: var(--off-black);
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid var(--calm-purple);
+    padding-bottom: 12px;
+    margin-bottom: 24px;
+}
+
+.header-logo img {
+    height: 32px;
+}
+
+.header-info {
+    text-align: right;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 9pt;
+    color: var(--neutral-purple);
+}
+
+/* Title */
+h1 {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 20pt;
+    font-weight: 800;
+    color: var(--off-black);
+    margin: 0 0 4px 0;
+    letter-spacing: -0.3px;
+}
+
+h2 {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 13pt;
+    font-weight: 700;
+    color: var(--off-black);
+    margin: 20px 0 8px 0;
+    padding-bottom: 4px;
+    border-bottom: 2px solid var(--calm-purple);
+    page-break-after: avoid;
+}
+
+h3 {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    font-weight: 600;
+    color: var(--calm-purple);
+    margin: 16px 0 6px 0;
+    page-break-after: avoid;
+}
+
+p {
+    margin: 0 0 10px 0;
+}
+
+.subtitle {
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 11pt;
+    color: var(--neutral-purple);
+    margin-bottom: 20px;
+}
+
+/* Farmer Info */
+.farmer-info {
+    background: var(--light-bg);
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin-bottom: 20px;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 10pt;
+    display: flex;
+    gap: 36px;
+}
+
+.farmer-info .label {
+    font-weight: 600;
+    color: var(--calm-purple);
+    font-size: 8pt;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.farmer-info .value {
+    font-weight: 500;
+    color: var(--off-black);
+}
+
+/* Product Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0 20px 0;
+    font-size: 9.5pt;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+thead th {
+    font-weight: 700;
+    text-align: left;
+    padding: 8px 10px;
+    background-color: var(--off-black);
+    color: white;
+    font-size: 8.5pt;
+    text-transform: uppercase;
+    letter-spacing: 0.3px;
+}
+
+thead th:first-child { border-radius: 4px 0 0 0; }
+thead th:last-child { border-radius: 0 4px 0 0; }
+
+tbody td {
+    padding: 7px 10px;
+    border-bottom: 1px solid #e8e8ea;
+    vertical-align: top;
+}
+
+tbody tr:nth-child(even) {
+    background-color: var(--light-bg);
+}
+
+tbody tr:last-child td {
+    border-bottom: 2px solid var(--off-black);
+}
+
+/* Section content */
+.section-content {
+    margin-bottom: 16px;
+}
+
+.narrative-section {
+    margin-bottom: 16px;
+}
+
+/* Talking points */
+.talking-points {
+    margin: 6px 0 12px 0;
+    padding-left: 20px;
+}
+
+.talking-points li {
+    margin-bottom: 4px;
+    font-size: 9.5pt;
+}
+
+/* Soil summary box */
+.soil-summary {
+    background: var(--light-bg);
+    border-left: 4px solid var(--calm-purple);
+    padding: 12px 16px;
+    margin: 12px 0;
+    border-radius: 0 6px 6px 0;
+}
+
+.soil-summary .metric {
+    display: inline-block;
+    margin-right: 24px;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 9.5pt;
+}
+
+.soil-summary .metric .label {
+    color: var(--neutral-purple);
+    font-size: 8pt;
+    text-transform: uppercase;
+}
+
+.soil-summary .metric .value {
+    font-weight: 700;
+    color: var(--off-black);
+}
+
+/* TAPS alignment */
+.taps-section {
+    background: linear-gradient(135deg, rgba(94, 75, 107, 0.05), rgba(83, 209, 255, 0.05));
+    border-radius: 6px;
+    padding: 14px 18px;
+    margin: 16px 0;
+}
+
+/* Footer */
+.footer {
+    margin-top: 30px;
+    padding-top: 12px;
+    border-top: 1px solid #e0e0e0;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 8pt;
+    color: var(--neutral-purple);
+    text-align: center;
+}
+
+.footer .tagline {
+    font-weight: 600;
+    color: var(--calm-purple);
+    font-size: 9pt;
+}
+
+/* Page break utility */
+.page-break {
+    page-break-after: always;
+}

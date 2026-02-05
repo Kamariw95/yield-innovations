@@ -1,0 +1,2368 @@
+{
+  "metadata": {
+    "source": "YI-ProductGuide_2026_07.31",
+    "company": "Yield Innovations",
+    "tagline": "Farm on Purpose",
+    "version": "2026",
+    "lastUpdated": "2024-07-31",
+    "website": "www.yieldinnovations.com",
+    "totalPages": 92,
+    "crops": ["corn", "soybean", "wheat", "alfalfa"],
+    "contact": {
+      "phone": "(888) 546-9155",
+      "address": "PO Box 48, London, OH 43140"
+    },
+    "financing": {
+      "available": true,
+      "terms": "0% APR Financing on Yield Innovations Purchases"
+    }
+  },
+
+  "leadershipTeam": [
+    {
+      "name": "Thad Moore",
+      "title": "Co-Founder",
+      "phone": "(740) 506-1158",
+      "email": "Thad.Moore@YieldInnovations.com",
+      "background": "Ohio State University graduate in Agronomy with Turfgrass Management specialization (1992). Golf course superintendent before joining Tri-Ag Products in 2002. Developed core values and Personal Agronomy Simplified approach."
+    },
+    {
+      "name": "Todd Moore",
+      "title": "Co-Founder",
+      "phone": "(614) 329-7472",
+      "email": "Todd.Moore@YieldInnovations.com",
+      "background": "25 years leading Supply Chain teams for international companies. Joined family company Tri-Ag Products in 2013 to develop new market opportunities."
+    },
+    {
+      "name": "Ryan McAllister",
+      "title": "President",
+      "phone": "(317) 670-5322",
+      "email": "Ryan.McAllister@YieldInnovations.com",
+      "background": "30 years ag experience focused on innovation. Started precision ag department in 1994 (first yield monitors). 15 years at Beck's including Director of Practical Farm Research where he developed Beck's PFR Proven concept."
+    }
+  ],
+
+  "salesTeam": [
+    {
+      "name": "Jackson Manwell",
+      "title": "Regional Sales Manager",
+      "territory": "Northern IN, OH",
+      "location": "Summitville, IN",
+      "background": "Grew up working on family farm. Started with Tri-Ag right out of high school. Has watched Yield Innovations develop from earliest days. Family farm has been key proof-of-concept for TAPS on 4,000+ acres."
+    },
+    {
+      "name": "John Leach",
+      "title": "Regional Sales Manager",
+      "territory": "MI",
+      "location": "Frankenmuth, MI",
+      "background": "Grew up on family farm in east central Michigan. 7 years as Beck's Seed Advisor, decade in ag retail as salesperson and location manager."
+    }
+  ],
+
+  "supportTeam": [
+    {
+      "name": "Nick LaRue",
+      "title": "Consultant Support Lead",
+      "background": "Ohio State University graduate with bachelor's degree in Agronomy. 5 years as Retail Sales Agronomist before joining Yield Innovations in 2025."
+    },
+    {
+      "name": "Jenny Phillips",
+      "title": "Director of Marketing",
+      "background": "Ohio State University graduate. 20+ years marketing experience with 17 years focused on agriculture. Joined Yield Innovations in 2025."
+    }
+  ],
+
+  "companyMission": {
+    "purpose": "To empower farmers with knowledge to understand three things",
+    "pillars": [
+      { "what": "What they are buying" },
+      { "why": "Why they are buying it" },
+      { "how": "How to use it to benefit their bottom line" }
+    ],
+    "valueProposition": "Proprietary products designed for modern agriculture, crafted from years of research and hands-on field experience"
+  },
+
+  "tapsSystem": {
+    "name": "TAPS - The Agronomic Profit System",
+    "description": "A systems approach to yield and profitability that marries agronomic knowledge with products, developed 'on-purpose', for a purpose",
+    "benefits": [
+      {
+        "id": "consistency",
+        "name": "Consistency",
+        "description": "An agronomic systems approach provides consistency in performance. Key products used together can bat over .700 (vs .300 industry average)"
+      },
+      {
+        "id": "remove_emotions",
+        "name": "Emotions, The Enemy of Consistency",
+        "description": "A systems approach removes emotions from decision-making. TAPS is a personalized plan to follow regardless of weather, markets, or forecasts"
+      },
+      {
+        "id": "resilient_crops",
+        "name": "Resilient Crops",
+        "description": "TAPS builds resilient crops that better handle abiotic stresses through proactive disease management and providing needed nutrients at key times"
+      }
+    ],
+    "steps": [
+      {
+        "step": 1,
+        "name": "Critical Level Dry Fertilizer Application",
+        "pages": "8-11",
+        "summary": "Focus dry fertilizer dollars only in areas below critical levels that are likely to provide a positive return",
+        "logic": "Apply dry fertilizer only when soil test levels are below critical thresholds"
+      },
+      {
+        "step": 2,
+        "name": "Spoon Feeding Nutrition",
+        "pages": "12-21",
+        "summary": "Personalized nutrient approach that spoon-feeds nutrients in available forms at key times and in the right places",
+        "subsections": ["Available Forms (12-13)", "Key Times (14-19)", "In the Right Places (20-21)"]
+      },
+      {
+        "step": 3,
+        "name": "Root Rot Protection",
+        "pages": "22-24",
+        "summary": "Protecting roots from rotting season long",
+        "subsections": ["Protecting Roots from Rotting (22)", "Ethos Elite (23)", "Reduce Root Rot Infections (24)"]
+      },
+      {
+        "step": 4,
+        "name": "Crown Health & Disease Prevention",
+        "pages": "25-27",
+        "summary": "Health of the crown of the corn plant/proactive disease protection from the inside/out",
+        "product": "Xyway"
+      },
+      {
+        "step": 5,
+        "name": "Late Season Fungicide Applications",
+        "pages": "28-30",
+        "summary": "Using fungicides late enough in the season to protect the last 30-40 days of grain fill"
+      },
+      {
+        "step": 6,
+        "name": "Nanotechnology for Maximum Performance",
+        "pages": "31-37",
+        "summary": "Ensuring all yield enhancing products have maximum plant cell uptake through endocytosis achieved from incorporating nano particle technology",
+        "subsections": ["Incorporating Nanoparticle Technology (31)", "TAPS for Corn (32-33)", "TAPS for Soybeans (34-35)", "TAPS for Wheat (36-37)"]
+      }
+    ]
+  },
+
+  "productClassification": {
+    "types": [
+      {
+        "code": "F",
+        "name": "Foundational",
+        "description": "Products that every single grower should be using. Proven to provide positive returns the majority of the time and bring a key aspect to helping the overall system perform"
+      },
+      {
+        "code": "P",
+        "name": "Personalized",
+        "description": "Product families that are part of the system, but the specific product will be personalized to your unique situation"
+      }
+    ]
+  },
+
+  "productFamilies": [
+    { "name": "Yield Starter", "category": "Row Starters", "pages": "40-46" },
+    { "name": "NSide", "category": "Sidedress and 2x2 Additives", "pages": "47-52" },
+    { "name": "YieldBuilder", "category": "Foliar Nutritionals", "pages": "53-62" },
+    { "name": "NanoTech", "category": "Nanoparticle Products", "pages": "63-70" },
+    { "name": "Innovations", "category": "Unique Products", "pages": "71-81" },
+    { "name": "LeafBond", "category": "Adjuvants", "pages": "82-87" }
+  ],
+
+  "decisionRules": [
+    {
+      "id": "rule_001",
+      "name": "Dry Fertilizer Application Threshold",
+      "step": 1,
+      "source": "Ohio State University (25 years of field trial data)",
+      "conditions": [
+        {
+          "nutrient": "phosphorus",
+          "testMethod": "Bray P1",
+          "threshold": 15,
+          "unit": "ppm",
+          "operator": "<",
+          "action": "apply_dry_fertilizer"
+        },
+        {
+          "nutrient": "potassium",
+          "testMethod": "AA",
+          "threshold": 100,
+          "unit": "ppm",
+          "operator": "<",
+          "action": "apply_dry_fertilizer"
+        }
+      ],
+      "aboveThresholdAction": "skip_dry_fertilizer_use_liquid_products",
+      "rationale": "Yield responses often do not occur even with low testing soils, as phosphorus or potassium may not be the most limiting nutrient. Apply fertilizer P and K dollars on field areas deficient in P and K where there is a likelihood of getting a yield increase.",
+      "citation": "Purdue University"
+    },
+    {
+      "id": "rule_002",
+      "name": "Fertilizer Placement Efficiency",
+      "step": 1,
+      "conditions": [
+        {
+          "method": "broadcast_spread",
+          "efficiency": 25.7,
+          "unit": "percent",
+          "reason": "Phosphorus is immobile, Potassium has limited mobility. 30-inch rows at 32,000 plants/acre with 8-inch root mass means roots only contact 25.7% of broadcast fertilizer"
+        },
+        {
+          "method": "precision_placed",
+          "efficiency": 100,
+          "unit": "percent",
+          "methods": ["in-furrow", "2x2", "sidedress"],
+          "reason": "Nutrients placed directly in root zone"
+        }
+      ],
+      "recommendation": "Use precision placement (in-furrow, 2x2, sidedress) for maximum efficiency"
+    },
+    {
+      "id": "rule_003",
+      "name": "Dual Approach Strategy",
+      "step": 1,
+      "description": "Use a dual approach - apply dry fertilizer for below-critical level soils AND targeted liquid nutrition for yield influence",
+      "rationale": "By spoon feeding crops with precision liquid applications, a grower overcomes different root types and helps maximize their input investments"
+    }
+  ],
+
+  "lookupTables": {
+    "phosphorusResponse": {
+      "source": "Antonio P. Mallarino - Department of Agronomy, Iowa State University",
+      "description": "Phosphorus levels and probability of yield response to P fertilization",
+      "ranges": [
+        { "range": "VERY_LOW", "ppm": "0-8", "lbPerAcre": "0-16", "probabilityOfResponse": 80, "potentialYieldResponse": "+25 Bu/A Corn" },
+        { "range": "LOW", "ppm": "9-15", "lbPerAcre": "17-30", "probabilityOfResponse": 65, "potentialYieldResponse": "+20 Bu/A Corn" },
+        { "range": "OPTIMUM", "ppm": "16-20", "lbPerAcre": "31-40", "probabilityOfResponse": 25, "potentialYieldResponse": "~15 Bu/A Corn" },
+        { "range": "HIGH", "ppm": "21-30", "lbPerAcre": "41-60", "probabilityOfResponse": 5, "potentialYieldResponse": null },
+        { "range": "VERY_HIGH", "ppm": "31+", "lbPerAcre": "61+", "probabilityOfResponse": 1, "potentialYieldResponse": null }
+      ],
+      "criticalLevel": {
+        "description": "Below the CRITICAL LEVEL on all soil types",
+        "threshold": 20,
+        "unit": "ppm",
+        "note": "No statistical probability of yield increase when applying dry on majority of acres with CEC less than 20"
+      }
+    },
+    "potassiumResponse": {
+      "source": "Purdue University",
+      "description": "Potassium levels and probability of yield response to K fertilization",
+      "ranges": [
+        { "ppm": "0-40", "lbPerAcre": "0-80", "probabilityOfResponse": "85-100%", "potentialYieldResponse": "40%" },
+        { "ppm": "41-75", "lbPerAcre": "81-150", "probabilityOfResponse": "70-85%", "potentialYieldResponse": "30%" },
+        { "ppm": "76-105", "lbPerAcre": "151-210", "probabilityOfResponse": "40-70%", "potentialYieldResponse": "20%" },
+        { "ppm": "106-150", "lbPerAcre": "211-300", "probabilityOfResponse": "10-40%", "potentialYieldResponse": "10%" },
+        { "ppm": "151+", "lbPerAcre": "301+", "probabilityOfResponse": "0-10%", "potentialYieldResponse": "5%" }
+      ],
+      "criticalLevelByCEC": {
+        "description": "Critical level varies by CEC for Potassium - Deficient for optimal growth, yield loss likely",
+        "table": [
+          { "CEC": 5, "criticalK_ppm": 88, "criticalK_lbPerAcre": 175 },
+          { "CEC": 10, "criticalK_ppm": 100, "criticalK_lbPerAcre": 200 },
+          { "CEC": 20, "criticalK_ppm": 125, "criticalK_lbPerAcre": 250 },
+          { "CEC": 30, "criticalK_ppm": 150, "criticalK_lbPerAcre": 300 }
+        ]
+      },
+      "notes": [
+        "Below the CRITICAL LEVEL on all soil types",
+        "Below the CRITICAL LEVEL on CECs of 10 and above",
+        "No statistical probability of yield increase when applying dry"
+      ]
+    },
+    "potassiumSources": {
+      "soilMoistureDependency": {
+        "description": "Percent soil humidity required to keep potassium soluble (available to plant)",
+        "keyInsight": "Potassium Chloride (0-0-60) requires 85% soil wetness to be available. Potassium acetate is still available when soil dries out another 264.8%!",
+        "sources": [
+          { "source": "Potassium Acetate", "percentHumidityRequired": 23.3, "moistureDependency": "LEAST" },
+          { "source": "Potassium Carbonate", "percentHumidityRequired": 44.0, "moistureDependency": "LOW" },
+          { "source": "Dipotassium Phosphate", "percentHumidityRequired": 50.0, "moistureDependency": "LOW" },
+          { "source": "Potassium Thiosulfate", "percentHumidityRequired": 64.5, "moistureDependency": "MEDIUM" },
+          { "source": "Potassium Chloride (0-0-60)", "percentHumidityRequired": 85.0, "moistureDependency": "HIGH" },
+          { "source": "Potassium Sulfite", "percentHumidityRequired": 88.5, "moistureDependency": "HIGH" },
+          { "source": "Potassium Nitrate", "percentHumidityRequired": 93.2, "moistureDependency": "VERY_HIGH" },
+          { "source": "Monopotassium Phosphate", "percentHumidityRequired": 97.0, "moistureDependency": "VERY_HIGH" },
+          { "source": "Potassium Sulfate", "percentHumidityRequired": 97.2, "moistureDependency": "VERY_HIGH" }
+        ],
+        "takeaway": "Soil applied potassium acetate at planting and/or sidedress can effectively enter the plant and impact yields!"
+      },
+      "solubility": {
+        "description": "Solubility of potassium sources in g/100ml - Higher number = more crop available",
+        "sources": [
+          { "source": "Potassium Acetate", "solubility_g_per_100ml": 255.6, "availability": "MOST" },
+          { "source": "Potassium Citrate", "solubility_g_per_100ml": 154.0, "availability": "HIGH" },
+          { "source": "Potassium Hydroxide", "solubility_g_per_100ml": 121.0, "availability": "HIGH" },
+          { "source": "Potassium Carbonate", "solubility_g_per_100ml": 112.6, "availability": "HIGH" },
+          { "source": "Potassium Sulfite", "solubility_g_per_100ml": 107.0, "availability": "MEDIUM" },
+          { "source": "Potassium Thiosulfate", "solubility_g_per_100ml": 96.1, "availability": "MEDIUM" },
+          { "source": "Potassium Chloride", "solubility_g_per_100ml": 34.3, "availability": "LOW" },
+          { "source": "Potassium Nitrate", "solubility_g_per_100ml": 31.6, "availability": "LOW" },
+          { "source": "Potassium Borate", "solubility_g_per_100ml": 15.8, "availability": "VERY_LOW" },
+          { "source": "Potassium Sulfate", "solubility_g_per_100ml": 11.1, "availability": "LEAST" }
+        ]
+      },
+      "foliarAbsorption": {
+        "description": "Foliar absorption of potassium after 48 hours from organic and inorganic K carriers",
+        "source": "Journal of Plant Nutrition, 9(2), 143-157 (1986)",
+        "keyInsight": "Potassium Acetate has 40% faster absorption than other K carriers!",
+        "ranking": ["Acetate (BEST)", "Citrate", "Thiosulfate", "Chloride", "Sulfate", "Sulfite", "Nitrate (WORST)"],
+        "takeaway": "The faster a product is absorbed into the plant, the less is lost from evaporation. ONLY INGREDIENTS THAT ENTER THE PLANT CAN INFLUENCE YIELD."
+      }
+    },
+    "criticalLevels": {
+      "phosphorus": {
+        "test": "Bray P1",
+        "criticalLevel": 15,
+        "unit": "ppm",
+        "source": "Ohio State University"
+      },
+      "potassium": {
+        "test": "AA (Ammonium Acetate)",
+        "criticalLevel": 100,
+        "unit": "ppm",
+        "source": "Ohio State University"
+      }
+    },
+    "rootArchitecture": {
+      "source": "Beck's Root Reveal Research (since 2015)",
+      "types": [
+        {
+          "type": "vertical",
+          "angle": "60-80°",
+          "characteristics": ["Better drought/stress tolerance", "Better at reaching water/nutrients", "Highest bushel advantage"]
+        },
+        {
+          "type": "balanced",
+          "angle": "40-60°",
+          "characteristics": ["Optimal for sidedress/N applications", "Better nutrient uptake", "Average bushel advantage"]
+        },
+        {
+          "type": "horizontal",
+          "angle": "20-40°",
+          "characteristics": ["Better for no-till/poorly drained soils", "Not as good for higher populations", "Lowest bushel advantage"]
+        }
+      ],
+      "keyInsights": [
+        "Root type matters (angle, size, surface area)",
+        "Correct placement boosts yield up to 50 bu/ac",
+        "Sidedress, in-furrow, and 2x2 cover all hybrid types"
+      ]
+    },
+    "rootVolumeImpact": {
+      "source": "University of Illinois (Dr. Scott Foxhoven, Dr. Fred Below)",
+      "findings": [
+        {
+          "factor": "Root volume impact on yield",
+          "value": "up to 50 bushels per acre",
+          "context": "depending on soil fertility systems"
+        },
+        {
+          "factor": "Planting population impact",
+          "value": "2.5% decrease in root volume",
+          "context": "for every 1,000 plants per acre increase"
+        },
+        {
+          "factor": "Fertility placement response",
+          "value": "Smaller-rooted hybrids respond more positively to banded fertility applications than broadcast methods",
+          "reason": "Limited movement of phosphorus and potassium in soil makes precise placement near root zone more effective"
+        }
+      ]
+    }
+  },
+
+  "testimonials": [
+    {
+      "customer": "Kline Family Farms",
+      "location": "Hartford City, IN",
+      "quote": "We have been working the past several years with Yield Innovations to develop a systems approach for our unique farm. It's been a great yield journey, learning the agronomics behind WHY we are putting together the specific products into our system. We are seeing progress and excited for the future with Yield Innovations as a key partner."
+    },
+    {
+      "customer": "Simmons Family Farming Partnership",
+      "location": "Fairfield, NC",
+      "products": ["Elevate", "PodFiller"],
+      "quote": "We've used Elevate on our corn, soybeans and cotton and PodFiller on our soybeans and cotton for the past 5 years. We are still using them and will continue to because these products simply work."
+    },
+    {
+      "customer": "Josh Blazier",
+      "location": "London, OH",
+      "products": ["Elevate", "PodFiller"],
+      "yieldIncrease": "8 bu/A on soybeans",
+      "quote": "I've been using YieldBuilder foliars for three seasons, specifically Elevate and Podfiller on my soybeans. I was able to increase my soybean production across all acres by 8 bu/A. These two products will definitely continue to be a part of my system!"
+    },
+    {
+      "customer": "Zack Day",
+      "location": "Germantown, OH",
+      "quote": "I use Yield Innovations on my farm for several reasons. The knowledge to grow high yielding crops, providing a system to follow, foliar nutritional products that mix with everything without issues, even the naming of products is simple and easy to understand and remember."
+    },
+    {
+      "customer": "Mike Jackson",
+      "title": "Regional Sales Manager, Nano Yield",
+      "category": "NanoTech",
+      "quote": "Nanotechnology for ag; it's unique, consistent, and delivers. I've been thrilled to be part of the explosive growth and success of bringing it to the midwest, and am confident that this technology needs to be in every tank, every pass, and on every crop. Affordable and proven, nanotechnology pushes the boundaries of yield through enhanced delivery of farmer's inputs."
+    },
+    {
+      "customer": "M&R AG Services",
+      "title": "Yield Consultant",
+      "location": "Medaryville, IN",
+      "category": "Innovations",
+      "products": ["Humika", "HumiBond"],
+      "quote": "We have been selling Humika to our customers for the past seven years. From nitrogen stabilization to stress mitigation, the results on our sandy and stressful soils have been fantastic! We have never had any mixing issues and the quality has been great. When we heard Yield Innovations was creating HumiBond, taking one of our customer's favorite products, Humika and making it better with the addition of nanotechnology, we were pretty happy, to say the least."
+    },
+    {
+      "customer": "James & Lucas Craycraft",
+      "location": "Leesburg, OH",
+      "category": "LeafBond",
+      "products": ["TripleBond 2Q"],
+      "quote": "I started using TripleBond 2Q this spring. It was very easy to use and worked great, even in cold water!"
+    },
+    {
+      "customer": "H.E. Walter Farms",
+      "location": "Galion, OH",
+      "products": ["PodFiller"],
+      "quote": "We have been testing Podfiller for three years now and the yield monitor wins, Podfiller works. We have experienced consistent positive ROI with Podfiller and really like its new low use rate along with the addition of NanoBond 4Z Technology. Podfiller is a staple for our soybean program."
+    },
+    {
+      "customer": "Tom & Ryan Hutchings",
+      "location": "Eastern IN",
+      "category": "TAPS System",
+      "quote": "By using different products, whether it was planting time or foliar, tweaks to our nitrogen management, hybrid selection or whatever it was... the last two years our yields have just been UNBELIEVABLE! From where we have been the prior 10-20 years to the unbelievable jump we have made the past two years in 2022 and 2023... it's a testament to the products, the company, the relationship with the people. With The Agronomic Profit System from Yield Innovations, they create a personalized system for our farm. Everything we do is on purpose with an agronomic reason behind it."
+    },
+    {
+      "customer": "Keith & Dan Schmidt",
+      "location": "Eaton, OH",
+      "category": "TAPS System"
+    },
+    {
+      "customer": "Ben Kuhn",
+      "location": "Morristown, IN",
+      "quote": "Working with Ryan and team has been smooth from the very beginning. Their communication has always been great. They have brought us good value by listening to what we want to do and challenging us to try some things differently. The team works well together. If one of them doesn't know an answer to your question, they quickly find the person with the right answer. We will continue to work together in the future."
+    }
+  ],
+
+  "cropGrowthStages": {
+    "corn": {
+      "vegetativeStages": [
+        { "stage": "V2", "description": "2 leaves with visible collars" },
+        { "stage": "V5", "description": "5 leaves with visible collars" },
+        { "stage": "V10", "description": "10 leaves with visible collars" },
+        { "stage": "V14", "description": "14 leaves with visible collars" },
+        { "stage": "VT", "description": "Tassel fully visible" }
+      ],
+      "reproductiveStages": [
+        { "stage": "R1", "description": "Silking - visible silks on at least 50% of plants" },
+        { "stage": "R2", "description": "Blister stage - small white kernels 10-12 days after silking" },
+        { "stage": "R3", "description": "Milk stage - 18-20 days after silking, yellow kernels with milky white fluid, 80% moisture" },
+        { "stage": "R4", "description": "Dough stage - paste-like or dough kernels, 70% moisture, 24-26 days after silking" },
+        { "stage": "R5", "description": "Dent stage - stress now will reduce kernel weight, 60% moisture, 31-33 days after silking" },
+        { "stage": "R6", "description": "Physiological maturity - 66-70 days after silking, 35% moisture, 55-65 days after silking" },
+        { "stage": "Black Layer", "description": "30-35% moisture" }
+      ],
+      "nutrientRequirements": {
+        "VE_V4": { "N": "11%", "P": "7%", "K": "11%", "S": "10%", "Zn": "7%", "B": "6%", "Mn": "10%" },
+        "V6_V13": { "N": "50%", "P": "31%", "K": "48%", "S": "32%", "Zn": "38%", "B": "56%", "Mn": "44%" },
+        "V14_BlackLayer": { "N": "39%", "P": "62%", "K": "41%", "S": "58%", "Zn": "55%", "B": "38%", "Mn": "46%" }
+      },
+      "applicationWindows": {
+        "V2_V5": {
+          "applications": ["Sidedress N applications with Sidedress Additives (V2-V5)", "Foliar Nutritional Products (V3-V5)"]
+        },
+        "VT_R3": {
+          "applications": ["Fungicide applications"]
+        }
+      },
+      "keyFacts": [
+        "By V6: Ear girth and the number of rows around the ear is determined",
+        "Kernel rows long on the ear is determined over a long period of time, from approximately V7-V15",
+        "Between V1-VT (tassel), a new growth stage occurs every 4-5 days in May, 3-4 days in June, and 2-3 days in July"
+      ]
+    },
+    "soybean": {
+      "vegetativeStages": [
+        { "stage": "Germination", "description": "Begins when seed has imbibed 50% of its weight in water. Nutrients from cotyledons sustain plant during emergence for about 7-10 days" },
+        { "stage": "V2", "description": "Nodulation begins. Unifoliate node and first two trifoliate leaf nodes present. Roots infected with Rhizobium Japonicum and nodulation begins" },
+        { "stage": "V3-V5", "description": "Herbicide and Foliar Nutrition. Plants are about 7-12 inches tall. Total number of nodes may potentially be set" },
+        { "stage": "V6", "description": "Plants are about 12-14 inches tall, have seven nodes with unfolded leaves. New V stages can be appearing every three days now" }
+      ],
+      "reproductiveStages": [
+        { "stage": "R1", "description": "There is an open flower at any node on the main stem. R1 plants generally have 7-10 nodes. Vertical root growth rate sharply increases!" },
+        { "stage": "R2", "description": "Open flower at one of the two uppermost nodes" },
+        { "stage": "R3", "description": "3/16 inch pod at one of the four uppermost nodes. SPRAY: Fungicide/insecticide and PodFiller now!" },
+        { "stage": "R4", "description": "3/4 inch pod at one of the four uppermost nodes. Plants have between 13 and 20 nodes. Some individual pods on the lower nodes are full size" },
+        { "stage": "R5", "description": "Seed is 1/8 inch long in the pod at one of the 4 uppermost nodes" }
+      ],
+      "nutrientRequirements": {
+        "VE_V7": { "P": "20%", "K": "19%", "S": "15%", "B": "6%", "Mn": "10%", "Zn": "8%" },
+        "V8_R3": { "P": "19%", "K": "44%", "S": "38%", "B": "52%", "Mn": "36%", "Zn": "35%" },
+        "R4_R6": { "P": "61%", "K": "37%", "S": "47%", "B": "42%", "Mn": "54%", "Zn": "57%" }
+      }
+    },
+    "wheat": {
+      "scaleUsed": "Feekes Scale",
+      "stages": [
+        { "stage": "Germination", "description": "Emergence happens. First leaf has started growing" },
+        { "stage": "Feekes 1", "description": "Three leaves need to develop before tillering will begin" },
+        { "stage": "Feekes 2", "description": "Tillering initiation starts. Crown root system starts to develop" },
+        { "stage": "Winter Dormancy", "description": "Metabolic inactivity with little to no above ground growth" },
+        { "stage": "Feekes 4", "description": "Spring green-up begins. Ideal time to make spring applications: 1. Nitrogen and N additives, 2. Palisade EC, 3. Herbicide applications for weed control" },
+        { "stage": "Feekes 5", "description": "Potential number of spikelets is determined. Pseudo-stem is strongly erect with developing head pushing into pseudo-stem. Second nitrogen application could be made at this time" },
+        { "stage": "Feekes 6", "description": "Jointing. First stem node is visible during this stage resulting in stem elongation. Can no longer apply 2,4-D or Dicamba" },
+        { "stage": "Feekes 7", "description": "Second node and second to last leaf should be visible" },
+        { "stage": "Feekes 8/9", "description": "Flag Leaf is visible, contributing 50-75% of photosynthesis required for developing grain. First Fungicide application can be made with HeadFiller" },
+        { "stage": "Feekes 10", "description": "Boot Stage - the wheat head is inside the leaf sheath giving a swollen appearance" },
+        { "stage": "Feekes 10.1-10.5", "description": "Heading Stage - all heads are out by 10.5" },
+        { "stage": "Feekes 10.5.1-10.5.3", "description": "Flowering occurs during these stages. 10.5.3 occurs when flowering is complete at the base. Miravis Ace and GrainFiller should be applied from 50% head emergence (10.3) through 10.5.2" }
+      ],
+      "vernalization": {
+        "description": "A physiological process that wheat plants must undergo to reach reproductive stages (produce seed)",
+        "requirement": "Six to eight week period of temperatures below 48°F",
+        "note": "Without the cold period, winter wheat will remain in vegetative growth stages and never produce seed"
+      },
+      "nutrientRequirements": {
+        "earlyStages": { "N": "30%", "P": "20%", "K": "20%", "S": "12%" },
+        "feekes6_10": { "N": "50%", "P": "20%", "K": "60%", "S": "40%" },
+        "feekes10_maturity": { "N": "20%", "P": "70%", "K": "20%", "S": "48%" }
+      }
+    }
+  },
+
+  "nutrientMobility": {
+    "description": "The 'right place' for nutrient application is determined by each nutrient's mobility in the soil",
+    "categories": [
+      {
+        "mobility": "MOBILE",
+        "nutrients": ["Nitrogen (N)", "Sulfur (S)", "Manganese (Mn)", "Boron (B)"],
+        "uptakeProcess": "MASS FLOW - nutrients move in soil water to the plant's roots passively",
+        "placement": "Middle of a 30\" Row",
+        "applicationMethods": ["sidedress", "broadcast"]
+      },
+      {
+        "mobility": "SOMEWHAT_MOBILE",
+        "nutrients": ["Potassium (K)", "Calcium (Ca)"],
+        "uptakeProcess": "MASS FLOW and DIFFUSION - nutrient moves from area of higher concentration to lower concentration near roots",
+        "placement": "2x2, Y-Drop, can be placed in the middle of 30\" row if using potassium acetate",
+        "applicationMethods": ["2x2", "Y-Drop"],
+        "note": "K mobility largely depends on the K source"
+      },
+      {
+        "mobility": "IMMOBILE",
+        "nutrients": ["Zinc (Zn)", "Phosphorus (P)", "Copper (Cu)", "Iron (Fe)", "Magnesium (Mg)"],
+        "uptakeProcess": "ROOT INTERCEPTION or ACTIVE TRANSPORT - roots grow toward nutrients and make contact",
+        "placement": "In-Furrow, 2x2, Y-Drop Only",
+        "applicationMethods": ["in-furrow", "2x2", "Y-Drop"]
+      }
+    ],
+    "inPlantMobility": {
+      "boron": {
+        "mobile": false,
+        "implication": "Boron will only affect the plant parts it touches - it cannot redistribute to new growth. Requires steady supply from roots throughout season."
+      }
+    },
+    "placementTakeaway": "Sidedressing mobile nutrients through a coulter in the middle of a 30\" row is the correct placement. The addition of Y-Drops to your sidedress rig for application of somewhat mobile and immobile nutrients will satisfy the placement requirements while increasing nutrient uptake efficiency!"
+  },
+
+  "soilDeficiencyStatistics": {
+    "source": "A&L Great Lakes Labs and Golden Harvest Studies",
+    "zinc": {
+      "greatLakesRegion": "51.8% of soils test low",
+      "indiana": "56.1% low",
+      "ohio": "64.9% low"
+    },
+    "boron": {
+      "greatLakesRegion": "Over 60% of soils test low",
+      "goldenHarvestStudy": {
+        "years": "2016-2017",
+        "sampleSize": "1200+ Midwest farms",
+        "finding": "84% tested low to very low in boron"
+      }
+    },
+    "variableRateImpact": "Variable rate technology inadvertently caused a micronutrient apocalypse - prior to VR, it was common to add micronutrients to straight-rate dry fertilizer applications. That practice largely stopped with VR adoption."
+  },
+
+  "nutrientAvailability": {
+    "potassiumSolubility": {
+      "source": "Research data from 1986",
+      "potassiumChloride_0060": {
+        "soilMoistureRequired": "85%",
+        "implication": "Soil must be 85% saturated with water for broadcast potash to become plant-available. During reproductive stages when K demand is highest, soil is rarely this wet."
+      },
+      "potassiumAcetate": {
+        "soilMoistureRequired": "23%",
+        "absorptionAdvantage": "40% faster foliar absorption than all other K carriers",
+        "solubility": "Highly soluble - still available when soil is 264.8% drier than needed for 0-0-60",
+        "comparisonTo0060": "Available at 23% soil moisture vs 85% required for potash - effective in much drier conditions"
+      },
+      "potassiumHydroxide": {
+        "solubility": "10x more soluble than potassium sulfate"
+      }
+    },
+    "phosphorusAbsorption": {
+      "orthophosphate": "100% plant-available form",
+      "polyphosphate": "Must convert to ortho before plant uptake",
+      "acetateAdvantage": "Acetate forms get into the plant 40% faster than other forms"
+    }
+  },
+
+  "nutrientTimingDetail": {
+    "corn": {
+      "potassium": {
+        "byV4": "11%",
+        "byV13": "48%",
+        "afterV14": "41%",
+        "insight": "What are you doing ON PURPOSE to ensure the 48% demand by V13 is met?"
+      },
+      "phosphorus": {
+        "V4_V13": "31%",
+        "afterV14": "62%",
+        "insight": "High P demand late - sidedress is another opportunity to spoon feed available P"
+      }
+    },
+    "soybean": {
+      "reproductiveStages": {
+        "potassium": "81%",
+        "sulfur": "85%",
+        "manganese": "90%",
+        "zinc": "92%",
+        "boron": "94%",
+        "insight": "All five nutrients are in very high demand during reproduction - is it safe to say we need to rethink how we fertilize soybeans?"
+      }
+    },
+    "wheat": {
+      "phosphorus": {
+        "preStemElongation": "Nearly 30%",
+        "insight": "Lack of available phosphorus during vegetation will reduce tiller formation, directly impacting yield"
+      }
+    }
+  },
+
+  "diseases": {
+    "rootRot": {
+      "step": 3,
+      "description": "Root rots from Phytophora, Fusarium, Rhizoctonia and Pythium are yield robbers every year",
+      "prevalence": {
+        "corn": "10-30% of roots rotted and not functioning by reproductive stages",
+        "soybean": "5-20% of roots rotted and not functioning by reproductive stages"
+      },
+      "yieldImpact": "Even modest damage of 10-20% (very common) can lead to substantial yield losses",
+      "whyOverlooked": "To identify root rot, roots must be dug and evaluated. This is not a very common practice. By the time this is seen, the damage is done.",
+      "pathogens": [
+        { "name": "Pythium Irregulare", "type": "Pythium species" },
+        { "name": "Pythium Ultimum", "type": "Pythium species" },
+        { "name": "Pythium Sylvaticum", "type": "Pythium species" },
+        { "name": "Fusarium Oxysporum", "type": "Fusarium" },
+        { "name": "Rhizoctonia Solani", "type": "Rhizoctonia" },
+        { "name": "Phytophora", "type": "Phytophora" }
+      ],
+      "tapsRecommendation": {
+        "components": [
+          "High plant potassium levels",
+          "Using Ethos Elite in-furrow (FMC Product)"
+        ],
+        "assumption": "Using quality seed with built-in genetic resistance and the best fungicide seed treatments. By itself, this is not enough to impact root health season long."
+      },
+      "potassiumBenefits": {
+        "source": "Iowa State University Extension and Outreach (David Wright, Antonio P. Mallarino, Andrew Lenssen)",
+        "keyFinding": "Potassium deficient plants are more susceptible to root rots",
+        "mechanisms": [
+          {
+            "benefit": "Strengthens Cell Walls",
+            "description": "Potassium is a key nutrient that helps to build stronger plant cell walls that better resist disease pathogens"
+          },
+          {
+            "benefit": "Regulates Plant Natural Defenses",
+            "description": "Adequate plant potassium levels help regulate production of antimicrobial compounds known as phytoalexins that slow pathogen growth"
+          },
+          {
+            "benefit": "Regulates Stomates and Osmotic Balance",
+            "description": "Improves water use efficiency, creating a more hydrated plant that is less prone to disease"
+          },
+          {
+            "benefit": "Better Root Branching",
+            "description": "Adequate plant potassium levels create better root branching and more prolific roots. More branching and fine root hairs = more resilient to stress and infection"
+          }
+        ]
+      }
+    },
+    "foliarDiseases": {
+      "step": 4,
+      "diseasesControlled": ["NCLB (Northern Corn Leaf Blight)", "Grey Leaf Spot", "Common Rust", "Tar Spot"],
+      "crownRotImpact": "A diseased crown from crown rot disrupts the flow of both water and nutrients to the plant"
+    }
+  },
+
+  "products": [
+    {
+      "id": "prod_001",
+      "name": "Ethos Elite LFR",
+      "manufacturer": "FMC",
+      "type": "Foundational",
+      "category": "Insecticide/Biofungicide",
+      "step": 3,
+      "description": "Combines Ethos Biofungicide and Capture LFR into an in-furrow product so critical to yield that it is Foundational to The Agronomic Profit System",
+      "purpose": "Reduction of root rot. Suppresses yield-robbing root diseases of Phytophora, Pythium, Rhizoctonia, Fusarium",
+      "benefits": [
+        "Protects against insect pests and soilborne diseases",
+        "Unique insecticide and root colonizing biofungicide premix",
+        "Extends protection beyond seed treatment",
+        "Achieves healthier, more uniform stand"
+      ],
+      "applicationMethod": "In-Furrow ONLY",
+      "rates": [
+        { "rowSpacing": "30 inch rows", "rate": "5 oz/A" },
+        { "rowSpacing": "15 inch rows", "rate": "6.8 oz/A" }
+      ],
+      "crops": ["corn", "soybean"],
+      "timing": "At planting"
+    },
+    {
+      "id": "prod_002",
+      "name": "Xyway LFR",
+      "manufacturer": "FMC",
+      "type": "Foundational",
+      "category": "Fungicide",
+      "step": 4,
+      "activeIngredient": "Flutriafol",
+      "description": "FMC's proprietary fungicide with Flutriafol active ingredient for proactive disease protection from inside/out",
+      "keyAdvantages": [
+        {
+          "advantage": "Longest Lasting Disease Control",
+          "description": "No other fungicide active ingredient moves in the plant nor lasts as long as Flutriafol",
+          "data": "Highest combination of residual (half-life in days) and mobility (TSCF) among all fungicide groups"
+        },
+        {
+          "advantage": "Proactive Control of Foliar Leaf Diseases",
+          "description": "Most fungicides last 14-28 days. When flutriafol is applied at planting via Xyway, it persists in providing control of foliar leaf diseases season long"
+        },
+        {
+          "advantage": "Direct Impact to Crown and Stalk Health",
+          "description": "Proactively managing crown rot creates a crop capable of better mitigating common abiotic stresses"
+        }
+      ],
+      "flutiafolData": {
+        "source": "Michigan State University studies (2019, 2020, 2021)",
+        "finding": "Less than 1 ppm of Flutriafol is what is needed to control foliar leaf diseases",
+        "applicationMethods": ["2x2", "in-furrow", "0x0 with 5 gpa water as carrier"],
+        "result": "When applied at planting, flutriafol in leaves far exceeded required levels all the way up to and including leaves just below the tassel"
+      },
+      "diseaseProtection": {
+        "foliar": {
+          "diseases": ["NCLB", "Grey Leaf Spot", "Common Rust", "Tar Spot"],
+          "reduction": "80% reduction vs untreated"
+        },
+        "stalk": true,
+        "crownRot": true
+      },
+      "applicationMethod": ["2x2", "in-furrow"],
+      "rate": "15.2 fl oz/A at planting",
+      "crops": ["corn"],
+      "timing": "At planting"
+    },
+    {
+      "id": "prod_003",
+      "name": "Vitaliz Gold",
+      "family": "YieldStarter",
+      "type": "Personalized",
+      "category": "Row Starter",
+      "step": 2,
+      "tagline": "The Soil Health Starter",
+      "description": "The premier in-furrow SOIL HEALTH STARTER that incorporates plant available nutrients with the latest technology for maximum uptake and soil health efficiency",
+      "analysis": "8-19-3-1S-.46Zn",
+      "ingredients": [
+        "8-19-3-1S with an 80/20 blend of orthophosphate to polyphosphate",
+        "Potassium Acetate",
+        "NanoBond 4Z (Nanoliquid technology)",
+        "EDTA chelated Zinc",
+        "Humika (NEW for 2026)",
+        "Seaweed Kelp Extract Biostimulant (NEW)"
+      ],
+      "benefits": [
+        "HumiBond with Humika - industry leading humic/fulvic acid with 7+ bu/A track record on corn",
+        "NanoBond 4Z - 3.8 bu/A increase in replicated research (AgriTech Consulting)",
+        "Seaweed Kelp Extract - food source for soil biology and powerful biostimulant for abiotic stress tolerance",
+        "Potassium Acetate - most soluble (available) form of potassium",
+        "Humika has CEC of 306, improves soil structure, increases root and beneficial fungal growth, accelerates soil microbiology"
+      ],
+      "derivedFrom": "Phosphoric Acid, Urea, Potassium Acetate, Potassium Hydroxide, Ammonia, Ammonium Thiosulfate, Zinc EDTA (Contains Beneficial Substances: Humika, NanoBond 4Z, Seaweed Kelp Extract)",
+      "applicationMethod": "In-Furrow ONLY",
+      "rates": [{ "rate": "3-4 Gal/A" }],
+      "crops": ["corn", "soybean"],
+      "timing": "At planting",
+      "poweredBy": "HumiBond"
+    },
+    {
+      "id": "prod_004",
+      "name": "Vitaliz Silver",
+      "family": "YieldStarter",
+      "type": "Personalized",
+      "category": "Row Starter",
+      "step": 2,
+      "tagline": "#1 Selling In-Furrow Starter",
+      "description": "The premier in-furrow row starter for your tougher acres, including some of the very best ingredients and latest technology to enhance crop uptake",
+      "analysis": "8-19-3-1S-.46Zn",
+      "ingredients": [
+        "Potassium Acetate Biostimulant with 80/20 blend of orthophosphate to polyphosphate",
+        "NanoBond NanoLiquid technology",
+        "Zinc & Sulfur",
+        "Fulvic Acid",
+        "Additional Biostimulants"
+      ],
+      "benefits": [
+        "Potassium Acetate is the most soluble form of potassium",
+        "NanoBond 4Z increases yield and ROI",
+        "Fulvic Acid works as catalyst to stimulate biological activity and sequesters cations to increase P availability",
+        "Sulfur improves soil structure and helps meet early season demand",
+        "Zinc critical for early and vigorous root growth and enzyme activation (4 gal/A includes equivalent of 1 qt/A EDTA Zinc)",
+        "Orthophosphate - 80% of P is 100% available immediately, 20% time-released as it converts"
+      ],
+      "derivedFrom": "Phosphoric Acid, Ammonium Polyphosphate, Urea, Potassium Hydroxide, Ammonia, Ammonium Thiosulfate, Potassium Acetate, Zinc EDTA (CONTAINS BENEFICIAL SUBSTANCES: Fulvic Acid and NanoBond 4Z)",
+      "applicationMethod": "In-Furrow ONLY",
+      "rates": [{ "rate": "3-4 Gal/A" }],
+      "crops": ["corn", "soybean"],
+      "timing": "At planting",
+      "poweredBy": "NanoBond 4Z",
+      "testimonial": {
+        "customer": "Tim Mangan",
+        "location": "Jamestown, OH",
+        "quote": "I've been using Vitaliz Silver for the last four years. As new technologies emerge, they just add it in so I know I'm always using the best in-furrow starter. Since I've been using Vitaliz Silver, I've noticed my corn flying out of the ground with a greener, healthier and more robust look as compared to untreated."
+      },
+      "researchData": {
+        "source": "Agri-Tech Consulting (2022)",
+        "finding": "NanoLiquid technology used in VITALIZ Silver resulted in an additional 3.8 Bu/A in 4 replications"
+      }
+    },
+    {
+      "id": "prod_005",
+      "name": "Energiz Bolt",
+      "family": "YieldStarter",
+      "type": "Personalized",
+      "category": "Row Starter",
+      "step": 2,
+      "tagline": "Go Anywhere Value Starter",
+      "description": "This 'go anywhere' in-furrow row starter incorporates the ingredients that are needed on the majority of acres - great value for the dollar spent",
+      "analysis": "8-19-3-1S-.2Zn",
+      "ingredients": [
+        "A balanced ortho/poly blend of phosphate",
+        "Low salt N-P-K formulation",
+        "Zinc & Sulfur",
+        "Fulvic Acid + Seaweed Extract"
+      ],
+      "benefits": [
+        "Balanced ortho/poly blend provides BOTH 100% available P as well as time-released P for later availability",
+        "Fulvic Acid helps penetrate and translocate nutrients throughout the plant",
+        "Fulvic Acid stimulates biological activity on tougher acres and sequesters cations - great for fields higher in Magnesium",
+        "Seaweed extract provides available food source for soil biology, speeds residue decomposition and provides stress mitigation",
+        "Tremendous value for the dollar spent"
+      ],
+      "derivedFrom": "Ammonium Polyphosphate, Ammonium Thiosulfate, Urea, Phosphoric Acid, Potassium Hydroxide, Zinc EDTA (CONTAINS BENEFICIAL SUBSTANCES: Fulvic Acid and Seaweed Extract)",
+      "applicationMethod": "In-Furrow ONLY",
+      "rates": [{ "rate": "3-5 Gal/A" }],
+      "crops": ["corn", "soybean"],
+      "timing": "At planting",
+      "didYouKnow": "Seaweed Kelp Extract is a food source for soil microbes, providing stress mitigation on the tough clay acres in your fields.",
+      "idealFor": "Fields with what feels like 27 soil types - meets in the middle to stimulate biological activity on tough acres AND spoon-feed forms that come available later on better soils",
+      "spikeOptions": [
+        { "product": "HumiBond", "rate": "1 pt/A", "benefit": "Maximize soil health with both nanotechnology and Humica" },
+        { "product": "NanoBond Ka", "rate": "4 oz/A", "benefit": "Additional potassium for K-deficient fields" }
+      ]
+    },
+    {
+      "id": "prod_006",
+      "name": "Energiz Spark",
+      "family": "YieldStarter",
+      "type": "Personalized",
+      "category": "Row Starter",
+      "step": 2,
+      "tagline": "The Customization King",
+      "description": "Cost effective in-furrow YieldStarter solution offering the ultimate convenience for those wanting to minimize upfront cost OR wanting a base starter that can be completely personalized by spiking additional ingredients",
+      "analysis": "8-19-3-1S-.2Zn",
+      "ingredients": [
+        "A balanced ortho/poly blend of phosphate",
+        "Sulfur and Zinc included in the blend"
+      ],
+      "benefits": [
+        "Very cost effective source of plant nutrition for uniform corn start",
+        "Can serve as carrier for other in-furrow options proven to increase plant stands, yields, and ROI (Ethos Elite, SugarKick, HumiBond, NanoBond 4Z, NanoBond Ka)"
+      ],
+      "derivedFrom": "Ammonium Polyphosphate, Ammonium Thiosulfate, Urea, Phosphoric Acid, Potassium Hydroxide, Zinc EDTA",
+      "applicationMethod": "In-Furrow ONLY",
+      "rates": [{ "rate": "3-5 Gal/A" }],
+      "crops": ["corn", "soybean"],
+      "timing": "At planting",
+      "customizationIdeas": [
+        { "product": "NanoBond Ka", "rate": "4oz/A", "when": "on low testing K fields or to build plant K levels" },
+        { "product": "NanoBond 4Z", "rate": "4oz/A", "when": "to increase plant uptake efficiency" },
+        { "product": "HumiBond", "rate": "1pt/A", "when": "on sandy soils or tough clays for yield, nutrient holding/delivery, improved soil structure" }
+      ]
+    },
+    {
+      "id": "prod_007",
+      "name": "NanoBond Zn",
+      "family": "NanoTech",
+      "type": "Personalized",
+      "category": "Micronutrient",
+      "step": 6,
+      "description": "Liquid EDTA Zinc plus NanoBond 4Z formulated together to create unparalleled efficiency in plant uptake and crop response. Zn is loaded onto nanoparticles first, then EDTA protects Zn's identity.",
+      "analysis": "Zinc (Zn) 9.0%, 9.0% Chelated Zinc (Zn)",
+      "ingredients": ["Zinc EDTA", "NanoBond 4Z"],
+      "benefits": [
+        "Zn is vital to plant systems that directly relate to YIELD",
+        "Activates enzyme reactions in both corn and soybeans",
+        "Stimulates root and shoot growth throughout the season",
+        "Vital for chlorophyll production",
+        "NanoBond 4Z opens pathway of endocytosis - cells rapidly absorb many Zn-loaded nanoparticles at once"
+      ],
+      "derivedFrom": "Zinc EDTA (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)",
+      "applicationMethod": ["2x2", "Y-Drop", "Foliar"],
+      "rates": [
+        { "method": "2x2/2x2x2", "rate": "1-2 pts/A" },
+        { "method": "Y-Drop (sidedress timing)", "rate": "1-2 qts/A" },
+        { "method": "Foliar (pre-tassel to R3)", "rate": "1 qt/A", "note": "with or without fungicide" }
+      ],
+      "crops": ["corn", "soybean"],
+      "timing": "Multiple windows",
+      "marketData": {
+        "source": "A & L Great Lakes Laboratories (2023)",
+        "finding": "51.8% of all soil tests in Great Lakes Region tested LOW in Zn. IN showed 56.1% LOW, OH showed 64.9% LOW - most deficient micronutrient tested"
+      }
+    },
+    {
+      "id": "prod_008",
+      "name": "NanoBond B",
+      "family": "NanoTech",
+      "type": "Personalized",
+      "category": "Micronutrient",
+      "step": 6,
+      "description": "Liquid Boron plus NanoBond 4Z formulated together to create unparalleled efficiency in plant uptake and crop response",
+      "analysis": "Boron (B) 10.0%",
+      "ingredients": ["Boric Acid", "NanoBond 4Z"],
+      "benefits": [
+        "B is vital to plant systems that directly relate to YIELD",
+        "In Corn: critical for pollination process, specifically silk elongation, plays vital role in grain fill and tip kernel retention",
+        "In Soybeans: critical for flower and pod retention - typically abort up to 65% of flowers, retaining even a small percentage through increased B can enormously benefit yield",
+        "NanoBond 4Z opens pathway of endocytosis for rapid B uptake"
+      ],
+      "derivedFrom": "Boric Acid (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)",
+      "applicationMethod": ["Sidedress", "Foliar"],
+      "rates": [
+        { "method": "Sidedress (middle of row)", "rate": "1-2 qts/A" },
+        { "method": "Foliar (with fungicide at V5 or VT-R3)", "rate": "1 pt/A" },
+        { "method": "Foliar with Elevate", "rate": "8-12 oz/A", "note": "to maximize flower retention" },
+        { "method": "Soybean - PodFiller spike", "rate": "8 oz/A", "note": "to maximize pod retention" },
+        { "method": "Stand-alone vegetative (with/without herbicides)", "rate": "1 pt/A" }
+      ],
+      "crops": ["corn", "soybean"],
+      "timing": "Sidedress or Foliar windows"
+    },
+    {
+      "id": "prod_009",
+      "name": "NanoBond Mn",
+      "family": "NanoTech",
+      "type": "Personalized",
+      "category": "Micronutrient",
+      "step": 6,
+      "description": "Liquid Manganese with EDTA chelation and NanoBond 4Z for game-changing efficiency in addressing Mn needs",
+      "analysis": "Manganese (MN) 6.0%",
+      "ingredients": ["Manganese EDTA", "NanoBond 4Z"],
+      "benefits": [
+        "Necessary crop nutrient in key plant systems",
+        "Improves photosynthesis & respiration - adequate Mn maximizes recovery from daytime stressors through nighttime respiration",
+        "Improves herbicide metabolism - Mn deficient plants have reduced ability to metabolize herbicide chemistries quickly",
+        "Enzyme activation - many plant growth processes activated with Mn as key component",
+        "Fields with pH > 7.0 induce Mn deficiency"
+      ],
+      "derivedFrom": "Manganese EDTA (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)",
+      "applicationMethod": ["Foliar", "2x2"],
+      "rates": [
+        { "method": "Foliar (corn)", "rate": "1-2 pts/A" },
+        { "method": "Banded 2x2/2x2x2 (corn)", "rate": "1-2 pts/A" },
+        { "method": "Foliar (soybean)", "rate": "1-2 pts/A", "note": "Use higher rate for high pH induced deficiencies" }
+      ],
+      "crops": ["corn", "soybean"],
+      "timing": "Foliar or 2x2 applications",
+      "soilCondition": "Especially important when soil pH > 7.0"
+    },
+    {
+      "id": "prod_010",
+      "name": "Nano DryCoat",
+      "family": "NanoTech",
+      "type": "Personalized",
+      "category": "Fertilizer Coating",
+      "step": 6,
+      "description": "Revolutionary dry fertilizer coating technology that improves overall uptake of nutrients while increasing yields. Sprayable coating applied to dry granular fertilizer during blending.",
+      "ingredients": ["Flexible biodegradable copolymer", "Nanoparticles"],
+      "benefits": [
+        "Corn yield increases of 10-12 Bu/A",
+        "Soybean yield increases of 4-6 Bu/A",
+        "Provides 3:1 ROI from enhanced yield and crop quality",
+        "Reduces 99% of dust in blending/manufacturing",
+        "Increases nutrient uptake and efficiency",
+        "Similar nitrogen volatilization reduction as leading stabilized nitrogen products",
+        "Solubilizes dry fertilizer faster than untreated",
+        "Coated granules less reactive with other soil elements - remain in 'loaded' state for plant uptake",
+        "Nutrients load onto nanoparticles reducing environmental losses",
+        "Improves nutrient distribution in soil - less salt toxicity for new crops, better root establishment"
+      ],
+      "derivedFrom": "Biodegradable copolymer with nanoparticles",
+      "applicationMethod": "Spray onto dry granular fertilizer during blending",
+      "rates": [{ "rate": "108 oz/Ton" }],
+      "crops": ["corn", "soybean"],
+      "timing": "During fertilizer blending",
+      "differentiators": [
+        "Highly flexible and biodegradable coating - applies to any size or shape fertilizer particle",
+        "Cures rapidly without heat or special equipment",
+        "Dissolves rapidly unlike plastic polycarbonate-urethan coatings (PCUs) or sulfur coated urea (SCU)",
+        "Opens endocytosis pathway for plant cell entry - revolutionary vs other polymers"
+      ],
+      "researchData": {
+        "metric": "Nitrogen Fertilizer Loss (%)",
+        "comparison": [
+          { "treatment": "Urea + Nano DryCoat", "loss_0_36hrs": 5.8, "loss_36_72hrs": 9.9 },
+          { "treatment": "Leading N Stabilization Tech", "loss_0_36hrs": 6.4, "loss_36_72hrs": 11.0 },
+          { "treatment": "Urea (untreated)", "loss_0_36hrs": 15.1, "loss_36_72hrs": 23.7 }
+        ]
+      }
+    },
+    {
+      "id": "prod_011",
+      "name": "JumpStart SB",
+      "family": "YieldStarter",
+      "type": "Personalized",
+      "category": "Row Starter",
+      "step": 2,
+      "cropSpecific": "soybean",
+      "description": "An in-furrow product specifically designed to enhance early season soybean growth. Contains amino acid derived polymer, biostimulants and organic acid extracts with auxin-like properties. Does not contain traditional fertilizer but stimulates soil biology to mine fertility.",
+      "analysis": "0-0-0",
+      "ingredients": [
+        "Amino Acids",
+        "Amino acid metabolites",
+        "Low molecular weight organic acids"
+      ],
+      "benefits": [
+        "4.3 Bu/A average yield increase in third party replicated Midwest trials (LSD of 2.3 - statistically significant)",
+        "Positively influences the rhizosphere - root exudates inhibit harmful microbes and promote beneficial microbes",
+        "Includes both Organic Acids and Amino Acids that alter soil physical/chemical properties",
+        "Amino acid derived polymer becomes food for soil microbes within 30 days for continued nutrient cycling"
+      ],
+      "derivedFrom": "Amino Acids, amino acid metabolites, low molecular weight organic acids",
+      "applicationMethod": "In-Furrow",
+      "rates": [{ "rate": "12.8 oz/A", "note": "Add to water as carrier. 1 gallon treats 10 acres" }],
+      "crops": ["soybean"],
+      "timing": "At planting",
+      "agronomicReasoning": "Plants modify surrounding soil by root exudates - fluids that create symbiotic relationships with soil biology. Challenge is it takes time for plants to grow large enough to produce significant exudates. JumpStart SB provides organic acids and amino acids to feed roots what exudates they're not yet producing.",
+      "spikeOptions": [
+        { "product": "Ethos Elite", "rate": "5 oz/A", "benefit": "Root rot control and increased stand establishment" },
+        { "product": "HumiBond", "rate": "1 pt/A", "benefit": "Soil health benefits plus documented yield increase from Humica" },
+        { "product": "Zeronate (FMC)", "benefit": "Control of Rhizoctonia root rot and activity on nematodes" }
+      ]
+    },
+    {
+      "id": "prod_012",
+      "name": "NKreaSe",
+      "family": "NSide",
+      "type": "Personalized",
+      "category": "Sidedress/2x2 Additive",
+      "step": 2,
+      "tagline": "Thio-Sul Replacement",
+      "description": "NEW AND IMPROVED for 2026! Combines Thio-Sul + HumiBond (Humika) + NanoBond Ka. Your total Thio-Sul replacement product with potassium acetate convenience included.",
+      "analysis": "7-0-6-17S",
+      "ingredients": [
+        "Ammonium Thiosulfate",
+        "Potassium Thiosulfate",
+        "Potassium Acetate",
+        "Humika (Humic/Fulvic Acids plus trace minerals)",
+        "NanoBond 4Z"
+      ],
+      "benefits": [
+        "Humika as sidedress additive: Beck's PFR Proven with 82% Win Rate and +3.5 bu/A yield increase",
+        "NanoLiquid technology to UAN: +6.6 bu/A (Precision Planting 2-year data)",
+        "NanoBond 4Z in 2x2: 91% ROI win rate and +4 bu/A (Beck's PFR Proven 3-year data)",
+        "By V4: corn needs 11% of K and 10% of S | By V13: 48% of K and 32% of S",
+        "Humika CEC of 306 provides N stabilization for both NH4+ and K+",
+        "NanoBond 4Z improves N use efficiency by reducing leaching"
+      ],
+      "derivedFrom": "Ammonium Thiosulfate, Potassium Thiosulfate, Potassium Acetate (CONTAINS BENEFICIAL SUBSTANCES: Humika (Humic/Fulvic Acids plus trace minerals, NanoBond 4Z))",
+      "applicationMethod": ["2x2", "Sidedress", "Y-Drop", "TopDress"],
+      "rates": [
+        { "method": "2X2/2x2x2", "rate": "1-6 gal/A" },
+        { "method": "Sidedress/Y-Drop", "rate": "1-6 gal/A" },
+        { "method": "TopDress (streamer bar)", "rate": "2-4 gal/A", "note": "2 gal/A per N pass, or 4 gal/A if single N application" }
+      ],
+      "crops": ["corn", "wheat"],
+      "timing": "2x2 at planting or sidedress V2-V5",
+      "poweredBy": "HumiBond",
+      "competitorReplacement": "Thio-Sul",
+      "agronomicReasoning": "It's time to rethink sulfur management - it's NOT just about nitrogen and sulfur at sidedress time. Potassium controls respiration, which is the vehicle the plant uses to move nutrients throughout the plant. Thio-Sul's main challenge is both N and S components are highly leachable and prone to losses. NKreaSe = Thio-Sul + Potassium Acetate + HumiBond + NanoBond 4Z = Thio-Sul Reimagined."
+    },
+    {
+      "id": "prod_013",
+      "name": "SideMate",
+      "family": "NSide",
+      "type": "Personalized",
+      "category": "Sidedress/2x2 Additive",
+      "step": 2,
+      "description": "A high Sulfur load UAN additive for beside the row, sidedress, Y-Drop or topdress applications. Designed to replace Ammonium Thiosulfate (ATS) with distinct advantages.",
+      "analysis": "11-0-0-24S",
+      "ingredients": [
+        "Ammonium Thiosulfate",
+        "Fulvic Acid",
+        "NanoBond 4Z"
+      ],
+      "benefits": [
+        "Sulfur maximizes nitrogen use efficiency",
+        "NanoBond 4Z proven to increase ROI in UAN (Beck's PFR 2022: +$9.05/A ROI, +2.5 bu/A | PTI 2022: +$11.18/A ROI, +2.9 bu/A)",
+        "Fulvic Acid energizes soil bioactivity, improves P uptake and efficiency"
+      ],
+      "derivedFrom": "Ammonium Thiosulfate (CONTAINS BENEFICIAL SUBSTANCES: Fulvic Acid and NanoBond 4Z)",
+      "applicationMethod": ["2x2", "Sidedress", "Y-Drop", "TopDress"],
+      "rates": [
+        { "method": "2X2/2x2x2", "rate": "1-4 gal/A" },
+        { "method": "Sidedress/Y-Drop", "rate": "1-4 gal/A" },
+        { "method": "TopDress", "rate": "1-4 gal/A", "note": "with each N application" }
+      ],
+      "crops": ["corn"],
+      "timing": "2x2 at planting or sidedress",
+      "poweredBy": "NanoBond 4Z",
+      "competitorReplacement": "Ammonium Thiosulfate (ATS)"
+    },
+    {
+      "id": "prod_014",
+      "name": "SideAgVantage Max",
+      "family": "NSide",
+      "type": "Personalized",
+      "category": "Sidedress/2x2 Additive",
+      "step": 2,
+      "tagline": "K-Focused Sidedress",
+      "description": "NEW AND IMPROVED! Humika + K + S formula for overall Potassium management strategy addressing specific crop challenges for higher yields.",
+      "analysis": "0-0-16-5S",
+      "ingredients": [
+        "Potassium Thiosulfate",
+        "Potassium Acetate",
+        "Humika (Humic/Fulvic Acids plus trace minerals)"
+      ],
+      "benefits": [
+        "Potassium Acetate (Ka) requires only 23.3% soil moisture to remain soluble vs Potassium Chloride (0-0-60) requiring 85%",
+        "Humika ties up excess Mg in tough Midwestern clays allowing K to enter the plant",
+        "Humika stabilizes N and reduces N loss in sands",
+        "Improved soil structure and pore space in band of application",
+        "Fulvic acid energizes soil bioactivity for increased N utilization and P mineralization",
+        "Sulfur maximizes N efficiency"
+      ],
+      "derivedFrom": "Potassium Thiosulfate and Potassium Acetate (CONTAINS BENEFICIAL SUBSTANCES: Humika (Humic/Fulvic Acids plus trace minerals))",
+      "applicationMethod": ["2x2", "Sidedress", "Y-Drop", "TopDress"],
+      "rates": [
+        { "method": "2X2/2x2x2", "rate": "1-2 gal/A" },
+        { "method": "Sidedress/Y-Drop", "rate": "1-3 gal/A" },
+        { "method": "TopDress", "rate": "1-2 gal/A", "note": "with each N application" }
+      ],
+      "crops": ["corn"],
+      "timing": "2x2 at planting or sidedress",
+      "poweredBy": "HumiBond",
+      "decisionLogic": "Use when needing heavier K focus and/or getting S from other sources. If additional S needed, consider NKreaSe instead.",
+      "idealScenarios": [
+        "Getting large percent of sulfur from other sources (ammonium sulfate in dry blend, or already purchased Thio-Sul) but still needing potassium",
+        "Fields with high base saturation of magnesium (>20%) - Mg ties up K, but HumiBond ties up the excessive Mg, allowing K to enter plant"
+      ],
+      "agronomicReasoning": "Magnesium has very high electronegativity, making it effective at buffering (tying up) other nutrients. When Mg levels exceed 20% base saturation, it is very difficult to get potassium into plants via soil application. HumiBond ties up the excessive magnesium."
+    },
+    {
+      "id": "prod_015",
+      "name": "Kickstart Plus",
+      "family": "NSide",
+      "type": "Personalized",
+      "category": "Sidedress/2x2 Additive",
+      "step": 2,
+      "tagline": "10-34-0 Replacement",
+      "description": "NEW AND IMPROVED! For those with 2x2 on planter but no in-furrow. Perfect replacement for 10-34-0, packing a much bigger agronomic punch with P, K, S and NanoBond 4Z.",
+      "analysis": "3-12-12-12S",
+      "ingredients": [
+        "Phosphoric Acid",
+        "Ammonium Polyphosphate",
+        "Potassium Hydroxide",
+        "Ammonia",
+        "Potassium Thiosulfate",
+        "Ammonium Thiosulfate",
+        "NanoBond 4Z"
+      ],
+      "benefits": [
+        "20% more orthophosphate (100% available form) than 10-34-0",
+        "Potassium for early season disease resistance and K requirement (corn needs 11% of total K by V4)",
+        "Sulfur included - corn needs 10% of total S by V4, S + N + K produces proteins essential for crop growth",
+        "NanoBond 4Z enables better uptake and improved yields"
+      ],
+      "derivedFrom": "Phosphoric Acid, Ammonium Polyphosphate, Potassium Hydroxide, Ammonia, Potassium Thiosulfate, Ammonium Thiosulfate (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)",
+      "applicationMethod": ["2x2", "Sidedress", "Y-Drop"],
+      "rates": [
+        { "method": "2X2/2x2x2", "rate": "1-5 gal/A" },
+        { "method": "Sidedress/Y-Drop", "rate": "1-3 gal/A" }
+      ],
+      "crops": ["corn"],
+      "timing": "2x2 at planting or sidedress",
+      "poweredBy": "NanoBond 4Z",
+      "competitorReplacement": "10-34-0"
+    },
+    {
+      "id": "prod_016",
+      "name": "ZnB",
+      "family": "NSide",
+      "type": "Personalized",
+      "category": "Sidedress/2x2 Additive",
+      "step": 2,
+      "description": "A custom blend of both Zinc and Boron providing convenience of one product instead of two. Formulated for UAN soil-applied application.",
+      "analysis": "Boron (B) 5%, Zinc (Zn) 1% Chelated",
+      "ingredients": [
+        "Boric Acid",
+        "Zinc EDTA"
+      ],
+      "benefits": [
+        "VE-V4: Only 7% of Zn and 6% of B is needed (ironically when most Zn is applied)",
+        "V6-V13: 38% of Zn and 56% of B is needed - sidedress is more appropriate timing",
+        "Zinc is critical for starch and seed formation",
+        "Boron is necessary during pollination for silk elongation and kernel retention",
+        "Losing only 5 tip kernels on 16-around ear = 30 BU/A YIELD LOSS"
+      ],
+      "derivedFrom": "Boric Acid, Zinc EDTA",
+      "applicationMethod": ["2x2", "Y-Drop"],
+      "rates": [
+        { "method": "2X2/2x2x2", "rate": "1-2 qt/A" },
+        { "method": "Y-Drop", "rate": "1-3 qt/A" }
+      ],
+      "crops": ["corn"],
+      "timing": "2x2 at planting or Y-Drop at sidedress",
+      "note": "Because Zn is immobile, middle of row sidedress applications are not recommended"
+    },
+    {
+      "id": "prod_017",
+      "name": "Elevate",
+      "family": "YieldBuilder",
+      "type": "Personalized",
+      "category": "Foliar Nutritional",
+      "step": 2,
+      "tagline": "#1 Selling Foliar Product",
+      "description": "A low use rate foliar product for all crops providing superior stress mitigation and plant nutrition with highly available ingredients. Proven on nearly a million acres of corn, soybeans, wheat and alfalfa.",
+      "analysis": "4-2-12-3S-.5Zn-.5Mn-.05B-.1Cu",
+      "ingredients": [
+        "Potassium Acetate technology",
+        "Orthophosphate",
+        "Balanced micronutrients",
+        "3% Sulfur",
+        "Fulvic Acid",
+        "Revive (ethylene reduction product)",
+        "Bio-stimulant"
+      ],
+      "benefits": [
+        "Alleviates yield-robbing stress and restores hormonal balance - Revive reduces ethylene (stress hormone) from abiotic stresses (too hot/cold/dry/wet)",
+        "100% available plant nutrition - provides nutritional 'stop gap' while waiting on rain",
+        "Fulvic Acid and Potassium Acetate drive more nutrition through leaf stomata and translocate efficiently",
+        "Sulfur aids in turning crops around during anaerobic (saturated) soil conditions"
+      ],
+      "derivedFrom": "Urea, phosphoric acid, potassium hydroxide, potassium acetate, sodium borate, copper EDTA, manganese EDTA, Zinc EDTA, potassium thiosulfate, boric acid, cobalt sulfate and sodium molybdate (CONTAINS BENEFICIAL SUBSTANCES: Fulvic Acid)",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "crop": "corn/soybean/wheat", "rate": "1 qt/A", "timing": "with or without herbicides and fungicides in vegetative stages" },
+        { "crop": "alfalfa", "rate": "1 qt/A", "timing": "7 days after cutting, after each cutting. May add 12-16 oz/A NanoBond B for high B demand" }
+      ],
+      "crops": ["corn", "soybean", "wheat", "alfalfa"],
+      "timing": "Vegetative growth stages",
+      "testimonial": {
+        "customer": "Josh Blazier",
+        "location": "London, OH",
+        "quote": "I've been using YieldBuilder foliars for three seasons, specifically Elevate and Podfiller on my soybeans. I was able to increase my soybean production across all acres by 8 bu/A."
+      }
+    },
+    {
+      "id": "prod_018",
+      "name": "Elevate Complete",
+      "family": "YieldBuilder",
+      "type": "Personalized",
+      "category": "Foliar Nutritional",
+      "step": 2,
+      "tagline": "Ultimate Stress Mitigation",
+      "description": "Brings three products together into one formulation for the ultimate in both convenience and stress mitigation. Combines Elevate + SugarKick + NanoBond 4Z.",
+      "analysis": "5-1-6-1.5S-.025B-.05Cu-.25Mn-.25Zn",
+      "ingredients": [
+        "Urea",
+        "Phosphoric Acid",
+        "Potassium Hydroxide",
+        "Potassium Acetate",
+        "Sodium Borate",
+        "Copper EDTA",
+        "Manganese EDTA",
+        "Zinc EDTA",
+        "Potassium Thiosulfate",
+        "Boric Acid",
+        "Cobalt Sulfate",
+        "Sodium Molybdate",
+        "NanoBond 4Z",
+        "Revive",
+        "SugarKick (Ecklonia Maxima & Sugar)"
+      ],
+      "benefits": [
+        "Convenience through less mixing - eliminates mixing Elevate + NanoBond 4Z + SugarKick on farm",
+        "Revive reduces stress hormone ethylene",
+        "SugarKick provides powerful bioactive compounds from Ecklonia Maxima (seaweed kelp extract) to mitigate crop stress",
+        "Fulvic Acid acts as natural biostimulant reducing effects of abiotic stresses",
+        "NanoBond 4Z loads nutrients onto nanoparticles for maximum delivery through endocytosis",
+        "Potassium Acetate has fastest foliar absorption of all K carriers, drives tank mix partners into plant"
+      ],
+      "derivedFrom": "Urea, Phosphoric Acid, Potassium Hydroxide, Potassium Acetate, Sodium Borate, Copper EDTA, Manganese EDTA, Zinc EDTA, Potassium Thiosulfate, Boric Acid, Cobalt Sulfate, Sodium Molybdate (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z, Revive and SugarKick (Ecklonia Maxima & Sugar))",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "crop": "corn/soybean/wheat", "rate": "1 gal/A", "timing": "with or without herbicides and fungicides in vegetative growth stages" },
+        { "crop": "alfalfa", "rate": "1 gal/A", "timing": "7 days after each cutting, with or without 12-16 oz/A NanoBond B" }
+      ],
+      "crops": ["corn", "soybean", "wheat", "alfalfa"],
+      "timing": "Vegetative growth stages",
+      "poweredBy": "NanoBond 4Z"
+    },
+    {
+      "id": "prod_019",
+      "name": "KernelFiller",
+      "family": "YieldBuilder",
+      "type": "Personalized",
+      "category": "Foliar Nutritional",
+      "step": 2,
+      "cropSpecific": "corn",
+      "tagline": "Late Season Corn Nutrition",
+      "description": "A low use rate foliar nutritional product designed to meet the nutritional needs of corn between V14 and R3 (brown silk). Helps maximize kernel flex of elite corn hybrids.",
+      "analysis": "8-0-0-3S-.25B-3Mn-3Zn",
+      "ingredients": [
+        "Urea",
+        "Boric Acid",
+        "Manganese Sulfate",
+        "Zinc Sulfate"
+      ],
+      "benefits": [
+        "Late season nutrient demand is high and often overlooked - after V14 corn still needs: 58% of S, 46% of Mn, 55% of Zn, 38% of B",
+        "KernelFiller supplies all 4 nutrients plus 8% Nitrogen",
+        "Perfect tank mix partner for VT fungicide applications or R3 fungicides targeting Tar Spot",
+        "Mixes easily with fungicides",
+        "3% Sulfur as timely part of overall spoon feeding approach to S management"
+      ],
+      "derivedFrom": "Urea, Boric acid, Manganese Sulfate and Zinc Sulfate",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "rate": "1 qt/A", "timing": "from V14-R3, with or without fungicides" }
+      ],
+      "crops": ["corn"],
+      "timing": "V14 to R3 (brown silk)",
+      "researchData": {
+        "year": 2024,
+        "finding": "KernelFiller was 6.8 Bu/A better than untreated",
+        "roi": "+$21.45/A at $4.00/Bu corn"
+      }
+    },
+    {
+      "id": "prod_020",
+      "name": "KernelFiller Complete",
+      "family": "YieldBuilder",
+      "type": "Personalized",
+      "category": "Foliar Nutritional",
+      "step": 2,
+      "cropSpecific": "corn",
+      "tagline": "Maximum Kernel Depth",
+      "description": "Brings three products together into one formulation for ultimate convenience and kernel depth. Combines KernelFiller + SugarKick + NanoBond 4Z. The final step in TAPS for corn to maximize kernel depth.",
+      "analysis": "2-0-0-.88S-.06B-.75Mn-.75Zn",
+      "ingredients": [
+        "Urea",
+        "Boric Acid",
+        "Manganese Sulfate",
+        "Zinc Sulfate",
+        "NanoBond 4Z",
+        "SugarKick (Ecklonia Maxima & Sugar)"
+      ],
+      "benefits": [
+        "Convenience through less mixing - KernelFiller + NanoBond 4Z + SugarKick in one ready-to-blend formulation",
+        "Maximize kernel depth - final step in TAPS for corn",
+        "After V14, corn still needs 58% of S, 46% of Mn, 55% of Zn, and 38% of B",
+        "Full 1 qt/A rate of SugarKick included to mitigate late season stress that would limit grain fill",
+        "NanoBond 4Z efficiently drives all ingredients into plant through endocytosis"
+      ],
+      "derivedFrom": "Urea, Boric Acid and Zinc Sulfate (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z and SugarKick (Ecklonia Maxima & Sugar))",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "rate": "1 gal/A", "timing": "from V14-R3, with or without fungicides" }
+      ],
+      "crops": ["corn"],
+      "timing": "V14 to R3",
+      "poweredBy": "NanoBond 4Z",
+      "tapsRole": "Final step in TAPS for corn - maximize kernel depth"
+    },
+    {
+      "id": "prod_021",
+      "name": "PodFiller",
+      "family": "YieldBuilder",
+      "type": "Personalized",
+      "category": "Foliar Nutritional",
+      "step": 2,
+      "cropSpecific": "soybean",
+      "tagline": "Big Beans Matter",
+      "description": "A cutting-edge soybean foliar product to be used with or without fungicides during the reproductive stages of growth. Fills pods with bigger beans.",
+      "analysis": "2-0-20-7.5S-.2B-.2Mn-.2Zn",
+      "ingredients": [
+        "Potassium Acetate",
+        "Potassium Thio-Sulfate",
+        "Potassium Hydroxide",
+        "Manganese EDTA",
+        "Disodium Octoborate Tetrahydrate",
+        "Zinc EDTA",
+        "Urea Triazone",
+        "NanoBond 4Z"
+      ],
+      "benefits": [
+        "Soybean nutrient requirement is high during reproduction - from V8-R3 soybeans need: 44% of K, 38% of S, 52% of B, 36% of Mn, 35% of Zn",
+        "All of these nutrients are included in PodFiller",
+        "NanoBond 4Z proven to add yield with foliar fertilizer - Beck's PFR Proven 3-year data shows $10.11/A ROI",
+        "Potassium Acetate drives tank mix partners into the plant - 40% faster absorption than all other K carriers",
+        "Nearly 8% Sulfur stimulates nitrogen fixing nodules for late season N fixation and larger soybean size"
+      ],
+      "derivedFrom": "Potassium acetate, Potassium Thio-Sulfate, Potassium Hydroxide, Manganese EDTA, Disodium Octoborate Tetrahydrate, Zinc EDTA, Urea Triazone (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "rate": "2 qt/A", "timing": "from V8-R3, with or without fungicide and/or insecticide" }
+      ],
+      "crops": ["soybean"],
+      "timing": "V8 to R3 (align with nutrient demand)",
+      "poweredBy": "NanoBond 4Z"
+    },
+    {
+      "id": "prod_022",
+      "name": "PodFiller Complete",
+      "family": "YieldBuilder",
+      "type": "Personalized",
+      "category": "Foliar Nutritional",
+      "step": 2,
+      "cropSpecific": "soybean",
+      "tagline": "Convenience + Stress Mitigation + Bigger Beans",
+      "description": "Brings three products together into one formulation for ultimate convenience, stress mitigation and bigger beans. Combines PodFiller + SugarKick + NanoBond 4Z.",
+      "analysis": "1.07-0-9.78-3.79S-.1B-.1Mn-.19Zn",
+      "ingredients": [
+        "Potassium Acetate",
+        "Potassium Thiosulfate",
+        "Potassium Hydroxide",
+        "Manganese EDTA",
+        "Disodium Octoborate Tetrahydrate",
+        "Zinc EDTA",
+        "Urea Triazone",
+        "NanoBond 4Z",
+        "SugarKick (Ecklonia Maxima & Sugar)"
+      ],
+      "benefits": [
+        "Convenience through less mixing - PodFiller + SugarKick in one ready-to-blend formulation",
+        "PodFiller already had NanoBond 4Z, but now includes SugarKick for stress mitigation",
+        "Saves tote space on tender trailer - no need for separate SugarKick tote",
+        "Soybean nutrient requirement is high during reproduction - from V8-R3 need: 44% K, 38% S, 52% B, 36% Mn, 35% Zn",
+        "Reduced risk of dry weather stress during grain fill - SugarKick contains powerful bioactive compounds"
+      ],
+      "derivedFrom": "Potassium Acetate, Potassium Thiosulfate, Potassium Hydroxide, Manganese EDTA, Disodium Octoborate Tetrahydrate, Zinc EDTA, Urea Triazone (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z, SugarKick (Ecklonia Maxima & Sugar))",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "rate": "1 gal/A", "timing": "from V8-R3, with or without fungicide and/or insecticide" }
+      ],
+      "crops": ["soybean"],
+      "timing": "V8 to R3 (align with nutrient demand)",
+      "poweredBy": "NanoBond 4Z"
+    },
+    {
+      "id": "prod_023",
+      "name": "HeadFiller",
+      "family": "YieldBuilder",
+      "type": "Personalized",
+      "category": "Foliar Nutritional",
+      "step": 2,
+      "cropSpecific": "wheat",
+      "tagline": "Grab Every Last Bushel of Wheat",
+      "description": "A uniquely designed foliar nutritional product utilizing potassium acetate technology, nitrogen, Fulvic Acid, phosphorus plus sulfur, and a micronutrient pack loaded onto the NanoBond nanoparticle. For high management wheat responding to intensive programs.",
+      "analysis": "2-1-16-4.5S-.025B-.05Cu-.25Mn-.25Zn",
+      "ingredients": [
+        "Urea",
+        "Phosphoric Acid",
+        "Potassium Acetate",
+        "Potassium Hydroxide",
+        "Boric Acid",
+        "Copper EDTA",
+        "Manganese EDTA",
+        "Zinc EDTA",
+        "Potassium Thiosulfate",
+        "NanoBond 4Z",
+        "Fulvic Acid"
+      ],
+      "benefits": [
+        "Excellent source of Sulfur - efficient and diverse delivery system as part of overall S management strategy",
+        "Drives tank mix partners into plant for faster absorption - Potassium Acetate, Fulvic Acid, and NanoBond 4Z help drive fungicide into plant for higher ROI",
+        "Fulvic Acid aids in micronutrient efficiency",
+        "Diverse mix of micros needed by wheat: Sulfur, Zinc, Manganese, Copper and Boron",
+        "Potassium Acetate has 40% faster absorption than all other K carriers",
+        "Aids in disease resistance for healthier flag leaf and higher yields"
+      ],
+      "derivedFrom": "Urea, Phosphoric Acid, Potassium Acetate, Potassium Hydroxide, Boric Acid, Copper EDTA, Manganese EDTA, Zinc EDTA, Potassium Thiosulfate (Contains Beneficial Substances: NanoBond 4Z and Fulvic Acid)",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "rate": "2 qts/A", "timing": "from Feekes 9-10.5.3 (from Flag Leaf to when flowering is complete)" }
+      ],
+      "crops": ["wheat"],
+      "timing": "Feekes 9 to 10.5.3",
+      "poweredBy": "NanoBond 4Z",
+      "researchData": {
+        "finding": "+17 Bu/A advantage over untreated check",
+        "treatment": "HeadFiller + 13.7 oz/A Miravis Ace",
+        "note": "Part of The Agronomic Profit System (TAPS) for wheat"
+      }
+    },
+    {
+      "id": "prod_024",
+      "name": "GrainFiller",
+      "family": "YieldBuilder",
+      "type": "Personalized",
+      "category": "Foliar Nutritional",
+      "step": 2,
+      "tagline": "Late Season N for Maximum Grain Fill",
+      "description": "A uniquely designed foliar nutritional product combining two forms of nitrogen including slow-release nitrogen from Urea-Triazone, potassium, Boron, Manganese, and NanoBond 4Z. Designed for late-season N deficiency during grain fill.",
+      "analysis": "14-0-4-.6B-.6Mn",
+      "analysisNote": "3.5% Slowly Available Nitrogen from Urea-Triazone",
+      "ingredients": [
+        "Urea",
+        "Urea-Triazone",
+        "Potassium Carbonate",
+        "EDTA Manganese",
+        "Boric Acid",
+        "NanoBond 4Z"
+      ],
+      "benefits": [
+        "Addresses late-season Nitrogen deficiency during grain fill - N is being remobilized from plant parts to developing grain, additional readily available N helps 'fill' the grain",
+        "Packs more weight into each grain and/or enhances seed size",
+        "Boron is critical during reproduction - essential for maintaining sugar and starch balance, necessary for grain formation",
+        "Manganese is responsible for chlorophyll formation - aids late season plant health, maximizes photosynthesis, enables last push for grain fill",
+        "NanoBond NanoLiquid Technology delivers N-K-B-Mn through endocytosis instead of diffusion - more efficient delivery enabling rate reduction"
+      ],
+      "derivedFrom": "Urea, Urea-Triazone, Potassium Carbonate, EDTA Manganese, Boric Acid (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "crop": "corn", "rate": "2 qts/A", "timing": "from R3-R5, with or without a fungicide" },
+        { "crop": "soybean", "rate": "2 qts/A", "timing": "from R4-R5, with or without a fungicide" },
+        { "crop": "wheat", "rate": "2 qts/A", "timing": "from Feekes 10.1-10.5.3 (from when all heads are out to when flowering is complete)" }
+      ],
+      "crops": ["corn", "soybean", "wheat"],
+      "timing": "Late reproductive stages",
+      "poweredBy": "NanoBond 4Z",
+      "note": "If Nitrogen deficiency symptoms occur at any other growth stages and application of UAN is not practical, GrainFiller can also be used to supplement N at those times"
+    },
+    {
+      "id": "prod_025",
+      "name": "NanoBond Ka",
+      "family": "NanoTech",
+      "type": "Personalized",
+      "category": "Micronutrient/Potassium",
+      "step": 6,
+      "isNew": true,
+      "tagline": "The 5 Tool Product",
+      "description": "What happens when you pair the most available potassium source (highest solubility, fastest foliar absorption) with innovative groundbreaking nanotechnology? Agriculture's version of baseball's '5 tool player' - excels in every application method!",
+      "analysis": "0-0-23",
+      "ingredients": [
+        "Potassium Acetate",
+        "NanoBond 4Z"
+      ],
+      "benefits": [
+        "TAPS Step 3 - Build PLANT Potassium levels. Good plant K improves uptake of ALL nutrients",
+        "Potassium Acetate only requires 23% soil moisture to remain soluble vs 0-0-60 requiring 85%",
+        "Improves drought tolerance and disease resistance - K regulates stomata opening/closing, K deficient plants more prone to water loss",
+        "K deficient plants are more susceptible to root rots",
+        "Most effective delivery system - Potassium Acetate is most efficient at getting K into plants, coupled with NanoBond for versatile '5 tool' applications",
+        "NanoBond Ka has over 4x more potassium acetate than what was tested by Precision Planting and Beck's PFR"
+      ],
+      "derivedFrom": "Potassium Acetate (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)",
+      "applicationMethod": ["Foliar", "In-Furrow", "2x2", "Sidedress", "Y-Drop"],
+      "rates": [
+        { "method": "Foliar", "rate": "16 oz/A", "note": "by itself, or 8 oz/A added to other Yield Innovation's foliar products to increase K load" },
+        { "method": "In-furrow", "rate": "4 oz/A", "note": "can be added to YieldStarters to increase K load where needed" },
+        { "method": "2x2/2x2x2", "rate": "16-32 oz/A", "note": "in UAN solutions, depending on personalized TAPS program" },
+        { "method": "Sidedress", "rate": "16-32 oz/A", "note": "in UAN solutions, depending on personalized TAPS program" },
+        { "method": "Y-Drop", "rate": "16-32 oz/A", "note": "in UAN solutions, depending on personalized TAPS program" }
+      ],
+      "crops": ["corn", "soybean", "wheat", "alfalfa"],
+      "timing": "Multiple windows - versatile 5 tool product",
+      "poweredBy": "NanoBond 4Z",
+      "researchData": [
+        {
+          "source": "Precision Planting (2022 & 2023)",
+          "finding": "+6.4 bu/A increase on corn at V5",
+          "note": "Potassium acetate loaded onto nanoparticle"
+        },
+        {
+          "source": "Beck's (2022)",
+          "finding": "+3.1 bu/A soybean increase in IN at R3"
+        },
+        {
+          "source": "Beck's (2023)",
+          "finding": "+1.8 bu/A soybean increase in Delta at R3"
+        }
+      ]
+    },
+    {
+      "id": "prod_026",
+      "name": "NanoBond 4Z",
+      "family": "NanoTech",
+      "type": "Foundational",
+      "category": "Nanoparticle Technology",
+      "step": 6,
+      "tagline": "The Foundation of Nano Delivery",
+      "description": "A low use rate nanoparticle to be added directly into liquid fertilizers, herbicides, fungicides and insecticides. Enables better uptake of active ingredients leading to enhanced control, faster visible results and improved yields.",
+      "ingredients": [
+        "Porous silica nanoparticles"
+      ],
+      "benefits": [
+        "Enables better uptake of active ingredients",
+        "Enhanced control and faster visible results",
+        "Improved yields through efficient nutrient delivery",
+        "Works through endocytosis - cells rapidly absorb many nutrient-loaded nanoparticles at once vs diffusion (one molecule at a time)"
+      ],
+      "applicationMethod": "Tank mix additive",
+      "rates": [
+        { "rate": "4-6 oz/A", "note": "General rate" },
+        { "rate": "2 oz/A per product", "note": "If you have 2 or 3 products in tank mix that you wish to improve, add 2 oz/A directly into each product" }
+      ],
+      "mixingInstructions": "NanoBond requires different mixing methodology. Should be mixed 'directly' into the product you desire to enhance - NOT into tank mix water. Example: Mix recommended rate directly into a tote of fungicide or a tank of 28%.",
+      "crops": ["corn", "soybean", "wheat", "alfalfa"],
+      "timing": "Any application where enhanced uptake is desired",
+      "mechanism": {
+        "step1": "Porous silica nanoparticles",
+        "step2": "Internal loading through ion exchange and diffusion (cations, anions, polar molecules)",
+        "step3": "External loading onto nanoparticle surface",
+        "step4": "Cargo release into leaves and roots through endocytosis"
+      }
+    },
+    {
+      "id": "prod_027",
+      "name": "SugarKick",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Stress Mitigation/Biostimulant",
+      "tagline": "Ultimate Stress Mitigation Tool",
+      "description": "A stress mitigation product that doubles as a food source for soil microbes. Proven on well over 500,000 acres as the ultimate tool in fighting abiotic crop stress. The 2026 formulation is clear and flows easily through filters.",
+      "ingredients": [
+        "Ecklonia Maxima (Seaweed Kelp Extract)",
+        "Plant-based Cane Sugar (Microbe food)"
+      ],
+      "benefits": [
+        "Stress Mitigation - Seaweed Kelp Extract contains powerful bioactive compounds that help mitigate crop stress",
+        "Enhanced Nutrient Release - When soil applied, both components act as food source for soil microbial populations, speeding up nutrient cycling",
+        "Increased yields with improved stalk health and standability - University of Illinois research showed statistical yield increases when sugar was applied in-furrow and followed by V5 in corn"
+      ],
+      "derivedFrom": "Non-plant food ingredients: Cane Sugar (Microbe food), Seaweed Kelp Extract (Ecklonia Maxima)",
+      "applicationMethod": ["In-Furrow", "2x2", "Sidedress", "Foliar"],
+      "rates": [
+        { "method": "In-furrow", "rate": "1 pt/A", "crops": ["corn", "soybean"] },
+        { "method": "2x2/2x2x2/Sidedress", "rate": "1 pt/A - 1 qt/A", "crops": ["corn", "soybean"] },
+        { "method": "Foliar", "rate": "1 qt/A", "crops": ["corn", "soybean", "wheat"] }
+      ],
+      "crops": ["corn", "soybean", "wheat"],
+      "timing": "Multiple application windows"
+    },
+    {
+      "id": "prod_028",
+      "name": "HopperStart CN",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Hopper Box Treatment",
+      "cropSpecific": "corn",
+      "tagline": "Replace Your Talc and Graphite",
+      "description": "An all-in-one hopperbox treatment combining a soybean-based planter/seed lubrication system with Terrasym, a Beck's PFR Proven biological. Provides distinct advantages over traditional talc and graphite.",
+      "analysis": "Microbial Content 2%, Methylobacterium gregans 1x10^9 cfu/g, Inert Ingredients 98%",
+      "ingredients": [
+        "Soybean-based amino acid fluency agent (from dehulling soybeans)",
+        "Terrasym (Beck's PFR Proven biological hopper box additive)"
+      ],
+      "benefits": [
+        "Increased Yield & ROI - Terrasym demonstrated 3.8 bu/A yield increase over 3 years (range 2.7-4.6 bu/A)",
+        "Terrasym improves nutrient uptake by increasing early season root mass with enhanced abiotic stress tolerance",
+        "Superior to talc and graphite: Significant dust reduction, greatly reduced neonicotinoid release (saves bees), comparable flowability and singulation",
+        "Soy protein provides amino acids promoting better seed germination and biological activity in furrow"
+      ],
+      "derivedFrom": "Soybean-based amino acid fluency agent with Terrasym biological",
+      "applicationMethod": "Hopper Box",
+      "rates": [
+        { "rate": "0.5 oz/unit of seed", "note": "One 20 oz bag treats one box of corn" }
+      ],
+      "crops": ["corn"],
+      "timing": "At planting",
+      "shelfLife": "2 years",
+      "researchData": {
+        "source": "Beck's PFR",
+        "finding": "+3.8 bu/A yield increase over 3 years of testing",
+        "range": "2.7 to 4.6 bu/A"
+      }
+    },
+    {
+      "id": "prod_029",
+      "name": "HopperStart SB",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Hopper Box Treatment",
+      "cropSpecific": "soybean",
+      "tagline": "Replace Your Talc and Graphite",
+      "description": "An all-in-one hopperbox treatment combining a soybean-based planter/seed lubrication system with Terrasym beneficial microbes specifically selected for soybeans. Provides distinct advantages over traditional talc and graphite.",
+      "analysis": "Microbial Content 2%, Methylobacterium hispanicum 1x10^9 cfu/g, Inert Ingredients 98%",
+      "ingredients": [
+        "Soybean-based amino acid fluency agent",
+        "Terrasym (pink pigmented facultative methylotrophs/M-trophs selected for soybeans)"
+      ],
+      "benefits": [
+        "Increased Yield & ROI - Terrasym contains beneficial microbes specifically selected for soybeans and proven to increase yield",
+        "Enhances soybean root area by 2.9%, root depth by +5.6%, root tips by +2.4%",
+        "Enhances nutrient uptake and plant efficiency, including 19.4% increase in iron",
+        "Superior to talc and graphite: Significant dust reduction, greatly reduced neonicotinoid release, comparable flowability",
+        "Soy protein provides amino acids promoting better seed germination and biological activity"
+      ],
+      "derivedFrom": "Soybean-based amino acid fluency agent with Terrasym biological",
+      "applicationMethod": "Hopper Box",
+      "rates": [
+        { "rate": "0.5 oz/unit of seed", "note": "One 20 oz bag treats one box of soybeans" }
+      ],
+      "crops": ["soybean"],
+      "timing": "At planting",
+      "shelfLife": "2 years",
+      "researchData": {
+        "source": "NewLeaf Symbiotics (4 years)",
+        "finding": "+3.3 bu/A advantage with 71% win ratio in 304 trials",
+        "range": "0.9 to 4.5 bu/A"
+      }
+    },
+    {
+      "id": "prod_030",
+      "name": "HopperStart BioCN",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Hopper Box Treatment",
+      "cropSpecific": "corn",
+      "tagline": "Industry Leading Biologicals in Seed Lubrication",
+      "description": "A novel and industry leading soybean-based amino acid hopperbox treatment with the highest level of biologicals in a seed lubrication system. Formulated specifically for next level corn production.",
+      "analysis": "300 billion CFU total (8 strains at 6.8 x 10^9 cfu/g each), 99% Soybean Meal",
+      "ingredients": [
+        "Soybean-based amino acid fluency agent",
+        "8-strain microbial consortium (300 billion CFU total)",
+        "Bacillus Licheniformis",
+        "Bacillus composti",
+        "Bacillus azotofixans",
+        "Bacillus ligniniphilus",
+        "Thiobacillus sulfooxidans",
+        "Thiobacillus ferrooxidans",
+        "Azotobacter chroococcum",
+        "Bradyrhizobium denitrificans"
+      ],
+      "benefits": [
+        "Highest CFU count in a soybean-based amino acid fluency agent - 300b CFUs is 6.5x more than leading competitor",
+        "Provides season-long microbial nutrient release - includes both N-Fixing and P-solubilizing microbes",
+        "Faster emergence at VE and VE+2 days (statistically significant)",
+        "Improved NDVI (plant mass) at 21 days after emergence vs control and leading competitive product",
+        "Longer shelf-life (2 years) - microbes are 'put to sleep' and encapsulated, awakening when contact with soil and moisture",
+        "Greatly reduced neonicotinoid release vs graphite/talc, saving bees and enhancing natural pollination"
+      ],
+      "derivedFrom": "Soybean meal with 8-strain microbial consortium",
+      "applicationMethod": "Hopper Box",
+      "rates": [
+        { "rate": "0.5 oz/unit of seed", "note": "One 20 oz bag treats one box of corn" }
+      ],
+      "crops": ["corn"],
+      "timing": "At planting",
+      "shelfLife": "2 years if kept dry",
+      "researchData": {
+        "emergenceAtVE": "55% vs 52% (Talc/Graphite+Starter+Biological) vs 50% (Leading Competitor)",
+        "yield": "237 bu/A vs 235 bu/A vs 229 bu/A",
+        "vigorRating": "7.75 vs 7.6 vs 7.18 (1-10 scale at VE+7 days)"
+      }
+    },
+    {
+      "id": "prod_031",
+      "name": "HopperStart BioSB",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Hopper Box Treatment",
+      "cropSpecific": "soybean",
+      "tagline": "Industry Leading Biologicals + Inoculant",
+      "description": "A novel and industry leading soybean-based amino acid hopperbox treatment with the highest level of biologicals in a seed lubrication system plus a complete Bradyrhizobium inoculant. Formulated specifically for next level soybean production.",
+      "analysis": "300 billion CFU total (8 strains at 6.8 x 10^9 cfu/g each), 99% Soybean Meal",
+      "ingredients": [
+        "Soybean-based amino acid fluency agent",
+        "Complete Bradyrhizobium inoculant",
+        "8-strain microbial consortium (300 billion CFU total)",
+        "Bacillus megaterium",
+        "Bacillus licheniformis",
+        "Bacillus azotofixans",
+        "Azotobacter vinelandii",
+        "Azotobacter diazotrophicus",
+        "Azotobacter chroococcum",
+        "Bradyrhizobium japonicum",
+        "Pseudomonas putida"
+      ],
+      "benefits": [
+        "Highest CFU count - 300b CFUs is nearly 8x more than leading competitor",
+        "Up to 6 bu/A better than talc/graphite alone",
+        "Provides season-long microbial nutrient release - includes both N-Fixing and P-solubilizing microbes",
+        "Improved % stand in first 21 days after emergence",
+        "Best vigor ratings at V4 when comparing to graphite/talc alone or graphite/talc + biologicals",
+        "Longer shelf-life (2 years) due to unique microbe selection process"
+      ],
+      "derivedFrom": "Soybean meal with 8-strain microbial consortium including Bradyrhizobium japonicum",
+      "applicationMethod": "Hopper Box",
+      "rates": [
+        { "rate": "0.5 oz/unit of seed", "note": "One 20 oz bag treats one box of soybeans" }
+      ],
+      "crops": ["soybean"],
+      "timing": "At planting",
+      "shelfLife": "2 years if kept dry",
+      "researchData": {
+        "seedSpacingConsistency": "90% at VE+21 days vs 87% (Talc/Graphite+Starter+Biological)",
+        "yield": "81 bu/A vs 79 bu/A vs 75 bu/A (+6 bu/A vs talc/graphite alone)",
+        "vigorRating": "Consistently best at all measurement points"
+      }
+    },
+    {
+      "id": "prod_032",
+      "name": "Decomp",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Residue Management",
+      "tagline": "Accelerate Residue Breakdown",
+      "description": "A uniquely formulated residue decomposition product developed specifically to accelerate breakdown of crop residue. Contains highly available food sources for soil microbes and a 'sticker' to help the spray solution remain on the crop residue.",
+      "ingredients": [
+        "Beneficial micro algae (fulvic acid + seaweed extract)",
+        "Bacillus consortium (Lichenformis, coagulans, subtilis, pumilis, megaterium, amlyoliquefaciens)"
+      ],
+      "benefits": [
+        "Beneficial micro algae included - full spectrum source of soil microbe food with L-form amino acids",
+        "Bacillus Bacteria species accelerate nutrient recycling - enhanced degradation of lignin and carbohydrates, decreases carbon penalty",
+        "Improved planting efficiency and accuracy - less residue 'hair-pinning' improves plant spacing for higher yield potential"
+      ],
+      "derivedFrom": "Full spectrum Micro Algae providing L-form amino acids, Bacillus consortium including Lichenformis, coagulans, subtilis, pumilis, megaterium, amlyoliquefaciens",
+      "applicationMethod": "Foliar",
+      "rates": [
+        { "timing": "Fall", "rate": "12.8 oz/A", "note": "with or without fall herbicide burndown products" },
+        { "timing": "Spring", "rate": "12.8 oz/A", "note": "with or without spring burndown products" }
+      ],
+      "crops": ["corn", "soybean"],
+      "timing": "Fall or Spring burndown"
+    },
+    {
+      "id": "prod_033",
+      "name": "Revive",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Stress Mitigation",
+      "tagline": "Ethylene Reduction for Stress Recovery",
+      "description": "An ethylene reduction product that fends off abiotic stresses that can affect future yield potential, while improving nutrient uptake. Included in Elevate and Elevate Complete as a proactive stress management component.",
+      "analysis": "3-0-1-1Co-1Mo",
+      "ingredients": [
+        "Urea",
+        "Potassium Hydroxide",
+        "Sodium Molybdate",
+        "Cobalt EAHP"
+      ],
+      "benefits": [
+        "Re-establishes hormonal balance - When plant stress occurs, ethylene (stress hormone) levels rise, decreasing positive growth hormones. Revive decreases ethylene to restore balance",
+        "Facilitates recovery from injury - Abiotically stressed or injured plants (hail, frost, mechanical injury) recover quicker after Revive application",
+        "Facilitates Nitrogen uptake - Molybdenum and Cobalt help make field-applied nitrogen plant available by helping the root system fix N"
+      ],
+      "derivedFrom": "Urea, potassium hydroxide, sodium molybdate, cobalt EAHP",
+      "applicationMethod": ["Foliar", "In-Furrow"],
+      "rates": [
+        { "method": "Foliar", "rate": "8-16 oz/A", "crops": ["corn", "soybean", "wheat"], "note": "for crops experiencing stress or injury" },
+        { "method": "In-Furrow", "rate": "4 oz/A", "crops": ["corn", "soybean"], "note": "proactively manage future stress while facilitating critical nutrient uptake during germination" }
+      ],
+      "crops": ["corn", "soybean", "wheat"],
+      "timing": "When stress occurs or proactively in-furrow",
+      "note": "Revive is one of the key stress mitigation components in both Elevate and Elevate Complete"
+    },
+    {
+      "id": "prod_034",
+      "name": "HumiBond",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Nutrient Holding & Delivery",
+      "tagline": "NanoBond 4Z + Humika - The Best Made Better",
+      "isNew": true,
+      "description": "A one-of-a-kind blend of Humika and NanoBond 4Z that incorporates two of the best ingredients on the market. Holds nutrients in place and efficiently delivers them into developing plants.",
+      "analysis": "0-0-0",
+      "ingredients": ["Humika (humic acid)", "NanoBond 4Z (nanoparticles)"],
+      "benefits": [
+        "Humika is the most soluble humic acid available - uses Cold Molecular Extraction (30 days) vs alkaline extraction (2-3 hours)",
+        "Natural amino acids and sugars remain intact for superior solubility",
+        "Both components are YIELD & ROI DRIVEN - Corn +7.38 bu/A, Soybeans +7.06 bu/A, Wheat +8.04 bu/A",
+        "Beck's PFR Proven stamped on the same nanoparticles in NanoBond 4Z",
+        "3-year multi-location data: $17.54/A ROI when incorporated in UAN in 2x2x2",
+        "Humika CEC of 306 - holds nutrients in place until the crop needs them",
+        "Both HOLDS and DELIVERS nutrients unlike any other product on market",
+        "Problem-free blending and exceptional compatibility"
+      ],
+      "derivedFrom": "Humika and NanoBond 4Z",
+      "applicationMethod": ["2x2", "2x2x2", "Sidedress", "Y-drop", "In-Furrow", "Foliar"],
+      "rates": [
+        { "method": "2x2/2x2x2/Sidedress/Y-drop", "rate": "0.5 oz/gal UAN", "crops": ["corn", "soybean", "wheat"] },
+        { "method": "Foliar", "rate": "1 pt/A", "timing": "Vegetative stages", "crops": ["corn", "soybean", "wheat"] },
+        { "method": "In-Furrow", "rate": "1 qt/A", "crops": ["corn", "soybean", "wheat"] },
+        { "method": "Topdress", "rate": "0.5 oz/gal UAN", "crops": ["wheat"] },
+        { "method": "Foliar with fungicide", "rate": "1 pt/A", "crops": ["corn", "soybean", "wheat"] }
+      ],
+      "crops": ["corn", "soybean", "wheat"],
+      "timing": "Throughout season - in-furrow, sidedress, or foliar",
+      "research": {
+        "humikaYieldIncrease": {
+          "corn": "+7.38 bu/A",
+          "soybean": "+7.06 bu/A",
+          "wheat": "+8.04 bu/A"
+        },
+        "roiData": "$17.54/A ROI in 2x2x2 with UAN (3-year multi-location)"
+      },
+      "storageHandling": {
+        "color": "Clear, Dark Brown",
+        "agitationRequired": true,
+        "toteHeatRequired": true
+      }
+    },
+    {
+      "id": "prod_035",
+      "name": "CobSafe 1Q",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "Surfactant",
+      "tagline": "APE-Free Surfactant for Pre-Tassel Corn",
+      "description": "A uniquely formulated alkylphenol ethoxylate (APE) free surfactant based adjuvant developed to increase deposition and reduce drift potential. Will not cause arrested ear syndrome in corn.",
+      "benefits": [
+        "APE-free formulation prevents arrested ear syndrome in corn",
+        "Increases spray deposition",
+        "Reduces drift potential",
+        "Safe for pre-tassel fungicide and herbicide applications"
+      ],
+      "applicationMethod": ["Foliar"],
+      "rates": [
+        { "rate": "1 qt/100 gallons of water", "percentage": "0.25% v/v" }
+      ],
+      "mostCommonApplications": "Pre-tassel fungicide and/or herbicide applications in corn",
+      "crops": ["corn"],
+      "packaging": "2.5 gallon jugs",
+      "storageHandling": {
+        "color": "Light Yellow to Amber",
+        "agitationRequired": true,
+        "heatedStorageRequired": true
+      }
+    },
+    {
+      "id": "prod_036",
+      "name": "DriftLock 2Q",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "Drift Mitigation Agent",
+      "tagline": "Drift Control and Deposition Aid",
+      "description": "A drift control, deposition aid and foliar retention adjuvant. Provides easy-to-use solution for additional drift control without additional surfactant load.",
+      "benefits": [
+        "Controls drift without adding surfactant load",
+        "Improves foliar retention",
+        "Easy to use with low use rate",
+        "Ideal for sub-optimal environmental conditions"
+      ],
+      "applicationMethod": ["Foliar"],
+      "rates": [
+        { "rate": "2 qt/100 gallons of water", "percentage": "0.5% v/v" }
+      ],
+      "mostCommonApplications": "Post applied herbicides when environmental conditions are sub-optimal",
+      "crops": ["corn", "soybean", "wheat"],
+      "packaging": "2.5 gallon jugs",
+      "storageHandling": {
+        "color": "Off-White",
+        "agitationRequired": true,
+        "heatedStorageRequired": true
+      }
+    },
+    {
+      "id": "prod_037",
+      "name": "FoamAway",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "Defoamer",
+      "tagline": "Two Mode of Action Foam Control",
+      "description": "A two mode of action foam control product that works as both an antifoam agent (prevents foam) and a defoamer (eliminates foam).",
+      "benefits": [
+        "Dual mode of action - prevents AND eliminates foam",
+        "One product handles both prevention and treatment",
+        "Efficient foam control"
+      ],
+      "applicationMethod": ["Tank Mix"],
+      "rates": [
+        { "method": "Prior to foam formation", "rate": "0.5 oz/100 gallons of water", "note": "Use 1-2 oz/100 gal under difficult foam conditions" },
+        { "method": "After foam formation (with mister)", "rate": "50% dilution with water, spray over foam" },
+        { "method": "After foam formation (no mister)", "rate": "Direct stream into foam, repeat as needed" }
+      ],
+      "crops": ["corn", "soybean", "wheat", "alfalfa"],
+      "packaging": "1 quart bottles",
+      "storageHandling": {
+        "color": "Opaque Cream",
+        "agitationRequired": true,
+        "heatedStorageRequired": true
+      }
+    },
+    {
+      "id": "prod_038",
+      "name": "Igniter 2Q",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "Crop Oil",
+      "tagline": "High Load 60/40 Crop Oil",
+      "description": "A high load 60/40 crop oil designed for use with a broad range of pesticides where a crop oil concentrate adjuvant is required or recommended.",
+      "benefits": [
+        "Provides quicker and more thorough burndown of weeds",
+        "Improves spray deposition in the canopy for in-crop applications",
+        "Enhances spray coverage on leaf surfaces",
+        "Increases penetration through leaf cuticle",
+        "Reduces evaporation"
+      ],
+      "applicationMethod": ["Foliar"],
+      "rates": [
+        { "rate": "2 qt/100 gallons of water", "percentage": "0.5% v/v" }
+      ],
+      "mostCommonApplications": "Burndown herbicide mixes and in-crop herbicide mixes where crop oil concentrate is recommended",
+      "crops": ["corn", "soybean", "wheat"],
+      "packaging": "2.5 gallon jugs, 265 gallon totes",
+      "storageHandling": {
+        "color": "Clear Light Amber",
+        "agitationRequired": true,
+        "heatedStorageRequired": false
+      }
+    },
+    {
+      "id": "prod_039",
+      "name": "Inferno 2Q",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "MSO (Methylated Seed Oil)",
+      "tagline": "Heats Up Burndown Effectiveness",
+      "description": "A non-ionic blend of surfactants and methylated seed oil (60/40 MSO) designed for use with a broad range of pesticides where an MSO is required.",
+      "benefits": [
+        "Increases contact activity and penetration of spray",
+        "Provides uniform coverage on leaf surfaces",
+        "HEATS UP burndown mixes for maximum effectiveness",
+        "Maximizes burndown effectiveness in cold temperatures and high weed density"
+      ],
+      "applicationMethod": ["Foliar"],
+      "rates": [
+        { "rate": "2 qt/100 gallons of water", "percentage": "0.5% v/v" }
+      ],
+      "mostCommonApplications": "Burndown herbicide mixes",
+      "crops": ["corn", "soybean", "wheat"],
+      "packaging": "2.5 gallon jugs, 265 gallon totes",
+      "storageHandling": {
+        "color": "Clear Light Amber",
+        "agitationRequired": true,
+        "heatedStorageRequired": false
+      }
+    },
+    {
+      "id": "prod_040",
+      "name": "LeafLock 1Q",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "NIS (Non-Ionic Surfactant)",
+      "tagline": "Premium 90% Non-Ionic Surfactant",
+      "description": "A premium 90% non-ionic surfactant (NIS) that can be used with a broad range of pesticides where a NIS is recommended.",
+      "benefits": [
+        "Improves effectiveness of herbicides, insecticides and fungicides",
+        "Helps LOCK the spray on leaf surfaces",
+        "Provides more uniform distribution",
+        "Better wetting of the plant surface"
+      ],
+      "applicationMethod": ["Foliar"],
+      "rates": [
+        { "rate": "1 qt/100 gallons of water", "percentage": "0.25% v/v" }
+      ],
+      "mostCommonApplications": "Post applied herbicide mixes in corn, soybeans and wheat",
+      "crops": ["corn", "soybean", "wheat"],
+      "packaging": "2.5 gallon jugs, 265 gallon totes",
+      "storageHandling": {
+        "color": "Amber",
+        "agitationRequired": true,
+        "heatedStorageRequired": true
+      }
+    },
+    {
+      "id": "prod_041",
+      "name": "TargetLock 4Z",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "Aerial Adjuvant System",
+      "tagline": "Low Use Rate Aerial and Ground Adjuvant",
+      "description": "A uniquely formulated low use rate adjuvant developed for both aerial and ground applications. Includes built-in DRA (Drift Reduction Agent).",
+      "benefits": [
+        "Gets more pesticide spray ON-TARGET",
+        "Increases pesticide deposition",
+        "Reduces drift potential with built-in DRA",
+        "Low use rate for aerial applications"
+      ],
+      "applicationMethod": ["Aerial", "Ground"],
+      "rates": [
+        { "rate": "4 oz/A" }
+      ],
+      "mostCommonApplications": "Aerial fungicide applications with drone, airplanes, and helicopters",
+      "crops": ["corn", "soybean", "wheat"],
+      "packaging": "2.5 gallon jugs, 265 gallon totes",
+      "storageHandling": {
+        "color": "Clear Dark Amber",
+        "agitationRequired": true,
+        "heatedStorageRequired": false
+      }
+    },
+    {
+      "id": "prod_042",
+      "name": "TripleBond 2Q",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "Water Conditioner + DRA + NIS",
+      "tagline": "Triple Action Convenience",
+      "description": "A 'Triple' (three way) blend of water conditioning salts and nonionic surfactant formulated with a concentrated drift reduction/deposition agent. Approved for use with Enlist herbicide mixes.",
+      "benefits": [
+        "Reduces number of products added to spray tank",
+        "Optimizes herbicide performance by preventing hard water mineral antagonism",
+        "Reduces production of small droplets susceptible to drift",
+        "Improves deposition of droplets on leaf surface",
+        "Enlist approved"
+      ],
+      "applicationMethod": ["Foliar"],
+      "rates": [
+        { "rate": "2 qt/100 gallons of water", "percentage": "0.5% v/v" }
+      ],
+      "mostCommonApplications": "Post applied herbicide passes where drift control is important. Approved for use with Enlist herbicide mixes",
+      "crops": ["corn", "soybean", "wheat"],
+      "packaging": "2.5 gallon jugs, 265 gallon totes",
+      "storageHandling": {
+        "color": "Pale Yellow & Stringy/Slippery",
+        "agitationRequired": true,
+        "heatedStorageRequired": true
+      }
+    },
+    {
+      "id": "prod_043",
+      "name": "TripleRinse 1Q",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "Tank Cleaner",
+      "tagline": "Premium Tank Cleaner for Safe Pesticide Removal",
+      "hazmat": true,
+      "description": "A premium tank cleaner to ensure the safe removal of pesticides in both the spray tank and spray system, including lines and nozzles.",
+      "benefits": [
+        "Removes all pesticide residue to prevent crop injury",
+        "Cleans entire spray system including lines and nozzles",
+        "Peace of mind when transitioning between pesticide programs",
+        "Prevents crop injury from residue carryover"
+      ],
+      "applicationMethod": ["Tank Rinse"],
+      "rates": [
+        { "rate": "1 qt/100 gallons of water", "percentage": "0.25% v/v" }
+      ],
+      "rinseProcedure": [
+        "Step 1: Start with an empty tank",
+        "Step 2: Rinse #1 - Fill with 10% of tank capacity using clean water and TripleRinse at recommended rate, flush boom until water looks clean",
+        "Step 3: Remove and clean all screens and nozzles in water/TripleRinse solution",
+        "Step 4: Remove and clean boom end caps in water/TripleRinse solution",
+        "Step 5: Rinse #2 - Fill with 10% capacity, add TripleRinse at recommended rate, flush boom",
+        "Step 6: Rinse #3 - Final rinse with clean water only"
+      ],
+      "crops": ["corn", "soybean", "wheat", "alfalfa"],
+      "packaging": "1 gallon jugs",
+      "storageHandling": {
+        "color": "Red",
+        "agitationRequired": true,
+        "heatedStorageRequired": true
+      }
+    },
+    {
+      "id": "prod_044",
+      "name": "WaterSoft 1Q",
+      "family": "LeafBond",
+      "type": "Adjuvant",
+      "category": "Water Conditioner",
+      "tagline": "Low Use Rate Liquid Water Conditioner",
+      "description": "A low use rate liquid water conditioner that complexes with hard water salts such as calcium, magnesium, iron, and phosphates, preventing them from complexing with glyphosate and other weak acid herbicides.",
+      "benefits": [
+        "Prevents hard water mineral tie-up of herbicides",
+        "Protects glyphosate, dicamba, and 2,4-D from antagonism",
+        "Replaces dry AMS for those who prefer liquid",
+        "Low use rate"
+      ],
+      "applicationMethod": ["Tank Mix"],
+      "rates": [
+        { "rate": "1 qt/100 gallons of water", "percentage": "0.25% v/v" }
+      ],
+      "mostCommonApplications": "Tank mixes containing glyphosate products or other products that require a water conditioner. Replaces dry AMS for those who prefer liquid",
+      "crops": ["corn", "soybean", "wheat"],
+      "packaging": "2.5 gallon jugs, 265 gallon totes",
+      "storageHandling": {
+        "color": "Clear Light Brown",
+        "agitationRequired": true,
+        "heatedStorageRequired": false
+      }
+    },
+    {
+      "id": "prod_045",
+      "name": "NANO pHLOW",
+      "family": "Innovations",
+      "type": "Personalized",
+      "category": "Water Conditioner",
+      "tagline": "Transform Your Tank Mix",
+      "isNew": true,
+      "description": "An advanced water conditioner that combines several technologies to optimize spray performance and nutrient uptake. Lowers solution pH, conditions water, increases dissolved oxygen, reduces crop stress through bio-stimulants, and functions as a surfactant to enhance absorption.",
+      "technologies": {
+        "spectra": {
+          "name": "Spectra Technology",
+          "function": "Lowers spray solution pH while visually indicating the change through color. Ties up calcium, magnesium, and iron found in hard water."
+        },
+        "leafLink": {
+          "name": "LeafLink Technology",
+          "function": "Enhances nutrient absorption by adhering to the leaf surface and mimicking the plant's cuticular matrix, improving transcellular movement of inputs."
+        },
+        "pHirstAid": {
+          "name": "pHirstAid",
+          "function": "Bio-stimulant package with fulvic acid, kelp extract, plant hydrolysates, and carbohydrates to increase stress tolerance and boost beneficial microbial activity."
+        },
+        "nanoRain": {
+          "name": "NanoRain Technology",
+          "function": "Infuses spray solution with ultra-stable air molecules under 200 nanometers, enhancing droplet buoyancy, surface coverage, and oxygenation for more uniform deposition."
+        }
+      },
+      "features": [
+        "Spectra pH Technology - color changes to show when ideal pH range (4-6) is reached",
+        "LeafLink - enhances nutrient absorption by mimicking plant cuticular matrix",
+        "pHirstAid - bio-stimulant package (fulvic acid, kelp extract, plant hydrolysates, carbohydrates)",
+        "NanoRain - ultra-stable air molecules <200nm for improved coverage and oxygenation"
+      ],
+      "benefits": [
+        "Visual pH feedback - each pint drops water pH by roughly 2 points",
+        "Most tank-mixed pesticides perform best at pH 4-6",
+        "Hard water (pH 6.5-8.5) ties up chemistry before it reaches the field",
+        "Protects chemistry investment",
+        "Improves spray performance"
+      ],
+      "applicationMethod": ["Tank Mix"],
+      "rates": [
+        { "rate": "1-2 pints/100 gallons", "note": "Can drop tank pH by up to 4 points" }
+      ],
+      "crops": ["corn", "soybean", "wheat", "alfalfa"],
+      "agronomicReasoning": "Most hard water has a pH between 6.5 and 8.5 - too high for optimal spray performance. That means your chemistry isn't working as efficiently as it could. Creating the ideal pH range (4-6) maximizes product performance."
+    }
+  ],
+
+  "bulkHandlingProgram": {
+    "name": "Bulk Handling and Application Equipment Program",
+    "tagline": "As Easy As 4 Steps!",
+    "description": "Set your planter up with in-furrow or 2x2/2x2x2 row starter equipment. Add y-drop attachments to your toolbar or add Y-drops on your sprayer. Purchase liquid tank storage to take advantage of bulk discounts.",
+    "qualifyingEquipment": "Any equipment needed to both store OR apply our products can qualify",
+    "steps": [
+      {
+        "step": 1,
+        "action": "Determine your BULK nutrient order with your Sales Agronomist or Yield Consultant",
+        "note": "Bulk products require a 2,000 gallon minimum purchase quantity per product to qualify"
+      },
+      {
+        "step": 2,
+        "action": "Commit to purchasing for 3 years"
+      },
+      {
+        "step": 3,
+        "action": "Calculate equipment rebate: BULK gallons × $0.20/gallon × 3 years = personalized equipment payment"
+      },
+      {
+        "step": 4,
+        "action": "Purchase qualifying equipment and present receipt to Sales Agronomist or Yield Consultant by August 31, 2026",
+        "paymentTiming": "Receive payment in November 2026"
+      }
+    ],
+    "benefits": [
+      "Lower cost of entry for tanks and equipment",
+      "Capture positive ROI from Yield Innovations products",
+      "Reduced cost for buying BULK vs TOTE"
+    ],
+    "requirements": "A 3-year agreement is required to participate"
+  },
+
+  "storageHandlingGuidelines": {
+    "description": "Storage and handling requirements by product family",
+    "yieldStarter": [
+      { "product": "Vitaliz Gold", "color": "Clear, Dark Brown", "agitationRequired": true, "bulkHeatRequired": false, "toteHeatRequired": false, "maxLoadBulkTruck": 4500 },
+      { "product": "Vitaliz Silver", "color": "Clear, Light Brown", "agitationRequired": true, "bulkHeatRequired": false, "toteHeatRequired": true, "maxLoadBulkTruck": 4250 },
+      { "product": "Energiz Bolt", "color": "Clear, Dark Brown", "agitationRequired": true, "bulkHeatRequired": false, "toteHeatRequired": false, "maxLoadBulkTruck": 4500 },
+      { "product": "Energiz Spark", "color": "Clear/Slight Hazy Green", "agitationRequired": true, "bulkHeatRequired": false, "toteHeatRequired": false, "maxLoadBulkTruck": 4000 },
+      { "product": "Jumpstart SB", "color": "Clear Amber", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4750 }
+    ],
+    "nSide": [
+      { "product": "NKreaSe", "color": "Clear, Dark Brown", "agitationRequired": true, "bulkHeatRequired": false, "toteHeatRequired": false, "maxLoadBulkTruck": 4500 },
+      { "product": "Sidemate", "color": "Clear, Light Brown", "agitationRequired": true, "bulkHeatRequired": false, "toteHeatRequired": true, "maxLoadBulkTruck": 4250 },
+      { "product": "SideAgvantage Max", "color": "Clear, Dark Brown", "agitationRequired": true, "bulkHeatRequired": false, "toteHeatRequired": false, "maxLoadBulkTruck": 4500 },
+      { "product": "Kickstart+", "color": "Clear/Slight Hazy Green", "agitationRequired": true, "bulkHeatRequired": false, "toteHeatRequired": false, "maxLoadBulkTruck": 4000 },
+      { "product": "ZnB", "color": "Clear Amber", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4750 }
+    ],
+    "yieldBuilder": [
+      { "product": "Elevate", "color": "Clear, Dark Blue", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4800 },
+      { "product": "Elevate Complete", "color": "Light Blue", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4900 },
+      { "product": "KernelFiller", "color": "Clear Light Brown", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4250 },
+      { "product": "KernelFiller Complete", "color": "Light Brown", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4900 },
+      { "product": "PodFiller", "color": "Clear Dark Green", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4250 },
+      { "product": "PodFiller Complete", "color": "Opaque, Dark Green", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4900 },
+      { "product": "HeadFiller", "color": "Yellow", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4500 },
+      { "product": "GrainFiller", "color": "Clear Light Brown", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true, "maxLoadBulkTruck": 4800 }
+    ],
+    "leafBondAdjuvants": [
+      { "product": "Cobsafe 1Q", "color": "Light Yellow to Amber", "agitationRequired": true, "heatedStorageTotePkg": true },
+      { "product": "Driftlock 2Q", "color": "Off-White", "agitationRequired": true, "heatedStorageTotePkg": true },
+      { "product": "Inferno 2Q", "color": "Clear Light Amber", "agitationRequired": true, "heatedStorageTotePkg": false },
+      { "product": "Leaflock 1Q", "color": "Amber", "agitationRequired": true, "heatedStorageTotePkg": true },
+      { "product": "Triplerinse 1Q", "color": "Red", "agitationRequired": true, "heatedStorageTotePkg": true, "hazmat": true },
+      { "product": "Foam away", "color": "Opaque Cream", "agitationRequired": true, "heatedStorageTotePkg": true },
+      { "product": "Igniter 2Q", "color": "Clear Light Amber", "agitationRequired": true, "heatedStorageTotePkg": false },
+      { "product": "Targetlock 4Z", "color": "Clear Dark Amber", "agitationRequired": true, "heatedStorageTotePkg": false },
+      { "product": "Triplebond 2Q", "color": "Pale Yellow & Stringy/Slippery", "agitationRequired": true, "heatedStorageTotePkg": true },
+      { "product": "Watersoft 1Q", "color": "Clear Light Brown", "agitationRequired": true, "heatedStorageTotePkg": false }
+    ],
+    "innovations": [
+      { "product": "Hopperstart CN", "color": "Tan", "agitationRequired": "N/A", "bulkHeatRequired": "N/A", "toteHeatRequired": "N/A" },
+      { "product": "Hopperstart SB", "color": "Tan", "agitationRequired": "N/A", "bulkHeatRequired": "N/A", "toteHeatRequired": "N/A" },
+      { "product": "Revive", "color": "Clear Dark Maroon", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true },
+      { "product": "SugarKick", "color": "Clear, light yellow", "agitationRequired": true, "bulkHeatRequired": true, "toteHeatRequired": true },
+      { "product": "Hopperstart BIO CN", "color": "Tan", "agitationRequired": "N/A", "bulkHeatRequired": "N/A", "toteHeatRequired": "N/A" },
+      { "product": "Hopperstart BIO SB", "color": "Tan", "agitationRequired": "N/A", "bulkHeatRequired": "N/A", "toteHeatRequired": "N/A" },
+      { "product": "Decomp", "color": "Hazy Dark Brown", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true },
+      { "product": "HumiBond", "color": "Clear, Dark Brown", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true }
+    ],
+    "nanoTech": [
+      { "product": "Nanobond 4Z", "color": "Clear Light Blue", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true },
+      { "product": "Nanobond Mn", "color": "Clear Amber", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true },
+      { "product": "Nanobond B", "color": "Clear Yellow", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true },
+      { "product": "Nanobond Zn", "color": "Clear Light Yellow", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true },
+      { "product": "Nanobond KA", "color": "Clear Yellow/Gold", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true },
+      { "product": "Nano Drycoat", "color": "Red", "agitationRequired": true, "bulkHeatRequired": "N/A", "toteHeatRequired": true }
+    ]
+  },
+
+  "lateWinterEarlySpringChecklist": {
+    "description": "Checklist of activities to complete before planting to maximize efficiency and avoid costly mistakes",
+    "seed": [
+      "Place seed in the barn by your intended planting order",
+      "Put a piece of paper on the bags or boxes with the intended field name and population that you intend to plant",
+      "Double check your acres with your delivered seed and planting populations to ensure you have enough"
+    ],
+    "chemistry": [
+      "Stage chemistry products in your barn by both crop and application",
+      "Some product totes look similar - ensure product labels are facing outward and visible, and similar looking labels/totes are not stacked together by mistake",
+      "Recirculate ALL chemistry totes prior to use",
+      "Calibrate pumps and meters close to the time of use - viscosity of chemistry changes as the temperature changes and will alter your calibration",
+      "Clean all pumps and meters with TripleRinse tank cleaner to ensure no residues are left behind",
+      "Have TripleRinse tank cleaner and FoamAway defoamer - do you have a case of each?",
+      "Do you have enough chemistry products for your acres and use rate of each product? Double check all math",
+      "Prior to spraying, ensure all screens/nozzles have been thoroughly cleaned and the sprayer triple rinsed with TripleRinse tank cleaner"
+    ],
+    "nutritionalProducts": [
+      "Prior to bulk delivery of YieldStarters or YieldBuilder foliars, bulk tanks must be thoroughly emptied and cleaned if they were used for 28% or Thio-Sul in the past. No 28% or Thio-Sul can be left in the tank at all. Vitaliz cannot come in contact with UAN",
+      "If planter pumps/lines were winterized with UAN or anti-freeze, thoroughly clean out both pumps and lines prior to putting row starter products in your planter tanks",
+      "Check and clean all screens on your planter",
+      "Recirculate fertilizer totes prior to use. Bubble or recirculate bulk nutritional tanks to prevent any settling of raw ingredients. This is especially important if you took Fall delivery of these products",
+      "On your tender trailer, if using both 2x2 and in-furrow, ensure that plumbing is done in such a way to not have UAN come in contact with your in-furrow YieldStarters",
+      "Double check your use rates and acres with delivered product to ensure you have enough"
+    ]
+  }
+}

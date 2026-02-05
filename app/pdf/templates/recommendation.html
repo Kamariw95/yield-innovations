@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Yield Innovations — Product Recommendation</title>
+    <style>{{ css }}</style>
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="header-logo">
+            {% if logo_base64 %}
+            <img src="data:image/png;base64,{{ logo_base64 }}" alt="Yield Innovations">
+            {% endif %}
+        </div>
+        <div class="header-info">
+            Product Recommendation<br>
+            {{ date }}
+        </div>
+    </div>
+
+    <!-- Title -->
+    <h1>{{ farmer_name }} — {{ farm_name }}</h1>
+    <div class="subtitle">{{ crop_type | title }} | {{ total_acres }} Acres</div>
+
+    <!-- Farmer Info -->
+    <div class="farmer-info">
+        <div>
+            <div class="label">Equipment</div>
+            <div class="value">{{ equipment }}</div>
+        </div>
+        <div>
+            <div class="label">Sprayer</div>
+            <div class="value">{{ sprayer }}</div>
+        </div>
+        {% if nitrogen_approach %}
+        <div>
+            <div class="label">Nitrogen</div>
+            <div class="value">{{ nitrogen_approach }}</div>
+        </div>
+        {% endif %}
+    </div>
+
+    <!-- Executive Summary -->
+    {% if narrative.executive_summary %}
+    <h2>Executive Summary</h2>
+    <div class="narrative-section">
+        <p>{{ narrative.executive_summary }}</p>
+    </div>
+    {% endif %}
+
+    <!-- Soil Summary -->
+    <h2>Soil Analysis</h2>
+    <div class="soil-summary">
+        <div class="metric">
+            <div class="label">Organic Matter</div>
+            <div class="value">{{ soil.organic_matter_pct }}%</div>
+        </div>
+        <div class="metric">
+            <div class="label">CEC</div>
+            <div class="value">{{ soil.cec }}</div>
+        </div>
+        <div class="metric">
+            <div class="label">pH</div>
+            <div class="value">{{ soil.ph }}</div>
+        </div>
+        <div class="metric">
+            <div class="label">Phosphorus</div>
+            <div class="value">{{ soil.phosphorus_ppm }} ppm</div>
+        </div>
+        <div class="metric">
+            <div class="label">Potassium</div>
+            <div class="value">{{ soil.potassium_ppm }} ppm</div>
+        </div>
+        <div class="metric">
+            <div class="label">Below Critical</div>
+            <div class="value">{{ soil.pct_fields_below_critical }}%</div>
+        </div>
+    </div>
+    {% if narrative.soil_summary %}
+    <div class="section-content">
+        <p>{{ narrative.soil_summary }}</p>
+    </div>
+    {% endif %}
+
+    <!-- Product Recommendations Table -->
+    <h2>Recommended Products</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Application</th>
+                <th>Rate</th>
+                <th>Timing</th>
+                <th>Confidence</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for rec in recommendations %}
+            <tr>
+                <td><strong>{{ rec.product_name }}</strong></td>
+                <td>{{ rec.application_type }}</td>
+                <td>{{ rec.rate }}</td>
+                <td>{{ rec.timing }}</td>
+                <td>{{ (rec.confidence * 100) | round(0) | int }}%</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <!-- Per-Category Sections -->
+    {% if narrative.in_furrow_section %}
+    <h3>In-Furrow at Planting</h3>
+    <div class="section-content">
+        <p>{{ narrative.in_furrow_section }}</p>
+    </div>
+    {% endif %}
+
+    {% if narrative.get('2x2_section') %}
+    <h3>2x2 / Sidedress Band</h3>
+    <div class="section-content">
+        <p>{{ narrative['2x2_section'] }}</p>
+    </div>
+    {% endif %}
+
+    {% if narrative.sidedress_section %}
+    <h3>Sidedress Applications</h3>
+    <div class="section-content">
+        <p>{{ narrative.sidedress_section }}</p>
+    </div>
+    {% endif %}
+
+    {% if narrative.foliar_section %}
+    <h3>Foliar Applications</h3>
+    <div class="section-content">
+        <p>{{ narrative.foliar_section }}</p>
+    </div>
+    {% endif %}
+
+    <!-- Product Details with Talking Points -->
+    <h2>Product Details</h2>
+    {% for rec in recommendations %}
+    <h3>{{ rec.product_name }}</h3>
+    <p><strong>{{ rec.application_type | title }}</strong> — {{ rec.rate }} | {{ rec.timing }}</p>
+    <p>{{ rec.rationale }}</p>
+    {% if rec.talking_points %}
+    <ul class="talking-points">
+        {% for point in rec.talking_points %}
+        <li>{{ point }}</li>
+        {% endfor %}
+    </ul>
+    {% endif %}
+    {% endfor %}
+
+    <!-- TAPS Alignment -->
+    {% if narrative.taps_alignment %}
+    <h2>TAPS Alignment</h2>
+    <div class="taps-section">
+        <p>{{ narrative.taps_alignment }}</p>
+    </div>
+    {% endif %}
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="tagline">Farm on Purpose</div>
+        <p>Yield Innovations | yieldinnovations.com</p>
+        <p>This recommendation is generated by the Yield Innovations AI Recommendation Engine and should be reviewed by a certified consultant.</p>
+    </div>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "crop_type": "corn",
+  "total_acres": 500,
+  "farmer_name": "John Smith",
+  "farm_name": "Smith Family Farms",
+  "equipment": ["in_furrow", "two_by_two", "foliar_sprayer", "sidedress"],
+  "sprayer_ownership": "owns",
+  "nitrogen_approach": "sidedress",
+  "nitrogen_type": "uan_28",
+  "disease_pressure": "moderate",
+  "uses_fungicide": true,
+  "fungicide_timing": "VT-R3",
+  "target_yield": 220,
+  "notes": "Heavy clay soils in north fields, sandy loam in south"
+}

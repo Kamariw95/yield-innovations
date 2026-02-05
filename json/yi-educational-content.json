@@ -1,0 +1,353 @@
+{
+  "metadata": {
+    "source": "YouTube Video Transcripts",
+    "company": "Yield Innovations",
+    "presenter": "Ryan McAllister",
+    "purpose": "Educational content for AI to explain recommendations",
+    "totalTranscripts": 25,
+    "lastUpdated": "2026-01-25"
+  },
+
+  "corePhilosophy": {
+    "tagline": "Farm on Purpose",
+    "mission": "Empower growers with knowledge to understand WHAT they are buying, WHY they should buy it, and HOW to use it to make more money",
+    "antiPattern": "Throw it in because you're making a pass across the field anyway - that is NOT a good reason",
+    "approach": "Every recommendation must have an agronomic reason behind it"
+  },
+
+  "tapsExplanations": {
+    "overview": {
+      "fullName": "The Agronomic Profit System",
+      "developmentHistory": "Built over 6 years, based on research at Beck's Practical Farm Research",
+      "coreInsight": "Certain products work synergistically together - 1+1 can equal 3, but sometimes 1+1+1 equals -2. TAPS identifies the combinations that work 70% of the time.",
+      "systemVsIndividual": "Individual products can sometimes influence yield, but a SYSTEM of providing crops necessary nutrients at the right time, right place, and in available forms builds nutrient levels within plants and influences yield much more consistently",
+      "battingAverage": "Key products used together can bat over .700 vs .300 industry average for individual products"
+    },
+    "stepExplanations": {
+      "step1_dryFertilizer": {
+        "keyInsight": "Dry fertilizer is a good thing BELOW the critical levels - it will actually be profitable there. But there is NO positive return on investment if you're ABOVE the critical level.",
+        "cecConnection": "Critical levels vary by CEC (cation exchange capacity). As your soil's ability to hold water and nutrients changes, the critical level changes.",
+        "actionableAdvice": "Take dollars you were putting on maintenance plus 10% and shift them to areas below critical level. If you just fix 17% of your acres that are below critical, your APH goes up significantly.",
+        "whyItMatters": "We're not saying don't spread it - we're saying spread it WHERE it will make you money"
+      },
+      "step2_spoonFeeding": {
+        "availableForms": {
+          "keyData": "Acetate gets into the plant 40% faster than other forms - this data is from 1986, not new information",
+          "potassiumSolubility": "The dirt has to be 85% wet for potash (0-0-60) to be available. How often during reproduction is soil 85% wet? Hardly ever.",
+          "implication": "If it evaporates before the plant absorbs it, you wasted your money"
+        },
+        "keyTimes": {
+          "cornPotassium": "11% needed by V4, 48% needed by V13",
+          "cornPhosphorus": "31% needed V4-V13, over 60% needed after V14",
+          "soybeanReproductive": "81% K, 85% S, 90% Mn, 92% Zn, 94% B all needed during reproductive stages",
+          "wheatPhosphorus": "Nearly 30% needed prior to stem elongation - lack reduces tiller formation"
+        },
+        "rightPlaces": {
+          "mobileNutrients": ["Nitrogen", "Sulfur", "Boron", "Manganese"],
+          "immobileNutrients": ["Zinc", "Phosphorus", "Potassium"],
+          "placementRule": "Mobile nutrients can be placed in middle of 30-inch row - rain will move them to roots. Immobile nutrients must be placed near the root zone.",
+          "broadcastEfficiency": "Broadcast spread is only 25.7% efficient vs 100% for precision placement (in-furrow, 2x2, sidedress)"
+        }
+      },
+      "step3_rootRot": {
+        "whyItMatters": "If your roots are completely healthy, they take up water and nutrients better. The stuff we're doing in-furrow, 2x2, sidedress - if all our roots are alive, they can access all that better.",
+        "solution": "Ethos Elite controls root rot season long"
+      },
+      "step4_crownHealth": {
+        "anatomy": "The crown is where brace roots come off - it's the triangle area at the soil line",
+        "problem": "Fusarium crown rot clogs up this area with disease. That doesn't mean the plant is super happy - it means it's SICK and trying to bypass the rot. All that energy is taken away from yield.",
+        "prevalence": "Almost all of us have it, unless you're using Xyway",
+        "solution": "Xyway is the ONLY product that suppresses fusarium crown rot. It also eliminates your late season fungicide timing guesswork."
+      },
+      "step5_lateFungicide": {
+        "timing": "Use fungicides late enough to protect the last 30-40 days of grain fill",
+        "nutrientConnection": "At that late stage, we still need a lot of sulfur, zinc, boron, manganese. Apply those with the late fungicide for a nice yield response.",
+        "goal": "Keep that last 30 days healthy and maximize what those genetics can do"
+      },
+      "step6_nanotechnology": {
+        "whatItIs": "A silicon nanoparticle slightly larger than a virus that attracts nutrients or active ingredients to itself, loading the particle both inside and outside",
+        "howItLooks": "Nanoparticles look like coral - oddball shapes and sizes, porous, work like a magnet",
+        "howItWorks": "When an active ingredient loads on a nanoparticle, it will NOT let go until a reaction takes place when it crosses a cell membrane in a plant (root or leaf). This is called endocytosis.",
+        "endocytosisExplained": "Normal uptake moves molecules into plants ONE at a time. Endocytosis gets THOUSANDS of molecules in ALL AT ONCE.",
+        "stabilizationBenefit": "If we apply nanoparticles to dry fertilizer, it sits in soil loaded onto the particle waiting for a root. It can't react with other things in soil and become unavailable. Nitrogen can't volatilize because nanoparticles don't volatilize.",
+        "gameChanger": "This is the biggest game changer in agriculture since we got fungicides"
+      }
+    }
+  },
+
+  "productTalkingPoints": {
+    "yieldStarters": {
+      "vitalizGold": {
+        "positioning": "The Soil Health Starter",
+        "2026Upgrade": "Now includes seaweed kelp extract and Humica",
+        "keyIngredients": "80/20 ortho to poly phosphate blend, potassium acetate, NanoBond 4Z, EDTA-chelated zinc",
+        "humicaBenefits": ["Increases yield", "Improves uptake and metabolic efficiency", "Accelerates soil microbiology", "Improves soil structure and water permeability", "Increases root beneficial fungal growth", "Enhances seed germination and emergence", "Develops plant drought tolerance"],
+        "reframing": "It's time to rethink the role of an in-furrow row starter - this is so much more"
+      },
+      "vitalizSilver": {
+        "positioning": "The Premier In-Furrow Soil Health Starter for Tough Soils"
+      },
+      "energizBolt": {
+        "positioning": "The Go-Anywhere In-furrow Starter",
+        "idealFor": "When you have what feels like 27 soil types in the same field",
+        "philosophy": "Meet in the middle - stimulate biological activity on tough acres AND spoon-feed forms that come available later on better soils",
+        "potassiumSource": "Potassium hydroxide - 10 times more soluble than potassium sulfate",
+        "customization": "Can spike with HumiBond or NanoBond Ka to personalize"
+      },
+      "energizSpark": {
+        "positioning": "The Customization King",
+        "idealFor": "Growers wanting to minimize upfront cost OR wanting a base starter to completely personalize",
+        "spikeOptions": ["NanoBond Ka (low K fields)", "NanoBond Mn (high pH fields)", "HumiBond (soil health)", "NanoBond 4Z (maximize entry)"],
+        "reframing": "It's time to rethink that just going to the local retailer and getting the same starter that everyone else is using is a good idea"
+      },
+      "jumpstartSB": {
+        "positioning": "The In-furrow Soybean Starter",
+        "problemStatement": "Corn management is advancing rapidly but soybeans have stayed pretty consistent. How many new innovations are you incorporating into your soybean system?",
+        "science": "Plants modify surrounding soil by root exudates - fluids that create symbiotic relationships with soil biology. Challenge is it takes time for plants to grow large enough to produce significant exudates.",
+        "solution": "JumpStart SB provides organic acids and amino acids to feed the roots what exudates they're not yet producing",
+        "spikeOptions": ["Ethos Elite (root rot)", "HumiBond (soil health)", "Zeronate from FMC (Rhizoctonia, nematodes)"],
+        "callToAction": "It's time to get in-furrow on your soybean planter"
+      }
+    },
+    "nsideFamily": {
+      "nkrease": {
+        "positioning": "Thio-Sul Reimagined",
+        "replaces": "Thio-Sul",
+        "keyInsight": "It's time to rethink sulfur management - it's NOT just about nitrogen and sulfur. Potassium controls respiration, which is how plants move nutrients throughout the plant.",
+        "potassiumTiming": "11% K needed by V4, 48% by V13. What are you doing ON PURPOSE to ensure that demand is met?",
+        "thioSulProblem": "Both components (N and S) are highly leachable and prone to losses, so guys use more than necessary",
+        "formula": "Thio-Sul + Potassium Acetate + HumiBond + NanoBond 4Z = Thio-Sul Reimagined",
+        "callToAction": "Get rid of that nasty Thio-Sul and farm on purpose"
+      },
+      "sideAgvantageMax": {
+        "positioning": "Potassium Management Sidedress Product",
+        "2026Upgrade": "Humic/fulvic now replaced by HumiBond",
+        "idealScenarios": [
+          "Getting large percent of sulfur from other sources but still needing potassium",
+          "Fields with high base saturation of magnesium (>20%)"
+        ],
+        "magnesiumScience": "Magnesium has very high electronegativity - ties up potassium. HumiBond ties up excessive magnesium, allowing potassium to enter plant.",
+        "callToAction": "It's time to rethink just spreading potash because that's the way it's always been done"
+      },
+      "kickstartPlus": {
+        "positioning": "The 10-34-0 Alternative",
+        "replaces": "10-34-0 + Thio-Sul in 2x2",
+        "advantage": "20% more available orthophosphate than 10-34-0, plus needed sulfur and potassium",
+        "idealFor": "Growers who only have 2x2 (no in-furrow capability) OR low phosphorus testing fields (<15 ppm)",
+        "phosphorusTiming": "31% needed V6-V13, over 60% after V14 - high demand late",
+        "callToAction": "It's time to rethink the sidedress application as another opportunity to spoon feed available nutrition"
+      },
+      "znb": {
+        "positioning": "UAN Soil Applied Additive",
+        "soilTestData": {
+          "zinc": "51.8% of Great Lakes soils test low (Indiana 56.1%, Ohio 64.9%)",
+          "boron": "Over 60% of soils test low; Golden Harvest found 84% of 1200 Midwest farms tested low to very low"
+        },
+        "mobilityDifference": "Boron is mobile (can put in middle of row). Zinc is immobile (placement matters).",
+        "placementRequirement": "Only recommend ZnB be applied in 2x2 or through Y-drop - because zinc placement matters"
+      }
+    },
+    "yieldBuilderFamily": {
+      "elevate": {
+        "positioning": "The Vegetative Stage Workhorse",
+        "nutrientProfile": "N, P, K, S, Zn, Mn, B, Cu plus Revive for stress relief",
+        "uniqueness": "Many industry foliar fertilizers leave out phosphorus, but corn needs 31% during V4-V13, soybeans need 20% during vegetative, wheat needs 30% prior to stem elongation",
+        "keyIngredients": "100% available orthophosphate, potassium acetate (40% faster absorption)",
+        "reviveIncluded": "Reduces stress hormone ethylene to restore hormonal balance"
+      },
+      "elevateComplete": {
+        "positioning": "Elevate + Stress Mitigation + Nanotechnology",
+        "includes": "Full 1 qt/A Elevate + 1 qt/A SugarKick + 4 oz/A NanoBond 4Z"
+      },
+      "podFiller": {
+        "positioning": "Big Beans Matter",
+        "targetDemand": "Soybean reproductive stages demand 81% K, 85% S, 90% Mn, 92% Zn, 94% B",
+        "potassiumProblem": "0-0-60 needs soil to be 85% saturated to be available. How often during reproduction is soil 85% wet? Hardly ever.",
+        "insight": "Rain makes grain - but rain also makes soil-applied 0-0-60 available. Without it, you have a potassium-hungry plant.",
+        "timing": "Apply around R3 with or without fungicide"
+      },
+      "kernelFiller": {
+        "positioning": "Late-Season Corn Foliar",
+        "timing": "V14-R3"
+      },
+      "headFiller": {
+        "positioning": "High Yielding Wheat Foliar",
+        "uniqueFormulation": "Three plant-entry specialists: NanoBond 4Z, fulvic acid, potassium acetate",
+        "nutrients": "P, K, S, Zn, Mn, Cu, B",
+        "timing": "Apply at 2 qt/A with 13.7 oz/A Miravis Ace as part of TAPS for wheat"
+      },
+      "grainFiller": {
+        "positioning": "Late-Season Nitrogen and Micronutrient Boost",
+        "useCases": [
+          "Finish off the crop - one last push to finalize grain fill",
+          "Turn around a struggling crop (waterlogged, heat/drought stress)"
+        ],
+        "stressScenarios": {
+          "waterlogged": "Anaerobic conditions need nitrogen boost. Manganese boosts photosynthesis (often lacking in anaerobic conditions). Boron is critical for grain formation.",
+          "heatDrought": "Potassium aids drought tolerance but can't get it from dry soil. GrainFiller provides K + nanotechnology to buy time for rain."
+        },
+        "advice": "When tempted to give up on a crop, it's almost never the right thing to do"
+      }
+    },
+    "nanoTechFamily": {
+      "nanobond4Z": {
+        "positioning": "The Flagship Nanoparticle",
+        "howToUse": "Pour 4 oz/A into the product you want to enhance. It immediately begins loading whatever you poured it into.",
+        "whyItWorks": "Normal uptake: one molecule at a time. Endocytosis: thousands of molecules all at once.",
+        "benefits": ["Greater efficiencies", "Lower use rates possible", "Less losses", "Higher yields", "Better ROI"],
+        "validation": "Works so consistently across dozens of crops with data from nearly every state"
+      },
+      "nanobondKa": {
+        "positioning": "The 5-Tool Product",
+        "fiveTools": ["In-furrow", "2x2", "Foliar", "Sidedress", "Y-drop"],
+        "whyPotassiumAcetate": "Most efficient form of K getting into plants",
+        "researchData": {
+          "precisionPlanting2022_2023": "+6.4 bu/A corn at V5",
+          "becksPFR2022Indiana": "+3.1 bu/A soybeans at R3",
+          "becksPFR2023Delta": "+1.8 bu/A soybeans"
+        },
+        "kicker": "NanoBond Ka has over 4x more potassium acetate than what was tested"
+      },
+      "nanobondZn": {
+        "positioning": "EDTA Zinc Boost with Nanotechnology",
+        "deficiencyData": "Nearly 2/3 of all soil tests show low or very low zinc",
+        "zincFunctions": "Activates enzyme reactions, stimulates root and shoot growth, vital to chlorophyll",
+        "placement": "Zinc is immobile - placement near roots is essential",
+        "synergies": "Adequate zinc helps convert phosphorus into usable forms",
+        "antagonisms": "Excessive soil phosphorus (common in heavily manured fields) inhibits zinc uptake",
+        "manufacturing": "Zinc loaded onto nanoparticle first, then EDTA chelated to retain identity in soil"
+      },
+      "nanobondB": {
+        "positioning": "Boron with Nano for Enhanced Plant Uptake",
+        "deficiencyData": "Golden Harvest found 84% of 1200 Midwest farms tested low to very low",
+        "boronFunctions": {
+          "corn": "Pollination, silk elongation, tip kernel retention",
+          "soybeans": "Flower and pod retention",
+          "wheat": "Cell wall strength, flowering, grain set"
+        },
+        "mobilityNote": "Mobile in soil (placement not critical), but IMMOBILE in plant (can't redistribute). Must have steady supply from roots.",
+        "visualDemo": "Cluster pods appear where you sprayed Elevate Complete, but new growth above spray line doesn't show the effect - proves immobility"
+      },
+      "nanobondMn": {
+        "positioning": "Manganese with Nano for Efficient Uptake",
+        "deficiencyTriggers": ["High pH (especially >7.0)", "Sandy soils", "High organic matter (peat/muck)", "Dry conditions"],
+        "geographicHotspot": "Northern Indiana and Michigan - high pH + dry weather combination",
+        "function": "Maximizes photosynthesis - deficiency is easily recognizable",
+        "mobility": "Mobile in soil but difficult to build soil levels due to leaching. Foliar will move somewhat in plant."
+      }
+    },
+    "innovationsFamily": {
+      "humibond": {
+        "positioning": "Humics and Nanotech for Nutrient Efficiency",
+        "whatItIs": "Humica loaded onto a NanoBond 4Z nanoparticle",
+        "humicaUniqueness": "Cold molecular extraction (30 days) vs alkaline extraction (2-3 hours). Natural amino acids and sugars remain intact.",
+        "humicaCEC": "306 - will hold nutrients in place until crop needs them (vs average Midwest CEC of 10-12)",
+        "dualAction": "Both HOLDS and DELIVERS nutrients - unlike any other product on market",
+        "nitrogenStabilization": "Can hold/stabilize nitrogen for up to 200 days",
+        "yieldData": {
+          "source": "Long-term data on Humica portion since 2002",
+          "corn": "+7.3 bu/A average",
+          "soybeans": "+7 bu/A average",
+          "wheat": "+8 bu/A average"
+        }
+      }
+    }
+  },
+
+  "soilTestInsights": {
+    "deficiencyStatistics": {
+      "zinc": {
+        "source": "A&L Great Lakes Labs",
+        "finding": "51.8% of Great Lakes region soils test low",
+        "byState": {
+          "indiana": "56.1% low",
+          "ohio": "64.9% low"
+        }
+      },
+      "boron": {
+        "source1": "A&L Great Lakes Labs - over 60% test low",
+        "source2": "Golden Harvest 2016-2017 study of 1200 Midwest farms - 84% low to very low"
+      }
+    },
+    "criticalLevels": {
+      "phosphorus": {
+        "threshold": "15 ppm Bray P1 (or 30 lbs/acre)",
+        "source": "Ohio State 25 years of field trials"
+      },
+      "potassium": {
+        "threshold": "100 ppm AA",
+        "source": "Ohio State 25 years of field trials"
+      }
+    },
+    "variableRateImpact": "Variable rate technology inadvertently caused a micronutrient apocalypse - prior to VR, it was common to add micronutrients to straight-rate dry applications. That all went away."
+  },
+
+  "nutrientMobilityGuide": {
+    "mobileInSoil": {
+      "nutrients": ["Nitrogen", "Sulfur", "Boron", "Manganese"],
+      "implication": "Can be placed in middle of 30-inch row - rain will move to roots"
+    },
+    "immobileInSoil": {
+      "nutrients": ["Zinc", "Phosphorus", "Potassium"],
+      "implication": "Must be placed near root zone - won't move with water"
+    },
+    "immobileInPlant": {
+      "nutrients": ["Boron"],
+      "implication": "Will only affect plant parts it touches - won't redistribute to new growth. Need steady supply from roots."
+    },
+    "potassiumAvailability": {
+      "insight": "0-0-60 (potash) requires soil to be 85% saturated with water to become available",
+      "problem": "During reproductive stages when K demand is highest, soil is rarely 85% wet"
+    }
+  },
+
+  "salesObjectionHandling": {
+    "throwItInAnyway": {
+      "objection": "You're making a pass across the field anyway, just throw it in - won't cost much",
+      "response": "That's not a good reason. What is it? How is it different? Why should you use it? How do you use it - where should it be placed, in what form, and when? Every recommendation needs an agronomic reason."
+    },
+    "alwaysSpreadPotash": {
+      "objection": "We've always spread potash, that's how it's done",
+      "response": "The soil needs to be 85% wet for potash to be available. How often during reproduction is that true? Hardly ever. At peak demand, you have the least amount of K available from soil."
+    },
+    "soybeansDontNeedMuch": {
+      "objection": "Soybeans don't need as much management as corn",
+      "response": "How many new innovations are you incorporating into soybeans vs corn? If soybean yields aren't advancing, maybe it's because management isn't advancing. It all begins in the furrow."
+    },
+    "tooExpensive": {
+      "objection": "These products cost more than what I'm using now",
+      "response": "We're looking for things that work 70% of the time with positive ROI. Individual products bat .300, but a system bats .700. The question isn't cost - it's return on investment."
+    }
+  },
+
+  "fieldDemonstrations": {
+    "boronImmobility": {
+      "demonstration": "Spray Elevate Complete (contains boron) on soybeans. At spray line, you'll see cluster pods where flowers were retained. Above the spray line (new growth), no cluster pods - proving boron is immobile in the plant and only affects what it touches.",
+      "lesson": "Boron management needs to be systematic with steady supply from roots, not just one foliar shot"
+    },
+    "potassiumOnToughSoils": {
+      "observation": "Farmers often say 'if you don't get good rains late, beans just don't yield'",
+      "explanation": "Rain makes grain - but rain also makes soil-applied 0-0-60 available. Without rain, potassium-hungry plants can't access what's in the soil.",
+      "solution": "Foliar potassium in available forms (potassium acetate) with nanotechnology"
+    }
+  },
+
+  "consultantTraining": {
+    "productClassification": {
+      "foundational": {
+        "definition": "Products that every single farmer should use - bring something unique that enhances performance on all soil types and geographies",
+        "examples": "Products with consistent positive ROI across diverse conditions"
+      },
+      "personalized": {
+        "definition": "Products that allow flexibility within the system to address specific nuances that vary from farm to farm",
+        "examples": "Products selected based on soil type, equipment, deficiencies, budget"
+      }
+    },
+    "consultantMindset": {
+      "putFarmerFirst": "Be willing to put the needs of the farmer first",
+      "yieldJourney": "Go on a yield journey with both us and your farmer customers",
+      "openMind": "Be willing to have an open mind to new ideas",
+      "teachDontSell": "Empower farmers with knowledge - don't just sell products"
+    }
+  }
+}
