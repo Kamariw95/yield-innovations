@@ -5,7 +5,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
-from app.knowledge import catalog
+from app.knowledge import catalog, competitor_catalog, product_guide
 
 logger = structlog.get_logger()
 
@@ -15,6 +15,10 @@ async def lifespan(app: FastAPI):
     # Startup
     logger.info("Loading product catalog...")
     catalog.load()
+    logger.info("Loading competitor catalog...")
+    competitor_catalog.load()
+    logger.info("Loading product guide...")
+    product_guide.load()
     logger.info("Application ready")
     yield
     # Shutdown
@@ -53,5 +57,8 @@ async def health():
     return {
         "status": "ok",
         "products_loaded": len(catalog.products),
+        "competitors_loaded": len(competitor_catalog.competitors),
+        "product_guide_loaded": bool(product_guide.lookup_tables),
+        "testimonials_loaded": len(product_guide.testimonials),
         "pdf_available": pdf_generator.is_available,
     }

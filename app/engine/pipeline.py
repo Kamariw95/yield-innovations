@@ -9,9 +9,11 @@ from app.engine.filters import apply_equipment_filter, apply_sprayer_filter
 from app.engine.rates import generate_rationale, get_rate_and_timing
 from app.engine.scorer import score_products
 from app.engine.thresholds import apply_soil_thresholds
+from app.knowledge.competitor_catalog import competitor_catalog
 from app.knowledge.product_catalog import catalog
+from app.knowledge.product_guide import product_guide
 from app.schemas.questionnaire import QuestionnaireInput
-from app.schemas.recommendation import ProductRecommendation, RecommendationOutput
+from app.schemas.recommendation import CustomerTestimonial, ProductRecommendation, RecommendationOutput
 from app.schemas.soil import SimpleSoilInput
 
 logger = structlog.get_logger()
@@ -83,13 +85,14 @@ class RecommendationPipeline:
             "flags": {k: v for k, v in soil_flags.items() if v},
         })
 
-        # Step 5: Scoring
-        scored_by_slot, overall_confidence = score_products(
+        # Step 5: Scoring (includes upgrade path detection)
+        scored_by_slot, scored_adjuvants, overall_confidence, upgrade_paths = score_products(
             products, soil_flags, questionnaire
         )
         rule_trace["steps"].append({
             "step": "scoring",
             "confidence": round(overall_confidence, 2),
+            "upgrade_paths": upgrade_paths,
             "slots": {
                 slot: [
                     {"slug": p["slug"], "score": round(s, 1)}
@@ -97,11 +100,24 @@ class RecommendationPipeline:
                 ]
                 for slot, items in scored_by_slot.items()
             },
+            "adjuvants": [
+                {"slug": p["slug"], "score": round(s, 1)}
+                for p, s in scored_adjuvants[:5]  # Top 5 adjuvants
+            ],
         })
 
         # Step 6: Build recommendations with rates and rationale
         recommendations: list[ProductRecommendation] = []
         seen_slugs: set[str] = set()
+
+        # Map slots to current product fields for comparison point lookup
+        slot_to_current = {
+            "in-furrow": questionnaire.current_in_furrow,
+            "2x2": questionnaire.current_2x2,
+            "sidedress": questionnaire.current_sidedress_additive,
+            "hopper": questionnaire.current_hopper_treatment,
+            "foliar": questionnaire.current_foliar,
+        }
 
         for slot, scored_items in scored_by_slot.items():
             for product, score in scored_items:
@@ -123,6 +139,31 @@ class RecommendationPipeline:
                         if key in tp_data:
                             talking_points.append(tp_data[key])
 
+                # Add comparison talking points if this is an upgrade from a known competitor
+                current_product = slot_to_current.get(slot)
+                if current_product:
+                    comparison_points = competitor_catalog.get_comparison_points(current_product)
+                    if comparison_points:
+                        # Prepend comparison points - these are the most valuable for the consultant
+                        talking_points = comparison_points + talking_points
+                        logger.debug(
+                            "Added comparison points",
+                            slug=slug,
+                            current=current_product,
+                            points=len(comparison_points),
+                        )
+
+                # Get testimonial from product guide (separate from talking points)
+                testimonial_data = product_guide.get_testimonial_for_product(product["name"])
+                testimonial = None
+                if testimonial_data and testimonial_data.get("quote"):
+                    testimonial = CustomerTestimonial(
+                        customer=testimonial_data.get("customer", "Customer"),
+                        location=testimonial_data.get("location"),
+                        quote=testimonial_data["quote"],
+                        yield_increase=testimonial_data.get("yield_increase"),
+                    )
+
                 rec = ProductRecommendation(
                     product_slug=slug,
                     product_name=product["name"],
@@ -133,6 +174,7 @@ class RecommendationPipeline:
                     rationale=rationale,
                     confidence=min(score / 50.0, 1.0),
                     talking_points=talking_points,
+                    testimonial=testimonial,
                 )
                 recommendations.append(rec)
 

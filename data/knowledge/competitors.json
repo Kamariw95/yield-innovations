@@ -1,0 +1,102 @@
+{
+  "version": "1.0",
+  "description": "Competitor products and their YI replacement mappings. Used for upgrade-based recommendations.",
+  "competitors": [
+    {
+      "id": "thio-sul",
+      "name": "Thio-Sul",
+      "aliases": ["thiosul", "thio sul", "ammonium thiosulfate liquid"],
+      "slot": "sidedress",
+      "yi_replacement": "nkrease",
+      "comparison_points": [
+        "NKreaSe includes HumiBond for better nutrient retention",
+        "Enhanced sulfur availability compared to straight thiosulfate",
+        "Includes potassium for balanced nutrition"
+      ]
+    },
+    {
+      "id": "ats",
+      "name": "ATS",
+      "aliases": ["ammonium thiosulfate", "12-0-0-26s"],
+      "slot": "sidedress",
+      "yi_replacement": "sidemate",
+      "comparison_points": [
+        "SideMate adds micronutrients beyond just sulfur",
+        "Better compatibility with UAN blends",
+        "Includes zinc for improved nitrogen efficiency"
+      ]
+    },
+    {
+      "id": "10-34-0",
+      "name": "10-34-0",
+      "aliases": ["app", "ammonium polyphosphate", "liquid starter"],
+      "slot": "2x2",
+      "yi_replacement": "kickstart",
+      "comparison_points": [
+        "Kickstart Plus includes HumiBond technology",
+        "Enhanced phosphorus availability in cold soils",
+        "Potassium and sulfur included for complete starter nutrition"
+      ]
+    },
+    {
+      "id": "talc",
+      "name": "Talc",
+      "aliases": ["talcum", "talc powder", "seed lubricant"],
+      "slot": "hopper",
+      "yi_replacement": "hopperstart-cn",
+      "comparison_points": [
+        "HopperStart provides nutrition, not just lubrication",
+        "Includes zinc and manganese for early seedling vigor",
+        "Works with treated seed without reducing plantability"
+      ]
+    },
+    {
+      "id": "graphite",
+      "name": "Graphite",
+      "aliases": ["graphite powder", "seed graphite"],
+      "slot": "hopper",
+      "yi_replacement": "hopperstart-cn",
+      "comparison_points": [
+        "HopperStart provides nutrition, not just lubrication",
+        "No black residue or mess like graphite",
+        "Micronutrients enhance early plant establishment"
+      ]
+    },
+    {
+      "id": "dry-ams",
+      "name": "Dry AMS",
+      "aliases": ["ammonium sulfate", "ams", "spray grade ams"],
+      "slot": "tank_mix",
+      "yi_replacement": "watersoft-1q",
+      "comparison_points": [
+        "WaterSoft 1Q is liquid - no dissolving required",
+        "Conditions water AND enhances herbicide uptake",
+        "Won't clog screens or leave residue"
+      ]
+    },
+    {
+      "id": "uan-only",
+      "name": "Just UAN",
+      "aliases": ["straight uan", "uan 28", "uan 32", "28%", "32%"],
+      "slot": "sidedress",
+      "yi_replacement": "nkrease",
+      "comparison_points": [
+        "NKreaSe enhances nitrogen efficiency",
+        "Sulfur and potassium included for balanced sidedress",
+        "HumiBond reduces nitrogen loss to volatilization"
+      ]
+    },
+    {
+      "id": "generic-starter",
+      "name": "Generic Starter",
+      "aliases": ["6-24-6", "starter fertilizer", "pop-up"],
+      "slot": "in-furrow",
+      "yi_replacement": "vitaliz-gold",
+      "comparison_points": [
+        "Vitaliz Gold includes biologicals for root development",
+        "HumiBond technology for sustained nutrient release",
+        "Complete micronutrient package vs. just NPK"
+      ]
+    }
+  ]
+}

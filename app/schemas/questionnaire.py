@@ -59,3 +59,26 @@ class QuestionnaireInput(BaseModel):
     fungicide_timing: str | None = None
     target_yield: int | None = None
     notes: str | None = None
+
+    # Current products - captures "what are you using now?" for upgrade recommendations
+    # These are free-text to allow any competitor product name
+    current_in_furrow: str | None = Field(
+        default=None,
+        description="Current in-furrow starter product (e.g., '10-34-0', 'Jumpstart')"
+    )
+    current_2x2: str | None = Field(
+        default=None,
+        description="Current 2x2 starter product"
+    )
+    current_sidedress_additive: str | None = Field(
+        default=None,
+        description="Current sidedress additive (e.g., 'Thio-Sul', 'ATS', 'just UAN')"
+    )
+    current_hopper_treatment: str | None = Field(
+        default=None,
+        description="Current seed hopper treatment (e.g., 'talc', 'graphite')"
+    )
+    current_foliar: str | None = Field(
+        default=None,
+        description="Current foliar products or program"
+    )

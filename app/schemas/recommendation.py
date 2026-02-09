@@ -1,6 +1,15 @@
 from pydantic import BaseModel, Field
 
 
+class CustomerTestimonial(BaseModel):
+    """Customer testimonial for a product - separate from talking points."""
+
+    customer: str
+    location: str | None = None
+    quote: str
+    yield_increase: str | None = None
+
+
 class ProductRecommendation(BaseModel):
     product_slug: str
     product_name: str
@@ -11,6 +20,7 @@ class ProductRecommendation(BaseModel):
     rationale: str
     confidence: float = Field(ge=0, le=1)
     talking_points: list[str] = Field(default_factory=list)
+    testimonial: CustomerTestimonial | None = None  # "What customers have said"
 
 
 class RecommendationOutput(BaseModel):
