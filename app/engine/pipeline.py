@@ -4,6 +4,7 @@ import uuid
 
 import structlog
 
+from app.constants import CONFIDENCE_SCORE_DIVISOR
 from app.engine.eligibility import apply_crop_filter
 from app.engine.filters import apply_equipment_filter, apply_sprayer_filter
 from app.engine.rates import generate_rationale, get_rate_and_timing
@@ -172,7 +173,7 @@ class RecommendationPipeline:
                     rate=rate,
                     timing=timing,
                     rationale=rationale,
-                    confidence=min(score / 50.0, 1.0),
+                    confidence=min(score / CONFIDENCE_SCORE_DIVISOR, 1.0),
                     talking_points=talking_points,
                     testimonial=testimonial,
                 )

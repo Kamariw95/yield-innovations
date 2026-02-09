@@ -2,8 +2,38 @@
 
 import structlog
 
+from app.constants import (
+    ADJUVANT_BASE_SCORE,
+    ADJUVANT_CATEGORIES,
+    ADJUVANT_CROP_OIL_BONUS,
+    ADJUVANT_CROP_SPECIFIC_BONUS,
+    ADJUVANT_DEFOAMER_BONUS,
+    ADJUVANT_DRIFT_CONTROL_BONUS,
+    ADJUVANT_SURFACTANT_BONUS,
+    ADJUVANT_TANK_CLEANER_BONUS,
+    ADJUVANT_WATER_CONDITIONER_BONUS,
+    APPLICATION_SLOTS,
+    CATEGORY_PRIORITY_BONUS,
+    CATEGORY_PRIORITY_DECAY,
+    CATEGORY_SLOT_MAP,
+    COMPLETE_VARIANT_BONUS,
+    CORN_PRODUCTS,
+    CROP_MINOR_BONUS,
+    CROP_SECONDARY_BONUS,
+    CROP_SPECIFIC_BONUS,
+    FOUNDATIONAL_PRODUCT_BONUS,
+    MAX_PRODUCTS_PER_SLOT,
+    MIN_CONFIDENCE_THRESHOLD,
+    SOIL_FLAG_BONUS_HIGH,
+    SOIL_FLAG_BONUS_LOW,
+    SOIL_FLAG_BONUS_MEDIUM,
+    SOYBEAN_PRODUCTS,
+    TAPS_STEP_BONUSES,
+    UPGRADE_PATH_BONUS,
+    WHEAT_PRODUCTS,
+)
 from app.knowledge.competitor_catalog import competitor_catalog
-from app.schemas.questionnaire import CropType, EquipmentType, NitrogenApproach, QuestionnaireInput
+from app.schemas.questionnaire import CropType, EquipmentType, QuestionnaireInput
 from app.schemas.rules import (
     EquipmentValue,
     NitrogenApproachValue,
@@ -133,41 +163,9 @@ def _evaluate_product_rules(
 
     return total_boost, matched_rationales
 
-# Application slots in priority order
-APPLICATION_SLOTS = ["in-furrow", "2x2", "sidedress", "foliar"]
-
-# Note: Foundational vs Personalized is now in product data (product["type"])
+# Note: All scoring constants are now in app/constants.py with documentation.
 # Foundational products (from product guide): Ethos Elite LFR, Xyway LFR, NanoBond 4Z
-# These are recommended broadly; Personalized products depend on farm situation
-
-# Category priority within each slot
-CATEGORY_SLOT_MAP: dict[str, list[str]] = {
-    "in-furrow": ["in-furrow-starter", "starter", "specialty"],
-    "2x2": ["starter", "sidedress", "nanotech-additive"],
-    "sidedress": ["sidedress", "starter", "nanotech-additive"],
-    "foliar": ["foliar", "nanotech-additive", "adjuvant", "specialty"],
-}
-
-# "Complete" variants are preferred over base products
-COMPLETE_BONUS = 10
-
-# Upgrade path bonus - when we're replacing a known competitor product
-# This is a BIG boost because 85% of recommendations are based on what farmer is already doing
-UPGRADE_BONUS = 30
-
-# Max products to recommend per slot
-MAX_PER_SLOT = 3
-
-# Adjuvant categories for spray enhancement recommendations
-ADJUVANT_CATEGORIES = {
-    "surfactant": ["cobsafe-1q", "leaflock"],
-    "drift_control": ["driftlock", "targetlock"],
-    "crop_oil": ["igniter-2q"],
-    "mso": ["inferno-2q"],
-    "defoamer": ["foamaway"],
-    "tank_cleaner": ["triplerinse-1q"],
-    "water_conditioner": ["watersoft-1q"],
-}
+# These are recommended broadly; Personalized products depend on farm situation.
 
 
 def _get_upgrade_paths(questionnaire: QuestionnaireInput) -> dict[str, str]:
@@ -216,37 +214,37 @@ def _score_adjuvant(
     slug = product.get("slug", "")
 
     # Base score for all adjuvants
-    score += 5
+    score += ADJUVANT_BASE_SCORE
 
     # Surfactants - useful for most foliar applications
-    if slug in ADJUVANT_CATEGORIES.get("surfactant", []):
-        score += 10
+    if slug in ADJUVANT_CATEGORIES.get("surfactant", ()):
+        score += ADJUVANT_SURFACTANT_BONUS
         # CobSafe specifically for pre-tassel corn (APE-free)
         if slug == "cobsafe-1q" and questionnaire.crop_type == CropType.corn:
-            score += 5
+            score += ADJUVANT_CROP_SPECIFIC_BONUS
 
     # Drift control - important for aerial or windy conditions
-    if slug in ADJUVANT_CATEGORIES.get("drift_control", []):
-        score += 8
+    if slug in ADJUVANT_CATEGORIES.get("drift_control", ()):
+        score += ADJUVANT_DRIFT_CONTROL_BONUS
         # TargetLock for aerial applications
         if slug == "targetlock":
             score += 3
 
     # Crop oils and MSO - for burndown effectiveness
-    if slug in ADJUVANT_CATEGORIES.get("crop_oil", []) or slug in ADJUVANT_CATEGORIES.get("mso", []):
-        score += 8
+    if slug in ADJUVANT_CATEGORIES.get("crop_oil", ()) or slug in ADJUVANT_CATEGORIES.get("mso", ()):
+        score += ADJUVANT_CROP_OIL_BONUS
 
     # Water conditioner - protects glyphosate from hard water
-    if slug in ADJUVANT_CATEGORIES.get("water_conditioner", []):
-        score += 10  # Very commonly needed
+    if slug in ADJUVANT_CATEGORIES.get("water_conditioner", ()):
+        score += ADJUVANT_WATER_CONDITIONER_BONUS
 
     # Tank cleaner - always useful
-    if slug in ADJUVANT_CATEGORIES.get("tank_cleaner", []):
-        score += 5
+    if slug in ADJUVANT_CATEGORIES.get("tank_cleaner", ()):
+        score += ADJUVANT_TANK_CLEANER_BONUS
 
     # Defoamer - situational
-    if slug in ADJUVANT_CATEGORIES.get("defoamer", []):
-        score += 3
+    if slug in ADJUVANT_CATEGORIES.get("defoamer", ()):
+        score += ADJUVANT_DEFOAMER_BONUS
 
     return score
 
@@ -284,107 +282,98 @@ def _score_product(
 
     # Base score: Foundational products get a boost (from product guide classification)
     if product.get("type") == "Foundational":
-        score += 20
+        score += FOUNDATIONAL_PRODUCT_BONUS
 
     # UPGRADE PATH SCORING - the most important signal (85% of recommendations)
     # If this product is the YI replacement for what they're currently using, big boost
     if upgrade_paths:
         if upgrade_paths.get(slot) == slug:
-            score += UPGRADE_BONUS
+            score += UPGRADE_PATH_BONUS
             logger.debug("Upgrade path match", slug=slug, slot=slot)
         # Also check base slug for "complete" variants
         # e.g., if upgrade path is "kickstart", also boost "kickstart-complete"
         base_slug = slug.rsplit("-complete", 1)[0] if slug.endswith("-complete") else None
         if base_slug and upgrade_paths.get(slot) == base_slug:
-            score += UPGRADE_BONUS + COMPLETE_BONUS  # Extra boost for complete variant
+            score += UPGRADE_PATH_BONUS + COMPLETE_VARIANT_BONUS
             logger.debug("Upgrade path match (complete variant)", slug=slug, slot=slot)
 
-    # TAPS step scoring
+    # TAPS step scoring - bonuses defined in constants
     taps_step = product.get("taps_step")
-    if taps_step == 3:
-        # Step 3: Root Rot Protection (Ethos Elite) - proactive, broadly applicable
-        score += 15
-    elif taps_step == 4:
-        # Step 4: Crown Health (Xyway) - proactive disease management
-        score += 15
-    elif taps_step == 6:
-        # Step 6: Nanotech enhancers - boost uptake of other products
-        score += 5
+    if taps_step in TAPS_STEP_BONUSES:
+        score += TAPS_STEP_BONUSES[taps_step]
 
     # Category match for this slot
-    slot_categories = CATEGORY_SLOT_MAP.get(slot, [])
+    slot_categories = CATEGORY_SLOT_MAP.get(slot, ())
     if category in slot_categories:
         idx = slot_categories.index(category)
-        score += 15 - (idx * 3)  # Higher score for primary category
+        score += CATEGORY_PRIORITY_BONUS - (idx * CATEGORY_PRIORITY_DECAY)
 
     # "Complete" variants preferred
     if "complete" in slug:
-        score += COMPLETE_BONUS
+        score += COMPLETE_VARIANT_BONUS
 
     # Soil-driven scoring
     if soil_flags.get("high_pct_below_critical"):
         if slug == "kickstart":
-            score += 25  # Strong preference
+            score += SOIL_FLAG_BONUS_HIGH
         if "phosphorus" in product.get("why", "").lower() or "12" in product.get("analysis", ""):
-            score += 5
+            score += CROP_MINOR_BONUS
     elif soil_flags.get("prefer_nkrease"):
         if slug == "nkrease":
-            score += 25
+            score += SOIL_FLAG_BONUS_HIGH
 
     if soil_flags.get("low_organic_matter") or soil_flags.get("sandy_soil"):
         if slug == "humibond":
-            score += 15
+            score += SOIL_FLAG_BONUS_MEDIUM
         if "humibond" in product.get("derived_from", "").lower():
-            score += 5
+            score += CROP_MINOR_BONUS
 
     if soil_flags.get("low_phosphorus"):
-        analysis = product.get("analysis", "")
-        # Products with phosphorus in analysis (e.g., 8-19-3 has 19% P)
-        parts = analysis.split("-")
-        if len(parts) >= 2:
-            try:
-                p_value = float(parts[1].split("S")[0].split(".")[0])
-                if p_value > 0:
-                    score += 8
-            except (ValueError, IndexError):
-                pass
+        from app.schemas.product import parse_npk_from_analysis
+
+        npk = parse_npk_from_analysis(product.get("analysis", ""))
+        if npk and npk[1] > 0:  # Has phosphorus
+            score += SOIL_FLAG_BONUS_LOW
 
     if soil_flags.get("low_potassium"):
         if "potassium" in product.get("why", "").lower() or "ka" in slug:
-            score += 8
+            score += SOIL_FLAG_BONUS_LOW
         if slug == "nanobond-ka":
-            score += 10
+            score += CROP_SECONDARY_BONUS
 
     if soil_flags.get("high_ph"):
         if slug == "nanobond-mn":
-            score += 10  # Mn deficiency common in high pH soils
+            score += CROP_SECONDARY_BONUS  # Mn deficiency common in high pH soils
 
-    # Crop-specific scoring
+    # Crop-specific scoring using constants
     crop = questionnaire.crop_type
     if crop == CropType.corn:
-        if slug in ("kernelfiller", "kernelfiller-complete"):
-            score += 10 if slot == "foliar" else 0
-        if slug == "znb":
-            score += 5 if slot in ("2x2", "sidedress") else 0
+        if slug in CORN_PRODUCTS:
+            if slug in ("kernelfiller", "kernelfiller-complete") and slot == "foliar":
+                score += CROP_SECONDARY_BONUS
+            elif slug == "znb" and slot in ("2x2", "sidedress"):
+                score += CROP_MINOR_BONUS
     elif crop == CropType.soybeans:
-        if slug in ("podfiller", "podfiller-complete"):
-            score += 15 if slot == "foliar" else 0
-        if slug == "jumpstart-sb":
-            score += 15 if slot == "in-furrow" else 0
+        if slug in SOYBEAN_PRODUCTS:
+            if slug in ("podfiller", "podfiller-complete") and slot == "foliar":
+                score += CROP_SPECIFIC_BONUS
+            elif slug == "jumpstart-sb" and slot == "in-furrow":
+                score += CROP_SPECIFIC_BONUS
     elif crop == CropType.wheat:
-        if slug == "headfiller":
-            score += 15 if slot == "foliar" else 0
+        if slug in WHEAT_PRODUCTS:
+            if slug == "headfiller" and slot == "foliar":
+                score += CROP_SPECIFIC_BONUS
 
     # Nitrogen approach alignment
     if questionnaire.nitrogen_approach is not None:
         if questionnaire.nitrogen_approach.value in ("sidedress", "split_applied"):
             if category == "sidedress" and slot in ("2x2", "sidedress"):
-                score += 5
+                score += CROP_MINOR_BONUS
 
     # Disease pressure alignment
     if questionnaire.disease_pressure.value == "high":
         if "disease" in product.get("why", "").lower():
-            score += 5
+            score += CROP_MINOR_BONUS
 
     # Product-specific rules from products.json (extracted from Ryan's transcripts)
     rule_boost, rule_rationales = _evaluate_product_rules(product, questionnaire, soil_flags)
@@ -448,7 +437,7 @@ def score_products(
 
         # Sort by score descending
         slot_scores.sort(key=lambda x: x[1], reverse=True)
-        scored_by_slot[slot] = slot_scores[:MAX_PER_SLOT]
+        scored_by_slot[slot] = slot_scores[:MAX_PRODUCTS_PER_SLOT]
 
     # Calculate overall confidence
     if all_scores:
@@ -461,9 +450,9 @@ def score_products(
         overall_confidence = 0.0
 
     # If confidence is too low, fall back to rule-based ordering
-    if overall_confidence < 0.3:
+    if overall_confidence < MIN_CONFIDENCE_THRESHOLD:
         logger.warning("Low scoring confidence, using rule-based fallback", confidence=overall_confidence)
-        overall_confidence = max(overall_confidence, 0.3)
+        overall_confidence = max(overall_confidence, MIN_CONFIDENCE_THRESHOLD)
 
     # Score adjuvants separately (only if farmer owns sprayer)
     scored_adjuvants: list[tuple[dict, float]] = []

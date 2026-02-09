@@ -2,12 +2,10 @@
 
 import structlog
 
+from app.constants import SPRAYER_DEPENDENT_CATEGORIES
 from app.schemas.questionnaire import EquipmentType, SprayerOwnership
 
 logger = structlog.get_logger()
-
-# Categories that require a sprayer
-SPRAYER_DEPENDENT_CATEGORIES = {"foliar", "adjuvant", "nanotech-additive"}
 
 # Map equipment types to product application types
 EQUIPMENT_TO_APP_TYPE: dict[EquipmentType, set[str]] = {

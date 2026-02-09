@@ -6,6 +6,7 @@ from fastapi.middleware.cors import CORSMiddleware
 
 from app.config import settings
 from app.knowledge import catalog, competitor_catalog, product_guide
+from app.middleware import create_exception_logging_middleware, setup_exception_handlers
 
 logger = structlog.get_logger()
 
@@ -19,7 +20,11 @@ async def lifespan(app: FastAPI):
     competitor_catalog.load()
     logger.info("Loading product guide...")
     product_guide.load()
-    logger.info("Application ready")
+    logger.info(
+        "Application ready",
+        products=len(catalog.products),
+        competitors=len(competitor_catalog.competitors),
+    )
     yield
     # Shutdown
     logger.info("Application shutting down")
@@ -30,6 +35,12 @@ app = FastAPI(
     version="0.1.0",
     lifespan=lifespan,
 )
+
+# Exception handlers for consistent error responses
+setup_exception_handlers(app)
+
+# Request logging middleware
+create_exception_logging_middleware(app)
 
 # CORS middleware
 app.add_middleware(
