@@ -32,138 +32,14 @@ from app.constants import (
     UPGRADE_PATH_BONUS,
     WHEAT_PRODUCTS,
 )
+from app.engine.rule_evaluator import evaluate_product_rules
 from app.knowledge.competitor_catalog import competitor_catalog
 from app.schemas.questionnaire import CropType, EquipmentType, QuestionnaireInput
-from app.schemas.rules import (
-    EquipmentValue,
-    NitrogenApproachValue,
-    SoilFlagValue,
-)
 
 logger = structlog.get_logger()
 
-
-def _evaluate_product_rules(
-    product: dict,
-    questionnaire: QuestionnaireInput,
-    soil_flags: dict,
-) -> tuple[float, list[str]]:
-    """Evaluate product-specific rules from products.json.
-
-    Rules use standardized enum values defined in app.schemas.rules:
-    - EquipmentValue: in_furrow, two_by_two, sidedress, foliar_sprayer, y_drop
-    - SoilFlagValue: low_phosphorus, low_potassium, sandy_soil, etc.
-    - NitrogenApproachValue: sidedress, pre_plant, split_applied
-
-    Returns:
-        (total_boost, list of rationales from matched rules)
-    """
-    rules = product.get("rules", [])
-    if not rules:
-        return 0.0, []
-
-    total_boost = 0.0
-    matched_rationales: list[str] = []
-
-    # Convert equipment to set of valid enum values
-    equipment_values = {e.value for e in questionnaire.equipment}
-
-    # Build current products list for matching
-    current_products = []
-    for field in [
-        questionnaire.current_in_furrow,
-        questionnaire.current_2x2,
-        questionnaire.current_sidedress_additive,
-        questionnaire.current_hopper_treatment,
-        questionnaire.current_foliar,
-    ]:
-        if field:
-            current_products.append(field.lower())
-
-    for rule in rules:
-        when = rule.get("when", {})
-        matched = True
-
-        # Check has_equipment condition (uses EquipmentValue enum)
-        if "has_equipment" in when:
-            required = set(when["has_equipment"])
-            # Validate values are valid EquipmentValue
-            for val in required:
-                if val not in [e.value for e in EquipmentValue]:
-                    logger.warning("Invalid equipment value in rule", value=val, rule_id=rule.get("id"))
-            if not required.issubset(equipment_values):
-                matched = False
-
-        # Check not_has_equipment condition (uses EquipmentValue enum)
-        if matched and "not_has_equipment" in when:
-            excluded = set(when["not_has_equipment"])
-            for val in excluded:
-                if val not in [e.value for e in EquipmentValue]:
-                    logger.warning("Invalid equipment value in rule", value=val, rule_id=rule.get("id"))
-            if excluded.intersection(equipment_values):
-                matched = False
-
-        # Check soil_flag condition (uses SoilFlagValue enum)
-        if matched and "soil_flag" in when:
-            flag_name = when["soil_flag"]
-            if flag_name not in [f.value for f in SoilFlagValue]:
-                logger.warning("Invalid soil flag in rule", flag=flag_name, rule_id=rule.get("id"))
-            if not soil_flags.get(flag_name):
-                matched = False
-
-        # Check current_product_contains condition (free text for fuzzy matching)
-        if matched and "current_product_contains" in when:
-            search_terms = [t.lower() for t in when["current_product_contains"]]
-            found = False
-            for current in current_products:
-                for term in search_terms:
-                    if term in current:
-                        found = True
-                        break
-                if found:
-                    break
-            if not found:
-                matched = False
-
-        # Check nitrogen_approach condition (uses NitrogenApproachValue enum)
-        if matched and "nitrogen_approach" in when:
-            valid_approaches = when["nitrogen_approach"]
-            for val in valid_approaches:
-                if val not in [n.value for n in NitrogenApproachValue]:
-                    logger.warning("Invalid nitrogen approach in rule", value=val, rule_id=rule.get("id"))
-            if questionnaire.nitrogen_approach is None:
-                matched = False
-            elif questionnaire.nitrogen_approach.value not in valid_approaches:
-                matched = False
-
-        # Check crop_type condition
-        if matched and "crop_type" in when:
-            valid_crops = when["crop_type"]
-            if questionnaire.crop_type.value not in valid_crops:
-                matched = False
-
-        # Check sprayer_ownership condition
-        if matched and "sprayer_ownership" in when:
-            valid_ownership = when["sprayer_ownership"]
-            if questionnaire.sprayer_ownership.value not in valid_ownership:
-                matched = False
-
-        if matched:
-            boost = rule.get("boost", 0)
-            total_boost += boost
-            rationale = rule.get("rationale", "")
-            if rationale:
-                matched_rationales.append(rationale)
-            logger.debug(
-                "Product rule matched",
-                product=product.get("slug"),
-                rule_id=rule.get("id"),
-                boost=boost,
-            )
-
-    return total_boost, matched_rationales
-
 # Note: All scoring constants are now in app/constants.py with documentation.
+# Rule evaluation logic is now in app/engine/rule_evaluator.py
 # Foundational products (from product guide): Ethos Elite LFR, Xyway LFR, NanoBond 4Z
 # These are recommended broadly; Personalized products depend on farm situation.
 
@@ -376,7 +252,7 @@ def _score_product(
             score += CROP_MINOR_BONUS
 
     # Product-specific rules from products.json (extracted from Ryan's transcripts)
-    rule_boost, rule_rationales = _evaluate_product_rules(product, questionnaire, soil_flags)
+    rule_boost, rule_rationales = evaluate_product_rules(product, questionnaire, soil_flags)
     if rule_boost != 0:
         score += rule_boost
         logger.debug(
