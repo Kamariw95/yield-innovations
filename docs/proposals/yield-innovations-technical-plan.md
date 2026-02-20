@@ -141,39 +141,41 @@ This document provides a comprehensive technical blueprint for the Yield Innovat
 
 ### Infrastructure Topology (DigitalOcean)
 
+For Phase 0-1 (6-10 consultants), we use a simplified single-droplet architecture that minimizes cost while remaining production-ready. This can scale to a multi-droplet HA setup in future phases if needed.
+
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
 │                         DIGITALOCEAN VPC                                     │
 │                                                                              │
 │  ┌─────────────────────────────────────────────────────────────────────┐    │
-│  │                      PUBLIC SUBNET                                   │    │
-│  │  ┌─────────────────┐              ┌─────────────────┐               │    │
-│  │  │  Load Balancer  │              │   Spaces CDN    │               │    │
-│  │  │   (optional)    │              │  (PDF delivery) │               │    │
-│  │  └────────┬────────┘              └─────────────────┘               │    │
-│  └───────────┼──────────────────────────────────────────────────────────┘    │
-│              │                                                               │
-│  ┌───────────┼──────────────────────────────────────────────────────────┐    │
-│  │           ▼            PRIVATE SUBNET                                │    │
-│  │  ┌─────────────────┐  ┌─────────────────┐  ┌─────────────────┐      │    │
-│  │  │   API Droplet   │  │ Worker Droplet  │  │  Obs Droplet    │      │    │
-│  │  │                 │  │                 │  │                 │      │    │
-│  │  │  FastAPI + Auth │  │ Celery Workers  │  │ Grafana + Prom  │      │    │
-│  │  │  2 vCPU / 4GB   │  │ 2 vCPU / 4GB    │  │ + Loki + Tempo  │      │    │
-│  │  └────────┬────────┘  └────────┬────────┘  └─────────────────┘      │    │
-│  │           │                    │                                     │    │
-│  │           └──────────┬─────────┘                                     │    │
-│  │                      ▼                                               │    │
-│  │  ┌─────────────────────────────────────────────────────────────┐    │    │
-│  │  │                   DATA LAYER                                 │    │    │
-│  │  │  ┌─────────────┐  ┌─────────────┐  ┌─────────────┐          │    │    │
-│  │  │  │  Managed    │  │  Managed    │  │   Spaces    │          │    │    │
-│  │  │  │  Postgres   │  │   Redis     │  │   Bucket    │          │    │    │
-│  │  │  └─────────────┘  └─────────────┘  └─────────────┘          │    │    │
-│  │  └─────────────────────────────────────────────────────────────┘    │    │
-│  └──────────────────────────────────────────────────────────────────────┘    │
+│  │                      PRODUCTION DROPLET (4 vCPU / 8GB)              │    │
+│  │                                                                      │    │
+│  │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐              │    │
+│  │  │   FastAPI    │  │    Redis     │  │    Nginx     │              │    │
+│  │  │  + Celery    │  │   (local)    │  │   (proxy)    │              │    │
+│  │  │   Workers    │  │              │  │              │              │    │
+│  │  └──────────────┘  └──────────────┘  └──────────────┘              │    │
+│  │                                                                      │    │
+│  └─────────────────────────────────────────────────────────────────────┘    │
+│                                                                              │
+│  ┌─────────────────────────────────────────────────────────────────────┐    │
+│  │                          DATA LAYER                                  │    │
+│  │  ┌─────────────────────────┐         ┌─────────────────────────┐   │    │
+│  │  │      Managed Postgres   │         │      Spaces Bucket      │   │    │
+│  │  │    (backups included)   │         │     (PDF storage)       │   │    │
+│  │  └─────────────────────────┘         └─────────────────────────┘   │    │
+│  └─────────────────────────────────────────────────────────────────────┘    │
+│                                                                              │
+│  DNS: app.yieldinnovations.com                                              │
 └─────────────────────────────────────────────────────────────────────────────┘
 ```
+
+**Why this architecture:**
+- Single droplet handles 6-10 consultants with room to spare
+- Managed Postgres provides automatic backups and point-in-time recovery
+- Redis runs locally on the droplet (just task queue, not critical data)
+- Spaces bucket for PDF storage with CDN delivery
+- Easy to scale up when user base grows
 
 ---
 
@@ -267,21 +269,20 @@ The tool outputs agronomic recommendations—not pricing. Pricing negotiation re
 
 | Task | Deliverable |
 |------|-------------|
-| Provision DigitalOcean resources | VPC, droplets, managed Postgres, Spaces bucket |
+| Provision DigitalOcean resources | VPC, single droplet, managed Postgres, Spaces bucket |
 | Configure Terraform | `infra/terraform/` with all resources defined |
-| Set up CI/CD | GitHub Actions → Docker build → deploy to droplets |
+| Set up CI/CD | GitHub Actions → Docker build → deploy to droplet |
 | Configure DNS | `app.yieldinnovations.com` (or similar) |
 | Deploy observability stack | Grafana, Prometheus, Loki, Tempo running |
 
 ```
 infra/
 ├── terraform/
-│   ├── main.tf
+│   ├── main.tf           # All resources (single-env setup)
 │   ├── variables.tf
-│   ├── droplets.tf
-│   ├── database.tf
-│   ├── spaces.tf
-│   └── networking.tf
+│   ├── outputs.tf
+│   ├── terraform.tfvars
+│   └── cloud-init.yaml
 ├── docker/
 │   ├── docker-compose.yml
 │   ├── docker-compose.prod.yml
@@ -952,132 +953,87 @@ class Settings(BaseSettings):
 
 ### Overview
 
-We use a progressive environment strategy that minimizes infrastructure costs during development while ensuring production readiness when needed.
+For Phase 0-1, we use a single production environment. This is sufficient for 6-10 consultants and keeps infrastructure costs minimal. Additional environments (staging, HA production) can be added in future phases as the user base grows.
 
 ```
 ┌─────────────────────────────────────────────────────────────────────────────┐
-│                        ENVIRONMENT PROGRESSION                               │
+│                        ENVIRONMENT STRATEGY                                  │
 └─────────────────────────────────────────────────────────────────────────────┘
 
-  ┌─────────────┐         ┌─────────────┐         ┌─────────────┐
-  │     DEV     │────────▶│   STAGING   │────────▶│    PROD     │
-  │   (Remote)  │         │  (Phase 3)  │         │  (Launch)   │
-  └─────────────┘         └─────────────┘         └─────────────┘
-        │                       │                       │
-        ▼                       ▼                       ▼
-  ┌─────────────┐         ┌─────────────┐         ┌─────────────┐
-  │ Single      │         │ Production  │         │ Full HA     │
-  │ droplet     │         │ mirror      │         │ setup       │
-  │ All-in-one  │         │ Smaller SKU │         │ Load balanced│
-  └─────────────┘         └─────────────┘         └─────────────┘
+  Phase 0-1 (Current)                    Future Phases (If Needed)
+  ┌─────────────────┐                    ┌─────────────┐    ┌─────────────┐
+  │      PROD       │        ──────▶     │   STAGING   │    │    PROD     │
+  │  Single droplet │                    │   (mirror)  │    │   (HA)      │
+  │   6-10 users    │                    └─────────────┘    └─────────────┘
+  └─────────────────┘
 ```
 
-### Environment Details
+### Production Environment (Phase 0-1)
 
-| Environment | Purpose | When Created | Infrastructure |
-|-------------|---------|--------------|----------------|
-| **Development** | Active development, testing, iteration | Phase 0 (Feb) | Single droplet, all services co-located |
-| **Staging** | Production mirror, final testing, consultant beta | Phase 3 (Jun) | Production topology, smaller SKUs |
-| **Production** | Live system for all consultants | Phase 4 (Aug) | Full HA setup, load balanced |
-
-### Development Environment (Phase 0-2)
-
-Single remote droplet running all services:
+Single droplet running all services, with managed Postgres for data durability:
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
-│                    DEV DROPLET (4 vCPU / 8GB)                   │
+│                    PROD DROPLET (4 vCPU / 8GB)                  │
 │                                                                  │
 │  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
-│  │   FastAPI    │  │    Redis     │  │   Postgres   │          │
-│  │   + Workers  │  │   (local)    │  │   (local)    │          │
-│  └──────────────┘  └──────────────┘  └──────────────┘          │
-│                                                                  │
-│  ┌──────────────┐  ┌──────────────┐                             │
-│  │   Grafana    │  │    Nginx     │                             │
-│  │   + Prom     │  │   (proxy)    │                             │
-│  └──────────────┘  └──────────────┘                             │
-│                                                                  │
-│  DNS: dev.yieldinnovations.app                                   │
-│  Access: Team only (IP allowlist or VPN)                        │
-└─────────────────────────────────────────────────────────────────┘
-```
-
-**Why remote dev (not local):**
-- Consistent environment across team
-- No "works on my machine" issues
-- Easier to share with stakeholders for feedback
-- Closer to production from day 1
-- LLM API keys stay server-side
-
-### Staging Environment (Phase 3+)
-
-Mirrors production topology with smaller resources:
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                      STAGING ENVIRONMENT                         │
-│                                                                  │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
-│  │  API Droplet │  │   Worker     │  │     Obs      │          │
-│  │  (2vCPU/4GB) │  │  (2vCPU/4GB) │  │  (2vCPU/4GB) │          │
-│  └──────────────┘  └──────────────┘  └──────────────┘          │
-│                                                                  │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
-│  │   Managed    │  │   Managed    │  │    Spaces    │          │
-│  │   Postgres   │  │    Redis     │  │    Bucket    │          │
-│  └──────────────┘  └──────────────┘  └──────────────┘          │
-│                                                                  │
-│  DNS: staging.yieldinnovations.app                              │
-│  Access: Team + beta consultants                                │
-└─────────────────────────────────────────────────────────────────┘
-```
-
-### Production Environment (Launch)
-
-Full high-availability setup:
-
-```
-┌─────────────────────────────────────────────────────────────────┐
-│                     PRODUCTION ENVIRONMENT                       │
-│                                                                  │
-│  ┌─────────────────────────────────────────────────────────┐   │
-│  │                    Load Balancer                         │   │
-│  └───────────────────────────┬─────────────────────────────┘   │
-│                              │                                   │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
-│  │  API Droplet │  │  API Droplet │  │   Worker x2  │          │
-│  │      #1      │  │      #2      │  │              │          │
-│  └──────────────┘  └──────────────┘  └──────────────┘          │
-│                                                                  │
-│  ┌──────────────┐  ┌──────────────┐  ┌──────────────┐          │
-│  │   Managed    │  │   Managed    │  │    Spaces    │          │
-│  │   Postgres   │  │    Redis     │  │   + CDN      │          │
-│  │  (HA tier)   │  │  (HA tier)   │  │              │          │
+│  │   FastAPI    │  │    Redis     │  │    Nginx     │          │
+│  │   + Celery   │  │   (local)    │  │   (proxy)    │          │
+│  │   Workers    │  │              │  │   + TLS      │          │
 │  └──────────────┘  └──────────────┘  └──────────────┘          │
 │                                                                  │
 │  DNS: app.yieldinnovations.com                                  │
 │  Access: All consultants                                        │
 └─────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────┐
+│                        MANAGED SERVICES                          │
+│                                                                  │
+│  ┌──────────────────────────┐  ┌──────────────────────────┐    │
+│  │     Managed Postgres     │  │      Spaces Bucket       │    │
+│  │   - Automatic backups    │  │   - PDF storage          │    │
+│  │   - Point-in-time        │  │   - CDN delivery         │    │
+│  │     recovery             │  │                          │    │
+│  └──────────────────────────┘  └──────────────────────────┘    │
+└─────────────────────────────────────────────────────────────────┘
 ```
+
+**Why single environment:**
+- 6-10 consultants don't need multi-droplet HA
+- Reduces infrastructure cost (~$50-70/mo vs ~$200+/mo)
+- Managed Postgres handles data durability and backups
+- Easy to scale up when user base grows (Terraform supports it)
+- Local development uses Docker Compose (same containers)
+
+**When to scale up:**
+- User base exceeds 20-30 concurrent users
+- Need for zero-downtime deployments becomes critical
+- Separate staging environment needed for consultant beta testing
+
+### Future: Scaled Environment (Phase 2+)
+
+If future phases are contracted and user base grows, the Terraform configuration supports scaling to:
+
+- **Staging environment**: Production mirror with smaller SKUs for testing
+- **HA Production**: Load balancer + multiple API/worker droplets
+- **Managed Redis**: If task queue becomes critical path
 
 ### Environment Configuration
 
-Each environment uses the same codebase with environment-specific configuration:
+The codebase uses environment variables for configuration:
 
 ```
-.env.development     # Dev environment variables
-.env.staging         # Staging environment variables
-.env.production      # Production environment variables
+.env                 # Local development (Docker Compose)
+.env.production      # Production droplet
 ```
 
-| Variable | Dev | Staging | Prod |
-|----------|-----|---------|------|
-| `DATABASE_URL` | Local Postgres | Managed Postgres (small) | Managed Postgres (HA) |
-| `REDIS_URL` | Local Redis | Managed Redis | Managed Redis (HA) |
-| `LOG_LEVEL` | DEBUG | INFO | WARNING |
-| `SENTRY_ENABLED` | false | true | true |
-| `LLM_RATE_LIMIT` | Low | Medium | Full |
+| Variable | Local Dev | Production |
+|----------|-----------|------------|
+| `DATABASE_URL` | Local Postgres (Docker) | Managed Postgres |
+| `REDIS_URL` | Local Redis (Docker) | Local Redis (on droplet) |
+| `LOG_LEVEL` | DEBUG | INFO |
+| `SENTRY_ENABLED` | false | true |
+| `ENVIRONMENT` | development | production |
 
 ---
 
@@ -1668,43 +1624,19 @@ Approve a quote (triggers order if Phase 5 active).
 
 ### Terraform Structure
 
+Simplified structure for Phase 0-1 single-environment deployment:
+
 ```
 infra/
 └── terraform/
-    ├── main.tf              # Provider config, backend
+    ├── main.tf              # All resources in one file
     ├── variables.tf         # Input variables
-    ├── outputs.tf           # Output values
-    ├── environments/
-    │   ├── dev.tfvars
-    │   ├── staging.tfvars
-    │   └── prod.tfvars
-    ├── modules/
-    │   ├── networking/
-    │   │   ├── main.tf      # VPC, firewalls
-    │   │   ├── variables.tf
-    │   │   └── outputs.tf
-    │   ├── compute/
-    │   │   ├── main.tf      # Droplets
-    │   │   ├── variables.tf
-    │   │   └── outputs.tf
-    │   ├── database/
-    │   │   ├── main.tf      # Managed Postgres
-    │   │   ├── variables.tf
-    │   │   └── outputs.tf
-    │   ├── storage/
-    │   │   ├── main.tf      # Spaces buckets
-    │   │   ├── variables.tf
-    │   │   └── outputs.tf
-    │   └── dns/
-    │       ├── main.tf      # DNS records
-    │       ├── variables.tf
-    │       └── outputs.tf
-    └── scripts/
-        ├── init.sh          # Initialize backend
-        └── apply.sh         # Apply with correct vars
+    ├── outputs.tf           # Output values (DB URL, droplet IP, etc.)
+    ├── terraform.tfvars     # Production values
+    └── cloud-init.yaml      # Droplet bootstrap script
 ```
 
-### Example: Main Configuration
+### Main Configuration
 
 ```hcl
 # main.tf
@@ -1721,8 +1653,8 @@ terraform {
   backend "s3" {
     endpoint                    = "nyc3.digitaloceanspaces.com"
     bucket                      = "yield-terraform-state"
-    key                         = "terraform.tfstate"
-    region                      = "us-east-1"  # Required but ignored
+    key                         = "prod/terraform.tfstate"
+    region                      = "us-east-1"  # Required but ignored by DO
     skip_credentials_validation = true
     skip_metadata_api_check     = true
   }
@@ -1732,125 +1664,154 @@ provider "digitalocean" {
   token = var.do_token
 }
 
-# Networking
-module "networking" {
-  source      = "./modules/networking"
-  environment = var.environment
-  region      = var.region
-}
-
-# Compute
-module "compute" {
-  source      = "./modules/compute"
-  environment = var.environment
-  region      = var.region
-  vpc_id      = module.networking.vpc_id
-  ssh_keys    = var.ssh_keys
-
-  api_size    = var.api_droplet_size
-  worker_size = var.worker_droplet_size
-}
-
-# Database
-module "database" {
-  source      = "./modules/database"
-  environment = var.environment
-  region      = var.region
-  vpc_id      = module.networking.vpc_id
-
-  db_size     = var.db_size
-}
-
-# Storage
-module "storage" {
-  source      = "./modules/storage"
-  environment = var.environment
-  region      = var.region
-}
-```
-
-### Example: Compute Module
-
-```hcl
-# modules/compute/main.tf
-resource "digitalocean_droplet" "api" {
-  count    = var.api_count
-  name     = "yield-${var.environment}-api-${count.index + 1}"
-  size     = var.api_size
-  image    = "docker-20-04"
-  region   = var.region
-  vpc_uuid = var.vpc_id
-  ssh_keys = var.ssh_keys
-
-  tags = ["yield", var.environment, "api"]
-
-  user_data = templatefile("${path.module}/cloud-init.yaml", {
-    environment = var.environment
-  })
-}
-
-resource "digitalocean_droplet" "worker" {
-  count    = var.worker_count
-  name     = "yield-${var.environment}-worker-${count.index + 1}"
-  size     = var.worker_size
-  image    = "docker-20-04"
-  region   = var.region
-  vpc_uuid = var.vpc_id
-  ssh_keys = var.ssh_keys
-
-  tags = ["yield", var.environment, "worker"]
-}
-
-resource "digitalocean_loadbalancer" "api" {
-  count  = var.environment == "production" ? 1 : 0
-  name   = "yield-${var.environment}-lb"
+# VPC
+resource "digitalocean_vpc" "main" {
+  name   = "yield-prod-vpc"
   region = var.region
+}
 
-  forwarding_rule {
-    entry_port     = 443
-    entry_protocol = "https"
-    target_port    = 8000
-    target_protocol = "http"
-    certificate_name = var.cert_name
+# Production Droplet (API + Workers co-located)
+resource "digitalocean_droplet" "prod" {
+  name     = "yield-prod"
+  size     = "s-4vcpu-8gb"
+  image    = "docker-20-04"
+  region   = var.region
+  vpc_uuid = digitalocean_vpc.main.id
+  ssh_keys = var.ssh_keys
+
+  tags = ["yield", "prod"]
+
+  user_data = file("${path.module}/cloud-init.yaml")
+}
+
+# Managed Postgres
+resource "digitalocean_database_cluster" "postgres" {
+  name       = "yield-prod-db"
+  engine     = "pg"
+  version    = "15"
+  size       = "db-s-1vcpu-1gb"
+  region     = var.region
+  node_count = 1
+
+  private_network_uuid = digitalocean_vpc.main.id
+}
+
+# Spaces Bucket for PDFs
+resource "digitalocean_spaces_bucket" "pdfs" {
+  name   = "yield-prod-pdfs"
+  region = var.region
+  acl    = "private"
+}
+
+# DNS Record
+resource "digitalocean_record" "app" {
+  domain = var.domain
+  type   = "A"
+  name   = "app"
+  value  = digitalocean_droplet.prod.ipv4_address
+  ttl    = 300
+}
+
+# Firewall
+resource "digitalocean_firewall" "prod" {
+  name        = "yield-prod-fw"
+  droplet_ids = [digitalocean_droplet.prod.id]
+
+  inbound_rule {
+    protocol         = "tcp"
+    port_range       = "22"
+    source_addresses = var.ssh_allowed_ips
   }
 
-  healthcheck {
-    port     = 8000
-    protocol = "http"
-    path     = "/health"
+  inbound_rule {
+    protocol         = "tcp"
+    port_range       = "80"
+    source_addresses = ["0.0.0.0/0", "::/0"]
   }
 
-  droplet_ids = digitalocean_droplet.api[*].id
+  inbound_rule {
+    protocol         = "tcp"
+    port_range       = "443"
+    source_addresses = ["0.0.0.0/0", "::/0"]
+  }
+
+  outbound_rule {
+    protocol              = "tcp"
+    port_range            = "1-65535"
+    destination_addresses = ["0.0.0.0/0", "::/0"]
+  }
+
+  outbound_rule {
+    protocol              = "udp"
+    port_range            = "1-65535"
+    destination_addresses = ["0.0.0.0/0", "::/0"]
+  }
 }
 ```
 
-### Environment Variables
+### Variables
 
 ```hcl
-# environments/dev.tfvars
-environment = "development"
-region      = "nyc3"
+# variables.tf
+variable "do_token" {
+  description = "DigitalOcean API token"
+  type        = string
+  sensitive   = true
+}
 
-api_count       = 1
-api_droplet_size = "s-2vcpu-4gb"
+variable "region" {
+  description = "DigitalOcean region"
+  type        = string
+  default     = "nyc3"
+}
 
-worker_count       = 0  # Co-located with API in dev
-worker_droplet_size = "s-2vcpu-4gb"
+variable "domain" {
+  description = "Domain name (must be added to DO)"
+  type        = string
+}
 
-db_size = "db-s-1vcpu-1gb"
+variable "ssh_keys" {
+  description = "SSH key fingerprints"
+  type        = list(string)
+}
 
-# environments/prod.tfvars
-environment = "production"
-region      = "nyc3"
-
-api_count       = 2
-api_droplet_size = "s-2vcpu-4gb"
-
-worker_count       = 2
-worker_droplet_size = "s-2vcpu-4gb"
-
-db_size = "db-s-2vcpu-4gb"
+variable "ssh_allowed_ips" {
+  description = "IPs allowed to SSH"
+  type        = list(string)
+  default     = ["0.0.0.0/0"]  # Restrict in production
+}
 ```
+
+### Outputs
+
+```hcl
+# outputs.tf
+output "droplet_ip" {
+  value = digitalocean_droplet.prod.ipv4_address
+}
+
+output "database_uri" {
+  value     = digitalocean_database_cluster.postgres.uri
+  sensitive = true
+}
+
+output "database_host" {
+  value = digitalocean_database_cluster.postgres.private_host
+}
+
+output "spaces_bucket" {
+  value = digitalocean_spaces_bucket.pdfs.name
+}
+```
+
+### Estimated Monthly Cost
+
+| Resource | Size | Cost |
+|----------|------|------|
+| Droplet | s-4vcpu-8gb | ~$48/mo |
+| Managed Postgres | db-s-1vcpu-1gb | ~$15/mo |
+| Spaces | 250GB included | ~$5/mo |
+| **Total** | | **~$68/mo** |
 
 ---
 

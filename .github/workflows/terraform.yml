@@ -1,0 +1,96 @@
+name: Terraform
+
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: 'Terraform action'
+        required: true
+        default: 'plan'
+        type: choice
+        options:
+          - plan
+          - apply
+          - destroy
+
+env:
+  TF_VAR_do_token: ${{ secrets.DO_TOKEN }}
+  TF_VAR_spaces_access_key_id: ${{ secrets.SPACES_ACCESS_KEY_ID }}
+  TF_VAR_spaces_secret_access_key: ${{ secrets.SPACES_SECRET_ACCESS_KEY }}
+  TF_VAR_cloudflare_api_token: ${{ secrets.CF_API_TOKEN }}
+  TF_VAR_cloudflare_zone_id: ${{ secrets.CF_ZONE_ID }}
+  TF_VAR_ssh_public_key: ${{ secrets.SSH_PUBLIC_KEY }}
+  TF_VAR_domain: ${{ vars.DOMAIN }}
+  TF_VAR_subdomain: ${{ vars.SUBDOMAIN || 'app' }}
+  TF_VAR_environment: "prod"
+  AWS_ACCESS_KEY_ID: ${{ secrets.SPACES_ACCESS_KEY_ID }}
+  AWS_SECRET_ACCESS_KEY: ${{ secrets.SPACES_SECRET_ACCESS_KEY }}
+
+jobs:
+  terraform:
+    name: Terraform ${{ github.event.inputs.action }}
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: infra/terraform
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+        with:
+          terraform_version: 1.6.0
+
+      - name: Terraform Init
+        run: |
+          terraform init \
+            -backend-config="bucket=${{ vars.TERRAFORM_STATE_BUCKET }}" \
+            -backend-config="key=yield-innovations/prod/terraform.tfstate" \
+            -backend-config="access_key=${{ secrets.SPACES_ACCESS_KEY_ID }}" \
+            -backend-config="secret_key=${{ secrets.SPACES_SECRET_ACCESS_KEY }}"
+
+      - name: Terraform Format Check
+        run: terraform fmt -check
+        continue-on-error: true
+
+      - name: Terraform Validate
+        run: terraform validate
+
+      - name: Terraform Plan
+        if: github.event.inputs.action == 'plan' || github.event.inputs.action == 'apply'
+        run: terraform plan -out=tfplan
+
+      - name: Terraform Apply
+        if: github.event.inputs.action == 'apply'
+        run: terraform apply -auto-approve tfplan
+
+      - name: Terraform Destroy
+        if: github.event.inputs.action == 'destroy'
+        run: terraform destroy -auto-approve
+
+      - name: Get Outputs
+        if: github.event.inputs.action == 'apply'
+        id: outputs
+        run: |
+          echo "droplet_ip=$(terraform output -raw droplet_ip)" >> $GITHUB_OUTPUT
+          echo "app_url=$(terraform output -raw app_url)" >> $GITHUB_OUTPUT
+          echo "database_host=$(terraform output -raw database_host)" >> $GITHUB_OUTPUT
+          echo "spaces_bucket=$(terraform output -raw spaces_bucket)" >> $GITHUB_OUTPUT
+
+      - name: Summary
+        if: github.event.inputs.action == 'apply'
+        run: |
+          echo "## Terraform Apply Complete" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "| Resource | Value |" >> $GITHUB_STEP_SUMMARY
+          echo "|----------|-------|" >> $GITHUB_STEP_SUMMARY
+          echo "| Droplet IP | \`${{ steps.outputs.outputs.droplet_ip }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| App URL | ${{ steps.outputs.outputs.app_url }} |" >> $GITHUB_STEP_SUMMARY
+          echo "| Database Host | \`${{ steps.outputs.outputs.database_host }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "| Spaces Bucket | \`${{ steps.outputs.outputs.spaces_bucket }}\` |" >> $GITHUB_STEP_SUMMARY
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "### Next Steps" >> $GITHUB_STEP_SUMMARY
+          echo "1. Add \`DROPLET_IP\` secret with value: \`${{ steps.outputs.outputs.droplet_ip }}\`" >> $GITHUB_STEP_SUMMARY
+          echo "2. Run the Deploy workflow to deploy the application" >> $GITHUB_STEP_SUMMARY

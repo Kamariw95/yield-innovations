@@ -51,7 +51,7 @@ class PDFGenerator:
 
     def _get_logo_base64(self) -> str:
         if self._logo_base64 is None:
-            logo_path = settings.assets_dir / "essential-logo.png"
+            logo_path = settings.assets_dir / "yield-innovations-logo.png"
             if logo_path.exists():
                 with open(logo_path, "rb") as f:
                     self._logo_base64 = base64.b64encode(f.read()).decode()

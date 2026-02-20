@@ -394,6 +394,12 @@ async def main():
             "title": "Project Schedule - Yield Innovations",
             "body_class": "",
         },
+        {
+            "input": "yield-innovations-project-schedule-v2.md",
+            "output": "Yield-Innovations-Project-Schedule-v2.pdf",
+            "title": "Project Schedule (Revised) - Yield Innovations",
+            "body_class": "",
+        },
     ]
 
     async with async_playwright() as p:

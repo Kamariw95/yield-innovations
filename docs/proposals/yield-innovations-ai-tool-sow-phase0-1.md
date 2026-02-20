@@ -12,6 +12,8 @@
 
 **Estimated Completion Date:** May 2026
 
+---
+
 ## 1. Essential as IT Solution Partner
 
 Essential specializes in solving complex business problems through AI-enabled software solutions. With experience serving small to mid-size businesses across various industries, we deliver practical, iterative solutions that grow with your business.
@@ -57,13 +59,17 @@ We build an AI-powered recommendation system that enables consultants to indepen
 | **Recommendation Engine** | Core AI logic that matches farmer inputs to appropriate products based on TAPS methodology |
 | **PDF Generator** | Professional recommendation documents matching Yield Innovations branding |
 
-#### Available Add-Ons (Future Phases)
+**Phase 1 delivers a fully functional recommendation system.** Upon completion, consultants can answer questionnaire questions, provide soil test data, and receive product recommendations with a branded PDF—ready for use with customers from day one. No additional phases are required for the system to work.
+
+#### Optional Add-Ons (Future Enhancements)
+
+The following phases are **optional enhancements** that extend the system's capabilities. The Phase 1 system works independently without them.
 
 | Deliverable | Phase |
 |-------------|-------|
-| **Launch Preparation** | Phase 2 — Training materials, consultant onboarding, go-live support |
-| **Quoting & Replit Integration** | Phase 3 — Export and audit Replit app, migrate quoting logic, unified recommendation-to-quote flow |
-| **Production Hardening** | Phase 4 — Performance optimization, security review, load testing |
+| **Advanced Capabilities** | Phase 2 — Enhanced analytics, usage reporting, additional automation features |
+| **Launch Preparation** | Phase 3 — Training materials, video walkthroughs, consultant onboarding, go-live support |
+| **Quoting & Replit Integration** | Phase 4 — Export and audit Replit app, migrate quoting logic, unified recommendation-to-quote flow |
 | **Advanced Soil Test Processing** | Phase 5 — AI-powered PDF/image parsing, multi-format support, automated soil summaries |
 | **ERP Integration** | Phase 6 — AgVend API integration, order flow automation |
 | **Audio-to-Recommendation** | Phase 7 — Record farmer conversations, AI transcription, hands-free operation |
@@ -148,12 +154,14 @@ Custom AI recommendation systems range from $75,000-$150,000 at mid-tier agencie
 | **Phase 1:** Recommendation Engine | PWA, questionnaire, decision tree, talking points, PDF | $15,000 |
 | **Total** | | **$25,000** |
 
-### Add-On Phases (Available Upon Completion of Phase 1)
+### Optional Add-On Phases
+
+The following phases are **optional enhancements** available after Phase 1 is complete. They extend the system's capabilities but are not required for a working recommendation system.
 
 | Phase | Description | Investment |
 |-------|-------------|------------|
-| **Phase 2:** Production Hardening | Performance, security, load testing, model refinement | $10,000 |
-| **Phase 3:** Launch Preparation | Training materials, onboarding, documentation | $10,000 |
+| **Phase 2:** Advanced Capabilities | Enhanced analytics, usage reporting, additional automation | $10,000 |
+| **Phase 3:** Launch Preparation | Training materials, video walkthroughs, onboarding, go-live support | $10,000 |
 | **Phase 4:** Quoting & Replit Integration | Export and audit Replit app, migrate quoting, authentication, unified app | $15,000 |
 | **Phase 5:** Advanced Soil Test Processing | AI-powered parsing, multi-format support, automated summaries | $12,000 |
 | **Phase 6:** ERP Integration | AgVend API, order flow automation | $10,000 |

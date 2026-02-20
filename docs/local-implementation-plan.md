@@ -131,3 +131,85 @@ This should:
 4. Run the recommendation pipeline
 5. Print the recommended products with rates and timing
 6. Download the branded PDF to `generated/test-recommendation.pdf`
+
+---
+
+## Phase 11: Competitor-Aware Recommendations (Future)
+
+**Goal:** Shift from "recommend from scratch" to "upgrade what they have" — capturing the 85% of Ryan's process.
+
+### 11.1 Questionnaire Enhancement
+
+Add conditional "what are you using?" questions after each capability question:
+
+```
+Current flow:
+  "Do you sidedress?" → Yes/No
+
+New flow:
+  "Do you sidedress?" → Yes
+    → "What do you use for sidedress?"
+      → [Thio-Sul] [ATS] [Just UAN] [Other: ___]
+```
+
+Schema additions:
+- `current_in_furrow_product: str | None`
+- `current_2x2_product: str | None`
+- `current_sidedress_additive: str | None`
+- `current_hopper_treatment: str | None`
+- `current_foliar_products: str | None`
+
+### 11.2 Competitor Products Data
+
+New table/data structure:
+
+```
+competitor_products
+├── id
+├── name ("Thio-Sul", "10-34-0")
+├── slot ("sidedress", "2x2", "in-furrow")
+├── aliases ["ATS", "Ammonium Thiosulfate"]
+├── yi_replacement_slug ("nkrease", "kickstart")
+└── comparison_points ["Adds HumiBond", "Includes NanoBond Ka"]
+```
+
+Initial seed data from product guide:
+- Thio-Sul → NKreaSe (sidedress)
+- ATS → SideMate (sidedress)
+- 10-34-0 → Kickstart Plus (2x2)
+- Talc/Graphite → HopperStart (hopper)
+- Dry AMS → WaterSoft 1Q (tank mix)
+
+### 11.3 Scorer Enhancement
+
+Add upgrade-based scoring:
+
+```python
+# If they use a product we directly replace, big boost
+if current_sidedress == "thio_sul" and slug == "nkrease":
+    score += 30  # Direct upgrade path
+
+# Generate comparison talking point
+if competitor_match:
+    talking_points.append(f"Replaces your {competitor.name}, adds {competitor.comparison_points}")
+```
+
+### 11.4 Admin Portal (v2)
+
+- CRUD for competitor products
+- Map competitors to YI replacements
+- Manage comparison talking points
+- No code changes needed to add new competitors
+
+---
+
+## Dependency Update
+
+```
+Phase 10 (testing)
+  └── Phase 11 (competitor-aware)
+        ├── 11.1 Questionnaire changes
+        ├── 11.2 Competitor data model
+        ├── 11.3 Scorer enhancement
+        └── 11.4 Admin portal (v2)
+```

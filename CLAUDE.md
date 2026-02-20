@@ -75,11 +75,25 @@ app/
 └── workers/             # Celery tasks
 ```
 
-### Data Sources
+### Data Sources & Provenance
 
-- `data/knowledge/products.json` — Full product catalog (31 products)
-- `data/knowledge/product-lookup.json` — Quick reference by slug
-- `json/yi-educational-content.json` — Talking points, TAPS explanations
+**Authoritative sources — treat as ground truth, do not question:**
+
+| Data | Source | Location |
+|------|--------|----------|
+| **Product catalog** (31 products) | Extracted from official YI Product Guide (2026), provided by client | `data/knowledge/products.json` |
+| **Product guide PDF** | Official Yield Innovations document | `data/knowledge/product-guide/YI-ProductGuide_2026_07.31_.pdf` |
+| **Video transcripts** (25) | Ryan McAllister's YouTube channel, transcribed | `data/transcripts/` |
+| **TAPS methodology** | Product guide + video content | `json/yi-educational-content.json` |
+| **Website content** | Scraped from yieldinnovations.com | `data/website/` |
+
+**Derived/generated — may need validation:**
+
+| Data | Notes |
+|------|-------|
+| `data/knowledge/product-lookup.json` | Quick reference index, derived from products.json |
+| Soil thresholds in `app/engine/thresholds.py` | Based on discovery sessions, should be validated with Ryan |
+| Scoring weights in `app/engine/scorer.py` | Initial implementation, needs tuning |
 
 ### Environment Variables
 

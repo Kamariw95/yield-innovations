@@ -1,0 +1,743 @@
+{
+  "taps": {
+    "overview": "The Agronomic Profit System is a systems approach to yield and profitability. TAPS marries agronomic knowledge with products, developed \"on-purpose\", for a purpose.",
+    "steps": [
+      {
+        "step": 1,
+        "title": "Critical Level Dry Fertilizer Application",
+        "content": ""
+      },
+      {
+        "step": 2,
+        "title": "Spoon Feeding Nutrition",
+        "content": ""
+      },
+      {
+        "step": 3,
+        "title": "Root Rot Protection",
+        "content": "Protect your roots from rotting. LEARN MORE\nAddressing root rot with Ethos Elite.\u00a0 LEARN MORE\nReduce root rot infections.\u00a0 LEARN MORE\nProtect your roots from rotting all season long. Why is this important?\nRoot rots from Phytophora, Fusarium, Rhizoctonia and Pythium are yield robbers every year. Although disease pressure varies, it is common to see 10-30% of corn roots and 5-20% of soybean roots rotted and not functioning by the time crops enter the reproductive stages of growth.\nEven modest damage of 10-20% (which is very common) can lead to substantial yield losses.\nROOT ROT - THE \"OVERLOOKED/HIDDEN\" YIELD ROBBER WHY IS THIS OVERLOOKED?\nTo identify root rot, roots must be dug and evaluated. This is not a very common practice. By the time this is seen, the damage is done.\nEthos Elite LFR protects roots from Pythium Species\nAddressing root rots begins with an assumption that you are using quality seed with \"built-in\" genetic resistance and the best fungicide seed treatments. By itself, this is not enough to impact root health season long. After that, there are two critical components that proactively address these hidden yield robbers:\nHIGH PLANT POTASSIUM LEVELS\nUSING ETHOS ELITE\u2122 IN-FURROW, an FMC Product\nWHAT IS IT?\nEthos Elite combines Ethos Biofungicide and Capture LFR into an in-furrow product so critical to yield that we consider it Foundational to The Agronomic Profit System.\nWHY USE IT?\nReduction of root rot! Along with building good plant potassium levels, Ethos Eli"
+      },
+      {
+        "step": 4,
+        "title": "Crown Health & Disease Prevention",
+        "content": ""
+      },
+      {
+        "step": 5,
+        "title": "Late Season Fungicide Applications",
+        "content": "To maximize yield and profitability, we need to allow today's elite genetics to reach their maximum potential. It rarely comes in contact with it!\u00a0\nWhy is kernel flex so important in corn? LEARN MORE\nHow does using fungicides late in the season impact kernel depth?\u00a0 LEARN MORE\nWhat are the correct application growth stages that would protect the most critical periods of grain fill?\u00a0 LEARN MORE\nFoliar fungicides with the most active ingredients and consistent performance.\u00a0 LEARN MORE\nWhy is kernel flex so important in corn?\u00a0\n~1/3 of YIELD POTENTIAL is residing in the kernel's ability to flex depth!\u00a0\nExample: 16 rows around x 35 kernels long x 32,000 plants with an average kernel depth leading to 90,000 kernels in a bushel = 199.1 Bu./A.\u00a0\n16 rows around x 35 kernels long x 32,000 plants with an average kernel depth leading to 60,000 kernels in a bushel= 298.7 bu./A.\nHow does using fungicides late in the season impact kernel depth?\nPreventing late season diseases maximizes the photosynthetic rate of the corn plant which directly impacts the plant's ability to drive starch (depth/weight) into the developing grain. That same concept holds true for soybeans and wheat.\nWhat are the correct application growth stages that would protect the most critical periods of grain fill?\nCORN\nThe brown silk stage (R3) occurs 18-20 days after silking, when there are yellow kernels with milky white fluid. The very best fungicides can protect close to 30 days which would help us near the end of RS a"
+      },
+      {
+        "step": 6,
+        "title": "Nanotechnology for Maximum Performance",
+        "content": ""
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "DECOMP\u2122",
+      "slug": "decomp",
+      "category": "specialty",
+      "crops": [
+        "all"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "12.8 oz/A"
+      ],
+      "analysis": "",
+      "what": "A uniquely formulated residue decomposition product that has been developed specifically to accelerate the breakdown of residue. It contains highly available food sources for soil microbes and a \"sticker\" to help the spray solution remain on the crop residue.",
+      "why": "Why use DECOMP? Because that's what it does ...\nBeneficial micro algae included!\nA full spectrum source of soil microbe food, consisting of fulvic acid and seaweed extract.\nBiochemically and nutritionally richer L-form amino acids with consistency of",
+      "how": "FALL: Apply in a foliar spray with or without fall herbicide burndown products at 12.8 oz./A.\nSPRING: Apply in a foliar spray with or without spring burndown products\nat 12.8 oz./A.",
+      "derived_from": "Full spectrum Micro Algae providing L-form amino acids, Bacillus consortium including Lichenformis, coagulans, subtilis, pumilis, megaterium, amlyoliquefaciens"
+    },
+    {
+      "name": "A LeafBond Drift Mitigation Agent",
+      "slug": "driftlock",
+      "category": "adjuvant",
+      "crops": [
+        "all"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [],
+      "analysis": "",
+      "what": "DriftLock 2Q\u00ae is a drift control, deposition aid and foliar retention adjuvant.",
+      "why": "When additional drift control is needed in ground applications, without additional surfactant load, Driftlock 2Q provides an easy-to-use solution with a low use rate.",
+      "how": "MOST COMMON APPLICATIONS:\nPost applied herbicides when environmental conditions are sub-optimal.\nRATE:\n2 qt./100 gallons of water (0.5% v/v)\nAVAILABLE IN:\n2.5 Gallon Jugs",
+      "derived_from": ""
+    },
+    {
+      "name": "ELEVATE\u2122 COMPLETE",
+      "slug": "elevate-complete",
+      "category": "foliar",
+      "crops": [
+        "corn",
+        "soybeans",
+        "cotton"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1 gal/A",
+        "12-16 oz/A"
+      ],
+      "analysis": "5-1-6-1.5S-.025B-.05Cu-.25Mn-.25Zn",
+      "what": "Elevate\u2122 + SugarKick\u00ae + NanoBond\u2122 4Z\nDID YOU KNOW?\nAt post herbicide time, we know there is a lot to mix just to kill weeds. Elevate Complete just took a little mixing off your plate!",
+      "why": "Convenience through less mixing\nMany growers have been mixing on farm, Elevate plus NanoBond 42 plus SugarKick for the ultimate in stress mitigation. The Elevate Complete formulation eliminates all of that mixing in one \"ready to blend with water\" formulation.\n3 Key components for the ULTIMATE in STRESS MITIGATION!\nRevive is included which reduces the stress hormone, ethylene.\nSugarKick is included which provides powerful bioactive compounds found in Ecklonia Maxima (seaweed kelp extract) that helps mitigate crop stress\nFulvic Acid acts as a natural biostimulant, reducing the effects of abiotic stresses\n3 Key components that DRIVE NUTRIENTS into the plant\nNanoBond 4z, loads the included nutrients onto nanoparticles to maximize delivery of nutrients across the cell membrane and into the plant through endocytosis\nFulvic Acid, helps keep the included micronutrients soluble and more easily absorbed by the plant leaves\nPotassium Acetate, has the fastest foliar absorption of all K carriers and helps drive tank mix partners into the plant",
+      "how": "Apply as a foliar spray at 1 gal./A., with or without herbicides and fungicides, in the vegetative growth stages of all crops.\nWait 7 days after each cutting and apply 1 gal./A. with or without 12-16 oz./A. of NanoBond B",
+      "derived_from": "Urea, Phosphoric Acid, Potassium Hydroxide, Potassium Acetate, Sodium Borate, Copper EDTA, Manganese EDTA, Zinc EDTA, Potassium Thiosulfate, Boric Acid, Cobalt Sulfate, Sodium Molybdate (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z, Revive and SugarKick (Ecklonia Maxima & Sugar))"
+    },
+    {
+      "name": "ELEVATE\u2122",
+      "slug": "elevate",
+      "category": "foliar",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat",
+        "alfalfa",
+        "cotton"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "12-16 oz/A",
+        "1 qt/A"
+      ],
+      "analysis": "4-2-12-3S-.5Zn-.5Mn-.05B-.1 Cu",
+      "what": "A low use rate foliar product for all crops that provides superior stress mitigation and plant nutrition with highly available ingredients\nPotassium Acetate technology, orthophosphate, balanced micronutrients and 3% Sulfur\nFulvic Acid\nRevive\u2122, an ethylene reduction product is included\nBio-stimulant",
+      "why": "To alleviate yield robbing stress and restore hormonal balance\nAbiotic stresses (too hot/too cold/too dry/too wet) decrease positive growth hormones in the plant while increasing the stress hormone ethylene. Elevate contains Revive and a biostimulant, which reduces ethylene and restores proper hormonal balance\n100% available plant nutrition\nAs soils dry out, availability of many nutrients decrease. Elevate provides a nutritional \"stop gap\" while waiting on needed rain\nEfficient delivery of tank mix partners\nFulvic Acid and Potassium Acetate serve to drive more nutrition through the leaf stomata and then translocate it efficiently throughout the plant\nExcellent source of Sulfur\nThe addition of Sulfur to Elevate aids in helping turn crops around during anaerobic (saturated) soil conditions",
+      "how": "Apply as a foliar spray at 1 qt./A., with or without herbicides and fungicides, in the Vegetative growth stages. Wait 7 days after cutting and apply 1 qt./A. after each cutting. 12-16 oz./A. of NanoBond B may be tank mixed due to Alfalfa's high B demand.",
+      "derived_from": "Urea, phosphoric acid, potassium hydroxide, potassium acetate, sodium borate, copper EDTA, manganese EDTA, Zinc EDTA, potassium thiosulfate, boric acid, cobalt sulfate and sodium molybdate"
+    },
+    {
+      "name": "ENERGIZ\u2122 BOLT",
+      "slug": "energiz-bolt",
+      "category": "in-furrow-starter",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "in-furrow",
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "3-5 Gal/A"
+      ],
+      "analysis": "8-19-3-1S-.2Zn",
+      "what": "This \"go anywhere\" in-furrow row starter incorporates the ingredients that are needed on the majority of acres.\nA balanced ortho/poly blend of phosphate\nLow salt N-P-K formulation\nZinc & Sulfur\nFulvic Acid + Seaweed Extract\nDID YOU KNOW?\nSeaweed Kelp Extract is a food source for soil microbes, providing stress mitigation on the tough clay acres in your fields.",
+      "why": "Energiz Bolt\u2122 was created for the grower who feels like their fields have too much variability to place a starter product or the yield potential does not quite justify a VITALIZ Brand Product.\nThe balanced ortho/poly blend of phosphate provides BOTH 100% available P as well as time-released P for availability later on.\nFulvic Acid is recognized by the plant and helps to penetrate and translocate the nutrients in Bolt\u2122 throughout the plant\nFulvic Acid also stimulates biological activity on the tougher acres and helps to make more Phosphorus available by sequestering cations, making this a great addition for fields higher in Magnesium.\nThe Seaweed extract in Bolt provides an available food source for soil biology, speeding up residue decomposition and the subsequent nutrient release needed by the young corn seedling. It also provides tremendous stress mitigation properties.\nEnergiz Bolt provides a tremendous value for the dollar spent!",
+      "how": "In-Furrow ONLY at 3-5 Gal./A.",
+      "derived_from": "Ammonium Polyphosphate, Ammonium Thiosulfate, Urea, Phosphoric Acid, Potassium Hydroxide, Zinc EDTA (CONTAINS BENEFICIAL SUBSTANCES: Fu/vie Acid and Seaweed Extract)"
+    },
+    {
+      "name": "ENERGIZ SPARK\u00ae",
+      "slug": "energiz-spark",
+      "category": "in-furrow-starter",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "in-furrow",
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "3-5 Gal/A",
+        "1 pt/A",
+        "4 oz/A"
+      ],
+      "analysis": "8-19-3-1 S-.2Zn",
+      "what": "Spark is a cost effective in-furrow YieldStarter solution for plant nutrition that provides the essentials for early season crop growth and vigor.\nA balanced ortho/poly blend of phosphate\nSulfur and Zinc are included in the blend",
+      "why": "Energiz Spark\u00ae can be a very cost effective source of plant nutrition to get your corn off to a uniform start\nEnergiz Spark\u00ae can also serve as the carrier for other in-furrow options that have been proven to increase plant stands, yields, and return on investment (i.e.: Ethos Elite, SugarKick, HumiBond, NanoBond 4Z, NanoBond Ka among others)",
+      "how": "In-Furrow ONLY at 3-5 Gal./A.\nEnergiz Spark\u00ae comes ready to use or spike it with any of the ingredients listed above to customize your own Energiz Spark.\nIDEAS FOR THE CUSTOMIZATION KING:\nNanoBond KA:\nAdd 4oz./A. on low testing K fields or simply to begin building plant K levels\nNanoBond 4Z:\nAdd 4oz./A. to increase Energiz Spark plant uptake efficiency\nHumiBond:\nAdd 1pt./A. on sandy soils or tough clays for maximum benefits",
+      "derived_from": "Ammonium Polyphosphate, Ammonium Thiosulfate, Urea, Phosphoric Acid, Potassium Hydroxide, Zinc EDTA"
+    },
+    {
+      "name": "GRAINFILLER\u00ae",
+      "slug": "grainfiller",
+      "category": "foliar",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "2 qt/A"
+      ],
+      "analysis": "",
+      "what": "A uniquely designed foliar nutritional product combining two forms of nitrogen including slow-release nitrogen, potassium, Boron, Manganese, and NanoBond 4Z.",
+      "why": "If you are seeing Nitrogen deficiency during grain fill.\nAt the very end of the season in all crops, corn, soybeans and wheat, Nitrogen is being remobilized from plant parts to the developing grain. At that time, if Nitrogen is lacking for any reason, the addition of readily available N can help to \"fill\" the developing grain.\nTo pack more weight into each grain and/or enhance seed size. Boron is critical during reproduction\nIt is essential for maintaining sugar and starch balance\nNecessary for grain formation\nManganese is responsible for chlorophyll formation\nAids in late season plant health\nMaximizes photosynthesis\nBetter enables the last push for additional grain fill\nNanoBond\u2122 Nanoliquid Technology delivers the N-K-B-Mn in GrainFiller through the process of endocytosis, instead of diffusion.\nThrough endocytosis, one nanoparticle can deliver countless nutrient ions, whereas in the typical process of diffusion, each nutrient ion must pass individually through the cell membrane.\nMore efficient delivery system\nEnables a reduction in rates",
+      "how": "Foliar apply at 2 qt./A. in corn, soybean and wheat\nCorn: 2 qts./A. from R3-R5, with or without a fungicide\nSoybeans: 2 qts./A. from R4-R5, with or without a fungicide\nWheat: 2 qts./A. from Feekes 10.1-10.5.3 (from when all Heads are out to when flowering is complete)\nNITROGEN DEFICIENCY: Mainly in Corn and Wheat, if Nitrogen deficiency symptoms occur at any other growth stages and application of UAN is not practical, GrainFiller can also be used to supplement at those times.",
+      "derived_from": "Urea, Urea-Triazone, Potassium Carbonate, EDTA Manganese, Boric Acid (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)"
+    },
+    {
+      "name": "HEADFILLER\u2122",
+      "slug": "headfiller",
+      "category": "foliar",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [],
+      "analysis": "2-1-16-45S-.025B-.05Cu-.25Mn-.25Zn",
+      "what": "A uniquely designed foliar nutritional product utilizing potassium acetate technology, nitrogen, Fulvic Acid, phosphorus plus sulfur, and a micronutrient pack loaded onto the NanoBond\u2122 nanoparticle.",
+      "why": "Excellent source of Sulfur\nHeadFiller provides an efficient and diverse delivery system for Sulfur making it a great part of an overall S management strategy.\nDrive tank mix partners into the plant for faster absorption of active ingredients\nBoth the high rate of potassium acetate, Fulvic Acid and NanoBond 42, nano particle technology in HeadFiller helps drive fungicide tank mix partners into the plant for higher ROI.\nFulvic Acid & Micronutrients\nFulvic Acid aids in micronutrient efficiency\nA diverse mix of micros needed by wheat: Sulfur, Zinc, Manganese, Copper and Boron\nPotassium Acetate\n40% faster absorption than all other K carriers!\nAids in disease resistance for a healthier flag leaf and higher yields!",
+      "how": "Foliar apply to Wheat at 2 qts./A. from Feekes 9-10.5.3 (from Flag Leaf to when flowering is complete)",
+      "derived_from": "Urea, Phosphoric Acid, Potassium Acetate, Potassium Hydroxide, Boric Acid, Copper EDTA, Manganese EDTA, Zinc EDTA, Potassium Thiosulfate (Contains Beneficial Substances: NanoBond 4Z and Fu/vie Acid)"
+    },
+    {
+      "name": "HUMIBOND\u2122",
+      "slug": "humibond",
+      "category": "specialty",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "in-furrow",
+        "2x2",
+        "sidedress",
+        "foliar",
+        "y-drop",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1 pt/A",
+        "1 qt/A"
+      ],
+      "analysis": "0-0-0",
+      "what": "NanoBond\u2122 4Z + Humika\u2122",
+      "why": "Humika TM is the most soluble humic acid available!\nMost humic acids are extracted with an alkaline extraction that only takes 2-3 hours. Humika TM utilizes Cold Molecular Extraction which requires 30 days to manufacture.\nThis process ensures the natural amino acids and sugars remain intact and the solubility of Humika to be second to none!\nBoth components of HumiBond are YIELD & ROI DRIVEN!\nSince 2002, the average yield increases of Humika\u2122 across all tests are incredible!\nCORN + 7.38 bu./A \u2022 SOYBEANS+ 7.06 bu./A. \u2022 WHEAT+ 8.04 bu./A.\nBeck's has now stamped PFR Proven\u2122 on the same nanoparticles included in NanoBond 4Z!\n3 year multi-location corn data shows a $17.54/A. ROI when this same nanotechnology was incorporated in UAN in a 2x2x2.\nHumiBond\u2122 both HOLDS and DELIVERS nutrients into the plant, unlike any combination on the market!\nHumika\u2122 has a CEC (cation exchange capacity) of 306!!! Humika\u2122 will hold nutrients in place until the crop needs them.\nProblem-free blending and exceptional compatibility!",
+      "how": "CORN:\n2x2/2x2x2/Sidedress/Y-drop: \u00bd ounce/gallon of UAN\nFoliar: 1 pt./A. in the vegetative stages\nSOYBEANS:\nIn-furrow at 1 qt./A.\nFoliar: 1 pt./A. in the vegetative stages\nWHEAT:\n\u00bd ounce/gallon of UAN in topdress applications\nFoliar: 1 pt./A. with foliar fertilizer and/or fungicide applications",
+      "derived_from": "(CONTAINS BENEFICIAL SUBSTANCES: Humika and NanoBond 4Z)"
+    },
+    {
+      "name": "JUMPSTART\u2122 SB",
+      "slug": "jumpstart-sb",
+      "category": "in-furrow-starter",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "in-furrow",
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "12.8 oz/A"
+      ],
+      "analysis": "0-0-0",
+      "what": "JumpStart SB\u2122 is an in-furrow product specifically designed to enhance early season soybean growth. It contains an amino acid derived polymer, biostimulants and organic acid extracts with auxin like properties. It does not contain traditional fertilizer but stimulates soil biology to mine fertility on your behalf.",
+      "why": "Consistent Yield Increases\nIn third party replicated trials across the Midwest, Jumpstart SB increased yield an average of 4.3 Bu./A., with a Least Significant Difference (LSD) of 2.3. This means that yields over 2.3 Bu./A. are statistically significant and are likely repeatable.\nTo positively influence the rhizosphere!\nPlant root exudates are fluids emitted through the roots of plants. These secretions influence the rhizosphere around the roots to inhibit harmful microbes and promote the growth of beneficial microbes and the growth of the plant. Jumpstart SB directly impacts the soil rhizosphere!\nIncludes both Organic Acids and Amino Acids\nPlants are able to modify their surroundings by root exudation into the rhizosphere of a large range of compounds that alter soil physical and chemical properties and mediate the interactions between plants and rhizospheric microorganisms (Nihorimbere et al., 2011; Huang et al., 2014). Two classes of root exudates are organic acids and amino acids, both of which are in Jumpstart SB.\nRoot exudates improve soil moisture and nutrient bioavailability and plant growth by altering rhizosphere physical, chemical or biological properties. Root secretion activities enable plants to adapt to and gradually change the soil environment in which roots are exposed (Sasse et al., 2018; Sharma et al., 2016).\nAmino Acid Derived Polymer is also a food source!\nThis naturally derived technology complexes nutrients already found in your soil, making them availa",
+      "how": "Add 12.8 oz./A. of Jumpstart SB to water as a carrier and apply in-furrow. One gallon of Jumpstart SB conveniently treats 10 acres.",
+      "derived_from": "Amino Acids, amino acid metabolites, low molecular weight organic acids"
+    },
+    {
+      "name": "KERNELFILLER\u2122 COMPLETE",
+      "slug": "kernelfiller-complete",
+      "category": "foliar",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1 gal/A"
+      ],
+      "analysis": "2-0-0-.88S-.068-.75Mn-.75Zn",
+      "what": "KernelFiller\u2122 + SugarKick\u00ae + NanoBond\u2122 4Z\nDID YOU KNOW?\nKernelFiller Complete just saved you TIME! Add your fungicide and water and GO SPRAY! KernelFiller Complete = More TIME with less mixing.",
+      "why": "Convenience through less mixing\nMany growers have been mixing on farm, KernelFiller plus NanoBond 42 plus SugarKick to provide late season crop nutrition while maximizing plant uptake and enhancing stress mitigation. The KernelFiller Complete formulation eliminates all of that mixing in one \"ready to blend with water\" formulation.\nMaximize kernel depth\nIn TAPS (The Agronomic Profit System\u2122), for corn, KernelFiller Complete is the final step in maximizing kernel depth.\nAfter V14, corn still needs 58% of the S, 46% of the Mn, 55% of the Zn, and 38% of the B\nSugarKick is included\nThe full 1 qt./A. rate of SugarKick is included in KernelFiller Complete to mitigate any late season stress that would attempt to limit maximizing grain fill\nNanoBond 4z is included\nIncluded to efficiently drive all the ingredients of KernelFiller into the plant through the process of endocytosis",
+      "how": "Apply as a foliar spray at 1 gal./A., with or without fungicides, from V14-R3.",
+      "derived_from": "Urea, Boric Acid, Manganese Sulfate and Zinc Sulfate (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z and SugarKick (Ecklonia Maxima & Sugar))"
+    },
+    {
+      "name": "KERNELFILLER\u2122",
+      "slug": "kernelfiller",
+      "category": "foliar",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1 qt/A"
+      ],
+      "analysis": "8-0-0-3S-.25B-3Mn-3Zn",
+      "what": "A low use rate foliar nutritional product designed to meet the nutritional needs of corn between V14 and R3 (brown silk).",
+      "why": "Late season nutrient demand is high and often overlooked\nNutrients needed after V14:\n58% of the Sulfur\n46% of the Manganese\n55% of the Zinc\n8% of the Boron\nKernelFiller supplies all 4 of those ingredients including 8% Nitrogen\nThe perfect tank mix partner for VT fungicide applications or R3 fungicides targeting Tar Spot\nMixes easily with fungicides\n3% SULFUR!\nA timely part of an overall spoon feeding approach to Sulfur management",
+      "how": "Apply as a foliar spray at 1 qt./A., with or without fungicides, from V14-R3.",
+      "derived_from": "Urea, Boric acid, Manganese Sulfate and Zinc Sulfate"
+    },
+    {
+      "name": "KICKSTART\u2122 PLUS",
+      "slug": "kickstart",
+      "category": "starter",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "application_type": [
+        "in-furrow",
+        "2x2",
+        "sidedress",
+        "y-drop",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1-3 gal/A",
+        "1-5 gal/A"
+      ],
+      "analysis": "3-12-12-12S",
+      "what": "A UAN additive that can be used beside the row, sidedress or Y-Drop applications.",
+      "why": "Phosphorus - More available (P) phosphorus than 10-34-0\nKickstart Plus contains 20% more orthophosphate (the readily available form) than 10-34-0\nPotassium - Corn plants from emergence through V4, require 11 % of their total Potassium (K)\nKickstart Plus contains potassium to help build early season disease resistance while helping to meet the early season K requirement\nSulfur - Corn plants from emergence through V4, require 10% of their total Sulfur (S)\nKickstart Plus contains Sulfur. Sulfur + Nitrogen + Potassium produces proteins essential for crop growth\nNanoBond 4Z - Enables better uptake of nutrients and improved yields",
+      "how": "Kickstart Plus may be applied in a 2x2/2x2x2 in UAN at 1-5 gal./A. and at Sidedress through both middle of the row applications and Y-Drops in UAN at 1-3 gal./ A.\n2X2/2x2x2: 1-5 gal./A.\nSIDEDRESS/Y-Drop: 1-3 gal./A.",
+      "derived_from": "Phosphoric Acid, Ammonium Polyphosphate, Potassium Hydroxide, Ammonia, Potassium Thiosulfate, Ammonium Thiosulfate (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)"
+    },
+    {
+      "name": "A LeafBond NIS",
+      "slug": "leaflock",
+      "category": "adjuvant",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [],
+      "analysis": "",
+      "what": "Leaflock\u2122 10 is a premium 90% non-ionic surfactant (NIS) and can be used with a broad range of pesticides where a NIS is recommended.",
+      "why": "Leaflock 10 improves the effectiveness of herbicides, insecticides and fungicides by helping to \"LOCK\" the spray on leaf surfaces, providing more uniform distribution and better wetting of the plant surface.",
+      "how": "MOST COMMON APPLICATIONS:\nPost applied herbicide mixes in corn, soybeans and wheat.\nRATE:\n1 qt/100 gallons of water (0.25% v/v)\nAVAILABLE IN:\n2.5 Gallon Jugs + 265 Gallon Totes",
+      "derived_from": ""
+    },
+    {
+      "name": "Nanotech additive for better uptake",
+      "slug": "nanobond-4z",
+      "category": "nanotech-additive",
+      "crops": [
+        "soybeans"
+      ],
+      "application_type": [
+        "sidedress",
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "4-6 oz/A",
+        "2 oz/A"
+      ],
+      "analysis": "",
+      "what": "NanoBond\u2122 4Z is a low use rate nano particle to be added directly into liquid fertilizers, herbicides, fungicides and insecticides.",
+      "why": "NanoBond 4Z enables better uptake of active ingredients. This leads to enhanced control, faster visible results and improved yields.",
+      "how": "RATE:\n4-6 oz./A. If you have 2 or 3 products in a tank mix that you wish to improve the performance of, add 2 oz./A. of NanoBond 4Z directly into each of the 2-3 products .",
+      "derived_from": ""
+    },
+    {
+      "name": "NANOBOND\u2122 B",
+      "slug": "nanobond-b",
+      "category": "nanotech-additive",
+      "crops": [
+        "corn",
+        "soybeans"
+      ],
+      "application_type": [
+        "sidedress",
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "12 oz/A",
+        "1 pt/A",
+        "8 oz/A"
+      ],
+      "analysis": "",
+      "what": "Liquid Boron plus NanoBond\u2122 4Z come together to create unparalleled efficiency in plant uptake and crop response and the convenience of the two products formulated together as one!",
+      "why": "B is vital to plant systems that \"directly\" relate to YIELD!\nIn Corn, B is critical for the pollination process, specifically silk elongation. It plays a vital role in grain fill and tip kernel retention.\nIn Soybeans, B is critical for flower and pod retention. We typically abort up to 65% of a soybean plant's flowers in a given year. Retaining even a small percentage of those through increased B plant levels can have an enormous benefit to yield.\nNanoBond 4Z is included in the formulation!\nNanotechnology opens the pathway of endocytosis for B to get into the plant. Endocytosis is a mechanism cells use to rapidly absorb many \"B loaded\" nanoparticles all at once. Without NanoBond, the plant cells would have to take up B through diffusion or ion transport, one molecule at a time.",
+      "how": "CORN: Apply at Sidedress through middle of the row applications at a rate of 1-2 qts./A. Can be foliar applied with or without fungicide at V5 or from VT-R3 at a rate of 1 pt./ A.\nSOYBEANS: To maximize flower retention, apply with Elevate at a rate of 8 oz.-12 oz./A . PodFiller may also be spiked with NanoB at a rate of 8 oz./A. to maximize pod retention. If applying as a stand-alone product with or without herbicides in the vegetative stages of growth, apply at a rate of 1 pt./A.",
+      "derived_from": "Boric Acid\n(CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)"
+    },
+    {
+      "name": "NANOBOND\u2122 KA",
+      "slug": "nanobond-ka",
+      "category": "nanotech-additive",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat",
+        "alfalfa"
+      ],
+      "application_type": [
+        "in-furrow",
+        "2x2",
+        "sidedress",
+        "foliar",
+        "y-drop",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "16-32 oz/A",
+        "4 oz/A"
+      ],
+      "analysis": "0-0-25",
+      "what": "NanoBond\u2122 4Z + Potassium Acetate (KA)",
+      "why": "TAPS - STEP 3! To build PLANT Potassium levels as a part of your personal TAPS plan\nGood potassium levels within the plant improves the uptake of ALL nutrients\nPotassium residing in the soil is too dependent on soil moisture for availability\n0-0-60 requires the soil to be 85% saturated with moisture\nPotassium Acetate only requires 23% soil moisture to remain soluble\nPotassium Acetate's (KA) solubility allows for effective applications in drier soil moisture conditions\nTo improve drought tolerance and disease resistance\nPotassium regulates the process of respiration by controlling the opening and closing of the plant stomates/guard cells. Plants deficient in potassium are more prone to water loss in the heat of the day\nPotassium deficient plants are more susceptible to root rots.1\nThe most effective delivery system on the market!\nPotassium Acetate (Ka) is the most efficient form of potassium at getting into the plants. Couple that with NanoBond and you have the new \"5 tool product\" that can be used in versatile ways to help create your personalized TAPS program!\nMORE YIELD!\nIn 2022 & 2023, Precision Planting tested potassium acetate loaded onto a nanoparticle. They applied it to corn at VS and realized a 6.4 bu./A. increase!\nIn 2022, Beck's tested this on soybeans at R3 and saw a 3.1 Bu./A. soybean increase in IN! In 2023, Beck's realized a 1.8 Bu./A. increase to soybeans at R3 in the Delta!\nNanoBond Ka has over 4x's more potassium acetate than what was tested by both Precisio",
+      "how": "NanoBond Ka - The \"5 TOOL PRODUCT\" for Corn, Soybeans, Wheat and Alfalfa\n1. Foliar applications - apply by itself at 16 oz./ A. or add it to other Yield Innovation's foliar products to increase the\nK load at a rate of 8 oz./ A.\n2. In-furrow - can be added to YieldStarters at a rate of 4 oz./A. to increase the K load where needed\n3. 2x2/2x2x2- can be added to UAN solutions at a rate of 16-32 oz./A., depending on your personalized TAPS program\n4. Sidedress - can be added to UAN solutions at a rate of 16-32 oz./A., depending on your personalized TAPS program\n5. Y-Drop - can be added to UAN solutions at a rate of 16-32 oz./A., depending on your personalized TAPS program",
+      "derived_from": "Potassium Acetate\n(CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)"
+    },
+    {
+      "name": "NANOBOND\u2122 MN",
+      "slug": "nanobond-mn",
+      "category": "nanotech-additive",
+      "crops": [
+        "corn",
+        "soybeans"
+      ],
+      "application_type": [
+        "2x2",
+        "sidedress",
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [],
+      "analysis": "",
+      "what": "We have taken the best micronutrient chelation process, EDTA, and coupled that with the new revolutionary nanoparticle technology found in NanoBond\u2122 4Z, to create a liquid Manganese with unparalleled efficiency in plant uptake and crop response!",
+      "why": "Necessary crop nutrient in key plant systems\nImproves photosynthesis & respiration - Adequate Mn plant levels maximizes photosynthesis, including the plant's ability to recover from daytime stressors through respiration at night.\nImproves herbicide metabolism - Herbicides are necessary for high crop yields. However, plants do have to metabolize those chemistries. This needs to happen as quickly and efficiently as possible so the plant can get back to maximizing its growth rate. Mn deficient plants have a reduced ability to metabolize herbicides quickly.\nEnzyme activation - Many plant growth processes are activated with Mn as a key part of that process.\nFields high in pH\nSoil pH's greater than 7.0 induce Mn deficiency\nNanoBond 4Z is included in the formulation!\nNanotechnology opens the pathway of endocytosis for Mn to get into the plant. Endocytosis is a mechanism cells use to rapidly absorb many \"Mn loaded\" nanoparticles all at once. Without NanoBond, the plant cells would have to take up Mn through diffusion or ion transport, one molecule at a time.",
+      "how": "CORN: Apply foliar at 1-2 pts./A. or banded in a 2x2/2x2x2 at 1-2 pts./A.\nSOYBEANS: Apply foliar at 1-2 pts./A. Use the higher rate for high pH induced deficiencies.",
+      "derived_from": "Manganese EDTA\n(CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)"
+    },
+    {
+      "name": "NANOBOND\u2122 ZN",
+      "slug": "nanobond-zn",
+      "category": "nanotech-additive",
+      "crops": [
+        "corn",
+        "soybeans"
+      ],
+      "application_type": [
+        "2x2",
+        "sidedress",
+        "foliar",
+        "y-drop",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1 qt/A"
+      ],
+      "analysis": "",
+      "what": "Liquid EDTA Zinc plus NanoBond\u2122 4Z come together to create unparalleled efficiency in plant uptake and crop response and the convenience of the two products formulated together as one! Simply adding NanoBond 4Z into EDTA Zn will not create the same degree of enhanced plant uptake like formulating the two components together can. EDTA is designed to protect Zn's identity. We must first load Zn onto nanoparticles and then EDTA protect it. That is exactly what we have done with Nano Zn!\nDID YOU KNOW?\nMOST DEFICIENT MICRONUTRIENT TESTED:\nIn 2023, 51.8% of all soil tests sent to A & L Great Lakes Laboratories in the Great Lakes Region tested LOW in Zn. When separating the data, all soil tests sent from IN showed 56.1 % LOW, while OH came in at 64.9% testing LOW in Zn! This was the most deficient among all micronutrients tested!",
+      "why": "Zn is vital to plant systems that \"directly\" relate to YIELD!\nThroughout the lives of both corn and soybeans, Zn is a critical nutrient that activates enzyme reactions in the plants. It also stimulates root and shoot growth throughout the season and is vital for the all-important chlorophyll production.\nNanoBond 4Z is included in the formulation!\nNanotechnology opens the pathway of endocytosis for Zn to get into the plant. Endocytosis is a mechanism cells use to rapidly absorb many \"Zn loaded\" nanoparticles all at once. Without NanoBond, the plant cells would have to take up Zn through diffusion or ion transport, one molecule at a time.",
+      "how": "Apply in a 2x2/2x2x2 application at a rate of 1-2 pts./A. Can be applied at sidedress timing through a Y-Drop at 1-2 qts./A. Can be foliar applied with or without fungicide from pre-tassel to R3 at a rate of 1 qt./A.",
+      "derived_from": "Zinc EDTA\n(CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z)"
+    },
+    {
+      "name": "NANO PHLOW",
+      "slug": "nanophlow",
+      "category": "adjuvant",
+      "crops": [
+        "all"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [],
+      "analysis": "",
+      "what": "NANO pHLOW\u2122 combines several advanced technologies that work together to optimize spray performance and nutrient uptake. Spectra technology lowers spray solution pH while visually indicating the change through color, tying up calcium, magnesium, and iron found in hard water. LeafLink\u2122 enhances nutrient absorption by adhering to the leaf surface and mimicking the plant\u2019s cuticular matrix, improving transcellular movement of inputs. pHirstAid\u2122 delivers a bio-stimulant package with fulvic acid, kelp extract, plant hydrolysates, and carbohydrates to increase stress tolerance and boost beneficial microbial activity. Finally, NanoRain\u2122 infuses the spray solution with ultra-stable air molecules under 200 nanometers, enhancing droplet buoyancy, surface coverage, and oxygenation for more uniform deposition and improved plant interaction.",
+      "why": "Most hard water has a pH of 6.5-8.5 and is loaded with calcium and magnesium. Most tank mixed pesticides and crop inputs are most effective at a pH of 4-6.",
+      "how": "Spectra technology changes the color of the water as the pH changes. Each pint of NANO pHLOW drops water pH by roughly 2 points.\nDIRECTIONS FOR USE:\n1-2 pints per 100 gallons.\nAVAILABLE IN:\n2.5 Gallon Jugs + 265 Gallon Totes",
+      "derived_from": "Proprietary blend of low molecular weight acids and proprietary surfactants"
+    },
+    {
+      "name": "TESTIMONIALS",
+      "slug": "nkrease",
+      "category": "sidedress",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "application_type": [
+        "2x2",
+        "sidedress",
+        "y-drop",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1-6 gal/A",
+        "4 gal/A",
+        "2 gal/A"
+      ],
+      "analysis": "7-0-6-17S",
+      "what": "Sulfur + HumiBond + NanoBond Ka",
+      "why": "HUMIKA + NANO (HumiBond) ADDS YIELD!\nWe removed the humic & fulvic acid in last year's formulation and replaced it with the new combination product HumiBond, Humika plus NanoBond 4z\nAs a sidedress additive, Humika is Beck's PFR Proven. The 3 year PFR data set provides an 82% Win Rate and a +3.5 bu./A. yield increase, simply for Humika\nPrecision Planting's 2 year data set when adding nanoliquid technology to UAN is +6.6 bu./A.\nThe nanotechnology used in NKreaSe is now Beck's PFR Proven! With a 91 % ROI win rate and a 3 year data set of adding +4 bu./A. to a 2x2x2, the data keeps stacking up for nanotechnology found in NanoBond 42!\nCONVENIENCE + AGRONOMICS WITH N-K-S\nFor those using Thio-Sul (ATS) in a 2x2 or sidedress application now, this is your total Thio-sul replacement product plus the convenience of potassium acetate included in the blend.\nBy V4, the corn plant needs more than Nitrogen and Sulfur. NKreaSe is the perfect addition to your 2x2 and sidedress UAN applications!\nBy V4 \u00bb 11 % of the Potassium, 10% of the Sulfur I By V13 \u00bb 48% of the Potassium, 32% of the Sulfur\nNITROGEN STABILIZATION\nHumika, a component of HumiBond, has a CEC of 306! This provides a very high cation exchange capacity allowing stabilization properties to occur for both Ammonium nitrogen (NH4+ and Potassium K+)\nThe Nanobond 42 component improves nitrogen use efficiency by reducing leaching and maximizing N uptake",
+      "how": "NKreaSe may be applied in 2x2/2x2x2 in UAN at 1-6 gal./A. and at sidedress applications through both middle of the row and Y-Drops in UAN at 1-6 gal./ A.\n2X2/2x2x2: 1-6 gal./A.\nSIDEDRESS/Y-Drop: 1-6 gal./A.\nWHEAT: NKreaSe may be applied in topdressed or streamer bar UAN. The most common rate is 2 gal./A. in each nitrogen pass. If applying all nitrogen in one application, the most common rate is 4 gal./A.",
+      "derived_from": "Ammonium Thiosulfate, Potassium Thiosulfate, Potassium Acetate (CONTAINS BENEFICIAL SUBSTANCES: HumiBond (Humic/Fulvic Acids plus trace minerals, NanoBond 4Z)"
+    },
+    {
+      "name": "PODFILLER\u2122 COMPLETE",
+      "slug": "podfiller-complete",
+      "category": "foliar",
+      "crops": [
+        "corn",
+        "soybeans",
+        "cotton"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1 gal/A"
+      ],
+      "analysis": "1.07-0-9.78-3.79S-.1 B-.1 Mn-.19Zn",
+      "what": "PodFiller\u2122 + SugarKick\u00ae + NanoBond\u2122 4Z\nDID YOU KNOW?\nWith the Complete family of foliar products, you now have more space on your tender trailer! Less mixing, more convenience, more space ... PodFiller Complete.",
+      "why": "Convenience through less mixing\nMany growers have been mixing PodFiller and SugarKick to provide late season crop nutrition while enhancing stress mitigation. PodFiller already had NanoBond 4Z in it last year, but now ... The PodFiller Complete formulation eliminates the mixing of SugarKick into one \"ready to blend with water\" formulation, providing tote saving space on your trailer. You don't need that SugarKick tote now!\nSoybean Nutrient Requirement is high during reproduction\nFrom V8-R3, a soybean needs a significant amount of nutrients included in PodFiller\n44% of the K\n38% of the S\n52% of the B\n36% of the Mn\n35% of the Zn\nAll of these nutrients are included in PodFiller!\nReduced risk of dry weather stress during grain fill\nSugarKick\u00ae included in this Complete formulation, contains powerful bioactive compounds that work to minimize the effects of stress during grain fill",
+      "how": "Apply as a foliar spray at 1 gal./A. from V8-R3 to align with nutrient demand. Apply with or without fungicide and/or insecticide",
+      "derived_from": "Potassium Acetate, Potassium Thiosulfate, Potassium Hydroxide, Manganese EDTA, Disodium Octoborate Tetrahydrate, Zinc EDTA, Urea Triazone (CONTAINS BENEFICIAL SUBSTANCES: NanoBond 4Z, SugarKick (Ecklonia Maxima & Sugar))"
+    },
+    {
+      "name": "PODFILLER\u2122",
+      "slug": "podfiller",
+      "category": "foliar",
+      "crops": [
+        "corn",
+        "soybeans",
+        "cotton"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "2 qt/A"
+      ],
+      "analysis": "2-0-20-7 .5S-.2B-.2Mn-.2Zn",
+      "what": "A cutting-edge soybean foliar product to be used with or without fungicides during the reproductive stages of growth.",
+      "why": "Soybean Nutrient Requirement is high during reproduction\nFrom V8-R3, a soybean needs a significant amount of nutrients included in PodFiller\n44% of the K\n38% of the S\n52% of the B\n36% of the Mn\n35% of the Zn\nAll of these nutrients are included in PodFiller!\nNanoBond 4Z is proven to add yield with foliar fertilizer\nThe addition of the same nanotechnology included in NanoBond 4z, to a foliar fertilizer application, is now Beck's PFR Proven! Beck's multi-location three year data set indicated a $10.11 / A. ROI for the addition of nano to a foliar fertilizer\nPotassium Acetate drives tank mix partners into the plant\nPotassium Acetate has the fastest foliar absorption, 40% faster than all other K carriers. It is known to drive tank mix partners into the plant for maximum efficacy\nSulfur stimulates nodules\nThe incredible load of nearly 8% S stimulates nitrogen fixing nodules to promote late season N fixation for larger soybean size",
+      "how": "Apply as a foliar spray at 2 qt./A. from V8-R3 to align with nutrient demand.\nApply with or without fungicide and/or insecticide.",
+      "derived_from": "Potassium acetate, Potassium Thie-Sulfate, Potassium Hydroxide, Manganese EDTA, Disodium Octoborate Tetrahydrate, Zinc EDTA, Urea Triazone Contains Beneficial Substances: NanoBond 4Z"
+    },
+    {
+      "name": "REVIVE\u2122",
+      "slug": "revive",
+      "category": "specialty",
+      "crops": [
+        "corn",
+        "soybeans",
+        "wheat"
+      ],
+      "application_type": [
+        "in-furrow",
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "8-16 oz/A",
+        "4 oz/A"
+      ],
+      "analysis": "3-0-1-1Co-1 Mo",
+      "what": "An ethylene reduction product that fends off abiotic stresses that can affect future yield potential, while improving nutrient uptake.\nDID YOU KNOW?\nRevive is one of the key stress mitigation components in both Elevate and Elevate Complete.",
+      "why": "Re-establishes hormonal balance\nWhen plant stress occurs, ethylene (stress hormone) levels rise in the plant, decreasing positive growth hormones. Revive brings your plants back to hormonal balance by decreasing ethylene.\nAbiotic stress (i.e.: cold, heat, excessive rain, drought)\nFacilitates recovery from injury\nAbiotically stressed or injured plants will recover quicker after an application of Revive\nPhysical damage (i.e.: Hail, Frost, mechanical injury)\nFacilitates Nitrogen uptake\nBoth Molybdenum and Cobalt help make field applied nitrogen plant available by helping the root system fix N",
+      "how": "CORN/SOYBEANS:\nIN-FURROW: Proactively manage future stress while facilitating critical nutrient uptake during germination with an in-furrow application at 4 oz./A. in both Corn and Soybeans\nCORN/SOYBEANS/WHEAT:\nFOLIAR: Foliar apply to all crops experiencing stress or injury at 8-16 oz./A.",
+      "derived_from": "urea, potassium hydroxide, sodium molybdate, cobalt EAHP"
+    },
+    {
+      "name": "SIDEAGVANTAGE\u2122 MAX",
+      "slug": "sideagvantagemax",
+      "category": "sidedress",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "application_type": [
+        "2x2",
+        "sidedress",
+        "y-drop",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1-3 gal/A",
+        "1-2 gal/A"
+      ],
+      "analysis": "0-0-16-5S",
+      "what": "Humika + K + S",
+      "why": "Potassium in the most readily available form\nPotassium acetate (Ka) requires only 23.3% soil humidity (moisture) to remain soluble, ready for plant uptake. By comparison, Potassium Chloride (0-0-60) requires 85% soil moisture to solubilize and be plant available.\nHow often during the growing season is the soil 85% wet? Farm on purpose by providing the crop a readily available form of potassium.\nHumika plus Sulfur, the efficiency combo!\nMany tough Midwestern clays have high base saturation % 's of Magnesium (Mg). Mg buffers, or \"ties up\" potassium. The humic in Humika will effectively \"tie up\" the excess Mg in many of our soils and allow the potassium to enter the plant.\nHumika stabilizes N. It reduces N loss in sands.\nImproved soil structure and pore space in the band of application\nFulvic acid is known to energize soil bioactivity which results in increased Nitrogen (N) utilization and mineralization of Phosphorus (P)\nSulfur (S) maximizes N efficiency.",
+      "how": "SideAgVantage Max may be applied in a 2x2/2x2x2 in UAN at 1-2 gal./A. and at Sidedress through both middle of the row applications and Y-Drops in UAN at 1-3 gal./A.\nCORN 2X2/2x2x2: 1-2 gal./A.\nCORN SIDEDRESS/Y-Drop: 1-3 gal./A.\nWHEAT: SideAgVantage Max may be applied in topdressed or streamer bar UAN at 1-2 gal./A. with each Nitrogen application\nIS THIS PRODUCT RIGHT FOR ME?\nIf you need additional Sulfur (S) in your system, consider the addition of NKreaSe. SideAgVantage Max is for those needing a heavier K focus and/or those getting S from other sources",
+      "derived_from": "Potassium Thiosulfate and Potassium Acetate (CONTAINS BENEFICIAL SUBSTANCES: Humika (Humic/Fulvic Acids plus trace minerals, NanoBond 4Z))"
+    },
+    {
+      "name": "SIDEMATE\u00ae",
+      "slug": "sidemate",
+      "category": "sidedress",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "application_type": [
+        "2x2",
+        "sidedress",
+        "y-drop",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1-4 gal/A"
+      ],
+      "analysis": "11-0-0-24S",
+      "what": "A high Sulfur load UAN additive that can be used beside the row, sidedress, Y-Drop or topdress applications. SideMate is designed to take the place of Ammonium Thiosulfate (ATS) with several distinct advantages!",
+      "why": "It contains Sulfur in the form of Ammonium Thiosulfate\nSulfur maximizes nitrogen use efficiency.\nIt contains NanoBond\u2122, Nanoliquid technology, proven to increase ROI in UAN\nAt Beck's Practical Farm Research in 2022, the addition of Nanoliquid\u2122 technology to UAN had a positive ROI of $9.05/A., while increasing yield 2.5 Bu./A.\nAt the Precision Technology Institute (PTI) in 2022, the addition of Nanoliquid\u2122 technology to UAN showed a positive ROI of $11.18/A., increasing yield 2.9 Bu./A.\nIt contains Fulvic Acid\nFulvic Acid is known to energize soil bioactivity which results in increased nutrient utilization, specifically improving the uptake and efficiency of Phosphorus",
+      "how": "SideMate\u00ae may be applied in 2x2/2x2x2 in UAN at 1-4 gal./A. and at Sidedress through both middle of the row applications and Y-Drops in UAN at 1-4 gal./ A.\n2X2/2x2x2: 1-4 gal./A.\nSIDEDRESS/Y-Drop: 1-4 gal./A.\nSideMate\u00ae may be applied in topdressed or streamer bar UAN at 1-4 gal./A. with each Nitrogen application\nTopDress: 1-4 gal./A. with each Nitrogen application",
+      "derived_from": "Ammonium Thiosulfate (CONTAINS BENEFICIAL SUBSTANCES: Fulvic Acid and NanoBond 4Z)"
+    },
+    {
+      "name": "A LeafBond Aerial Adjuvant System",
+      "slug": "targetlock",
+      "category": "adjuvant",
+      "crops": [
+        "all"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "4 oz/A"
+      ],
+      "analysis": "",
+      "what": "TargetLock 4Z\u00ae is a uniquely formulated low use rate adjuvant developed for both aerial and ground applications.",
+      "why": "TargetLock 4Z aids the applicator in getting more of your pesticide spray \"ON-TARGET \". It increases pesticide deposition and reduces drift potential with the built in DRA (Drift Reduction Agent).",
+      "how": "MOST COMMON APPLICATIONS:\nAerial fungicide applications with drone, airplanes, and helicopters.\nRATE:\n4 oz./A.\nAVAILABLE IN:\n2.5 Gallon Jugs + 265 Gallon Totes",
+      "derived_from": ""
+    },
+    {
+      "name": "HOW TO USE IT",
+      "slug": "triplebond",
+      "category": "adjuvant",
+      "crops": [
+        "all"
+      ],
+      "application_type": [
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [],
+      "analysis": "",
+      "what": "A \"Triple\" (three way) blend of water conditioning salts and nonionic surfactant formulated with a concentrated drift reduction/deposition agent.",
+      "why": "TripleBond 2Q\u00ae adds convenience by reducing the number of products added to your spray tank. It optimizes herbicide performance by preventing hard water mineral antagonism of spray mixtures, reducing production of small droplets that are susceptible to drift off-target, and improving deposition of droplets on the leaf surface.",
+      "how": "MOST COMMON APPLICATIONS?\nPost applied herbicide passes where drift control is important. Approved for use with Enlist herbicide mixes.\nRATE:\n2 qt/100 gallons of water (0.5%v/v)\nAVAILABLE IN:\n2.5 Gallon Jugs + 265 Gallon Totes",
+      "derived_from": ""
+    },
+    {
+      "name": "VITALIZ GOLD\u00ae",
+      "slug": "vitaliz-gold",
+      "category": "in-furrow-starter",
+      "crops": [
+        "corn"
+      ],
+      "application_type": [
+        "in-furrow",
+        "foliar",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "3-4 Gal/A"
+      ],
+      "analysis": "8-19-3-1S-.46Zn",
+      "what": "The premier in-furrow SOIL HEALTH STARTER that incorporates plant available nutrients with the latest technology for maximum uptake and soil health efficiency!\n8-19-3-1 S with an 80/20 blend of orthophosphate to polyphosphate\nPotassium Acetate\nNanoBond 4Z, Nanoliquid technology\nEDTA chelated Zinc\nNEW! Humika\nNEW! Seaweed Kelp Extract Biostimulant",
+      "why": "Vitaliz Gold incorporates many key ingredients proven to increase yield!\nNew for 2026, HumiBond! Containing Humika, the industry leading humic/fulvic acid with a long proven yield track record of over 7 bu./A. increases on corn\nNanoBond 4Z-AgriTech Consulting realized a 3.8 bu./A. increase in replicated research when adding nanotechnology to in-furrow fertilizer\nSeaweed Kelp Extract is used both as a food source for existing soil biology and is a powerful biostimulant, building the plant's tolerance to abiotic stresses\nPotassium Acetate is the most soluble (available) form of potassium\nHumika and NanoBond 4Z!\nHumika has a CEC of 306 and will hold a vast amount of nutrients:\n- Improves soil structure in the zone of application\n- Increases root and beneficial fungal growth\n- Accelerates soil microbiology\nNanoBond 4Z moves nutrients into the plant for maximum uptake efficiency",
+      "how": "In-Furrow ONLY at 3-4 Gal./A.",
+      "derived_from": "Phosphoric Acid, Urea, Potassium Acetate, Potassium Hydroxide, Ammonia, Ammonium Thiosulfate, Zinc EDTA (Contains Beneficial Substances: Humika, NanoBond 4Z, Seaweed Kelp Extract)"
+    },
+    {
+      "name": "VITALIZ\u2122 SILVER",
+      "slug": "vitaliz-silver",
+      "category": "in-furrow-starter",
+      "crops": [
+        "corn"
+      ],
+      "application_type": [
+        "in-furrow",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "3-4 Gal/A"
+      ],
+      "analysis": "8-19-3-1S-.46Zn",
+      "what": "The premier in-furrow row starter for your tougher acres, including some of the very best ingredients and latest technology to enhance crop uptake.\nPotassium Acetate Biostimulant and an 80/20 blend of orthophosphate to polyphosphate\nNanoBond Nanoliquid technology\nZinc & Sulfur\nFulvic Acid\nAdditional Biostimulants",
+      "why": "VITALIZ Silver increases yields due to the unique delivery system and proprietary mix of readily available ingredients!\nPotassium Acetate is the most soluble form of potassium\nNanobond 4Z increases yield and ROI\nFulvic Acid, Zinc and Sulfur are the trifecta for the tougher acre!\nFulvic Acid works as a catalyst to stimulate biological activity and sequesters cations to increase P availability\nSulfur improves soil structure and helps to meet the early season demand\nZinc - Critical for early and vigorous root growth as well as enzyme activation of over 300 enzymes vital to early growth and development. 4 gal./A. of Vitaliz Silver includes the equivalent of 1 qt./A. EDTA Zinc\nOrthophosphate - 80% of the P in Silver is 100% available immediately, while 20% of the P will come available over time, spoon feeding available ortho as it converts",
+      "how": "In-Furrow ONLY at 3-4 Gal./A.",
+      "derived_from": "Phosphoric Acid, Ammonium Polyphosphate, Potassium Hydroxide, Ammonia, Ammonium Thiosulfate, Potassium Acetate, Zinc EDTA (Fulvic Acid .1% and NanoBond 4Z)"
+    },
+    {
+      "name": "ZNB\u00ae",
+      "slug": "znb",
+      "category": "sidedress",
+      "crops": [
+        "corn",
+        "wheat"
+      ],
+      "application_type": [
+        "2x2",
+        "sidedress",
+        "y-drop",
+        "dry-blend"
+      ],
+      "application_rates": [
+        "1-2 qt/A",
+        "1-3 qt/A"
+      ],
+      "analysis": "",
+      "what": "A custom blend of both Zinc and Boron that provides the added convenience of one product instead of two.\nDID YOU KNOW?\nBoron is responsible for silk elongation and tip kernel retention. It is an integral component to successful pollination.\nLosing only 5 tip kernels on an ear that is 16 around equates to a 30 BU./A. YIELD LOSS! TAPS for corn builds plant B levels to capture some of those 30 bushels!!",
+      "why": "Both Zinc and Boron are needed throughout the season making spoon feeding the best approach to high yield management of these two critical nutrients.\nVE-V4: Only 7% of the Zinc is needed and 6% of the Boron.\nIronically, this is when the majority of Zinc has been applied in the past.\nV6-V13: 38% of the Zinc is needed and 56% of the Boron, making sidedress applications a more appropriate time for the application of ZnB.\nZinc is critical for starch and seed formation\nBoron is necessary during pollination in aiding in silk elongation and kernel retention",
+      "how": "ZnB was formulated to be mixed in UAN as a soil applied application. Because the zinc component is immobile in the soil, middle of the row sidedress applications are not recommended.\n2x2/2x2x2: 1-2 qt./A.\nY-Drop: 1-3 qt./A.",
+      "derived_from": "Boric Acid, Zinc EDTA"
+    }
+  ],
+  "categories": {
+    "in-furrow-starter": "Products applied in-furrow at planting time",
+    "sidedress": "Products applied as sidedress during growing season",
+    "starter": "Starter fertilizers and alternatives",
+    "foliar": "Foliar nutritional products applied to leaves",
+    "nanotech-additive": "Nanotechnology additives to enhance other products",
+    "adjuvant": "Tank mix adjuvants for spray applications",
+    "specialty": "Specialty products for specific needs"
+  }
+}

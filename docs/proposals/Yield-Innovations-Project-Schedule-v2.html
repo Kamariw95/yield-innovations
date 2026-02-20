@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Project Schedule (Revised) - Yield Innovations</title>
+    <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Source+Serif+4:wght@400;500;600&display=swap');
+
+:root {
+    --off-black: #3A2E47;
+    --calm-purple: #5E4B6B;
+    --neutral-purple: #7B6B8A;
+}
+
+@page {
+    margin: 0.75in 0.65in;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Source Serif 4', Georgia, serif;
+    font-size: 11pt;
+    line-height: 1.65;
+    color: var(--off-black);
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    background: white;
+}
+
+/* Top logo - centered above title */
+.top-logo {
+    text-align: center;
+    margin-bottom: 0.3in;
+}
+
+.top-logo img {
+    height: 28px;
+    opacity: 0.85;
+}
+
+h1 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 18pt;
+    font-weight: 800;
+    color: var(--off-black);
+    margin-top: 0.4in;
+    margin-bottom: 0.15in;
+    padding-bottom: 0.1in;
+    border-bottom: 3px solid var(--calm-purple);
+    letter-spacing: -0.3px;
+    page-break-after: avoid;
+}
+
+h2 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 13pt;
+    font-weight: 700;
+    color: var(--off-black);
+    margin-top: 0.25in;
+    margin-bottom: 0.1in;
+    page-break-after: avoid;
+}
+
+h3 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11pt;
+    font-weight: 600;
+    color: var(--off-black);
+    margin-top: 0.2in;
+    margin-bottom: 0.08in;
+    page-break-after: avoid;
+}
+
+h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10pt;
+    font-weight: 600;
+    color: var(--calm-purple);
+    margin-top: 0.15in;
+    margin-bottom: 0.06in;
+}
+
+p {
+    margin: 0 0 12px 0;
+}
+
+strong {
+    font-weight: 700;
+    color: var(--off-black);
+}
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0.15in 0 0.2in 0;
+    font-size: 10pt;
+    font-family: 'DM Sans', sans-serif;
+}
+
+th {
+    font-weight: 700;
+    text-align: left;
+    padding: 0.12in 0.15in;
+    border: none;
+    background-color: var(--off-black);
+    color: white;
+}
+
+th:first-child {
+    border-radius: 4px 0 0 0;
+}
+
+th:last-child {
+    border-radius: 0 4px 0 0;
+}
+
+td {
+    padding: 0.1in 0.15in;
+    border-bottom: 1px solid #e0e0e0;
+    vertical-align: top;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f8fa;
+}
+
+tr:last-child td {
+    border-bottom: 2px solid var(--off-black);
+}
+
+tr:last-child td:first-child {
+    border-radius: 0 0 0 4px;
+}
+
+tr:last-child td:last-child {
+    border-radius: 0 0 4px 0;
+}
+
+/* Lists */
+ul, ol {
+    margin: 8px 0;
+    padding-left: 24px;
+}
+
+li {
+    margin-bottom: 4px;
+}
+
+/* Code blocks */
+code {
+    font-family: 'SF Mono', Consolas, monospace;
+    font-size: 9pt;
+    background: #f5f5f5;
+    padding: 2px 6px;
+    border-radius: 3px;
+}
+
+pre {
+    background: var(--off-black);
+    color: #e0e0e0;
+    padding: 16px;
+    border-radius: 6px;
+    overflow-x: auto;
+    font-size: 8pt;
+    line-height: 1.4;
+    margin: 16px 0;
+}
+
+pre code {
+    background: none;
+    padding: 0;
+    color: inherit;
+}
+
+/* Blockquotes */
+blockquote {
+    border-left: 4px solid var(--calm-purple);
+    margin: 16px 0;
+    padding: 12px 20px;
+    background: rgba(94, 75, 107, 0.05);
+    font-style: italic;
+}
+
+blockquote p {
+    margin: 0;
+}
+
+/* Horizontal rules - subtle */
+hr {
+    border: none;
+    height: 1px;
+    background: #e0e0e0;
+    margin: 0.3in 0;
+}
+
+/* Signature lines */
+.signature-line {
+    border-bottom: 1px solid var(--off-black);
+    min-width: 3in;
+    display: inline-block;
+    margin-left: 0.1in;
+}
+
+/* Page breaks */
+.page-break {
+    page-break-after: always;
+}
+
+/* Footer - only shows on first page due to absolute positioning */
+.footer {
+    display: none;
+}
+
+/* Executive Summary specific */
+.exec-summary h1 {
+    text-align: center;
+    font-size: 24pt;
+    border-bottom: none;
+    margin-bottom: 0.1in;
+}
+
+.exec-summary h2:first-of-type {
+    text-align: center;
+    font-size: 12pt;
+    font-weight: 500;
+    border-bottom: none;
+    color: var(--calm-purple);
+    margin-top: 0;
+    margin-bottom: 0.3in;
+}
+
+/* Signature lines */
+.signature-line {
+    border-bottom: 1px solid var(--off-black);
+    min-width: 250px;
+    display: inline-block;
+}
+
+/* Checkboxes in lists */
+li input[type="checkbox"] {
+    margin-right: 8px;
+}
+
+/* Print optimizations */
+@media print {
+    pre {
+        white-space: pre-wrap;
+        word-wrap: break-word;
+    }
+
+    table {
+        page-break-inside: avoid;
+    }
+
+    h2, h3 {
+        page-break-after: avoid;
+    }
+}
+</style>
+</head>
+<body class="">
+    <div class="top-logo">
+        <img src="data:image/png;base64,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" alt="Essential">
+    </div>
+    <h1 id="project-schedule-revised">Project Schedule (Revised)</h1>
+<h2 id="yield-innovations-ai-recommendation-system-phases-0-1">Yield Innovations AI Recommendation System — Phases 0 &amp; 1</h2>
+<p><strong>Prepared for:</strong> Yield Innovations / Triag Products</p>
+<p><strong>Prepared by:</strong> Essential</p>
+<p><strong>Date:</strong> February 2026</p>
+<p><strong>Revision Note:</strong> Updated to reflect reduced scope (recommendation engine core complete), streamlined meeting cadence, and consultant testing sessions.</p>
+<hr />
+<h2 id="schedule-overview">Schedule Overview</h2>
+<table>
+<thead>
+<tr>
+<th>Phase</th>
+<th>Timeline</th>
+<th>Duration</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 0</strong></td>
+<td>Feb 9 – Mar 6</td>
+<td>4 weeks</td>
+<td>Foundations &amp; Discovery</td>
+</tr>
+<tr>
+<td><strong>Phase 1</strong></td>
+<td>Mar 9 – Apr 15</td>
+<td>6 weeks</td>
+<td>UI, Deployment &amp; Validation</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Total Duration:</strong> 10 weeks (reduced from 16 weeks)</p>
+<hr />
+<h2 id="key-dates">Key Dates</h2>
+<table>
+<thead>
+<tr>
+<th>Milestone</th>
+<th>Date</th>
+<th>Attendees</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Phase 0 Start</strong></td>
+<td>Monday, Feb 9, 2026</td>
+<td>Kamari (infrastructure setup)</td>
+</tr>
+<tr>
+<td><strong>Ryan Sessions Begin</strong></td>
+<td>Week of Feb 16, 2026</td>
+<td>Ryan, Kamari</td>
+</tr>
+<tr>
+<td><strong>Phase 0 Review</strong></td>
+<td>Friday, Mar 6, 2026</td>
+<td>Todd, Kamari</td>
+</tr>
+<tr>
+<td><strong>Consultant Testing Session 1</strong></td>
+<td>Week of Mar 16, 2026</td>
+<td>Consultant TBD, Kamari</td>
+</tr>
+<tr>
+<td><strong>Consultant Testing Session 2</strong></td>
+<td>Week of Mar 30, 2026</td>
+<td>Consultant TBD, Kamari</td>
+</tr>
+<tr>
+<td><strong>Consultant Testing Session 3</strong></td>
+<td>Week of Apr 6, 2026</td>
+<td>Consultant TBD, Kamari</td>
+</tr>
+<tr>
+<td><strong>Phase 1 Review</strong></td>
+<td>Wednesday, Apr 15, 2026</td>
+<td>Todd, Kamari</td>
+</tr>
+<tr>
+<td><strong>Go-Live</strong></td>
+<td>Week of Apr 20, 2026</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="recurring-meetings">Recurring Meetings</h2>
+<table>
+<thead>
+<tr>
+<th>Meeting</th>
+<th>Schedule</th>
+<th>Duration</th>
+<th>Attendees</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ryan Working Session</strong></td>
+<td>2x/week (last 2 weeks of Feb)</td>
+<td>45 min</td>
+<td>Ryan, Kamari</td>
+<td>Flowchart mapping, question flow, validation</td>
+</tr>
+<tr>
+<td><strong>Todd Check-in</strong></td>
+<td>Bi-weekly</td>
+<td>30 min</td>
+<td>Todd, Kamari</td>
+<td>Progress updates, business alignment</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Todd Check-in Dates:</strong> Wed Feb 18, Wed Mar 4, Wed Mar 18, Wed Apr 1</p>
+<hr />
+<h2 id="phase-0-foundations-discovery">Phase 0: Foundations &amp; Discovery</h2>
+<p><strong>Timeline:</strong> Feb 9 – Mar 6, 2026 (4 weeks)</p>
+<h3 id="objectives">Objectives</h3>
+<ul>
+<li>Deploy infrastructure to DigitalOcean</li>
+<li>Map Ryan's customer questioning flowchart</li>
+<li>Finalize recommendation engine rules</li>
+<li>Prepare for UI development</li>
+</ul>
+<h3 id="weekly-breakdown">Weekly Breakdown</h3>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Dates</th>
+<th>Focus</th>
+<th>Deliverables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Feb 9–13</td>
+<td><strong>Infrastructure Setup</strong></td>
+<td>DigitalOcean provisioned, API deployed to staging</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Feb 16–20</td>
+<td><strong>Ryan Sessions 1 &amp; 2</strong></td>
+<td>Current engine walkthrough, questioning flowchart mapped</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Feb 23–27</td>
+<td><strong>Ryan Sessions 3 &amp; 4</strong></td>
+<td>Product rules validated, edge cases captured</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Mar 2–6</td>
+<td><strong>Integration &amp; Review</strong></td>
+<td>End-to-end pipeline tested, Phase 0 review</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ryan-sessions-phase-0">Ryan Sessions (Phase 0)</h3>
+<p><em>Condensed into last 2 weeks of February (2 sessions per week)</em></p>
+<table>
+<thead>
+<tr>
+<th>Session</th>
+<th>Date</th>
+<th>Focus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Week of Feb 16</td>
+<td>Kickoff, walkthrough of current engine, identify gaps</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Week of Feb 16</td>
+<td>Customer questioning flowchart — what questions, what order, what triggers follow-ups</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Week of Feb 23</td>
+<td>Rule validation — review product rules, correct any misinterpretations</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Week of Feb 23</td>
+<td>Edge cases — unusual scenarios, exceptions, override logic</td>
+</tr>
+</tbody>
+</table>
+<h3 id="phase-0-deliverables">Phase 0 Deliverables</h3>
+<ul>
+<li>[ ] Infrastructure deployed (DigitalOcean, Postgres, monitoring)</li>
+<li>[ ] Customer questioning flowchart documented</li>
+<li>[ ] Product rules validated with Ryan</li>
+<li>[ ] API endpoints tested end-to-end</li>
+</ul>
+<hr />
+<h2 id="phase-1-ui-deployment-validation">Phase 1: UI, Deployment &amp; Validation</h2>
+<p><strong>Timeline:</strong> Mar 9 – Apr 15, 2026 (6 weeks)</p>
+<h3 id="objectives_1">Objectives</h3>
+<ul>
+<li>Build consultant-facing web application</li>
+<li>Deploy to production</li>
+<li>Validate with real consultant testing</li>
+<li>Prepare for go-live</li>
+</ul>
+<h3 id="weekly-breakdown_1">Weekly Breakdown</h3>
+<table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Dates</th>
+<th>Focus</th>
+<th>Deliverables</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Mar 9–13</td>
+<td><strong>UI Foundation</strong></td>
+<td>Mobile-first web app shell, basic questionnaire</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Mar 16–20</td>
+<td><strong>Consultant Testing 1</strong></td>
+<td>First testing session, initial feedback</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Mar 23–27</td>
+<td><strong>Refinement</strong></td>
+<td>UI adjustments, questionnaire flow improvements</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Mar 30 – Apr 3</td>
+<td><strong>Consultant Testing 2</strong></td>
+<td>Second testing session, deeper validation</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Apr 6–10</td>
+<td><strong>Consultant Testing 3</strong></td>
+<td>Final testing session, full flow validation</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Apr 13–15</td>
+<td><strong>Production Prep</strong></td>
+<td>Production deployment, Phase 1 review</td>
+</tr>
+</tbody>
+</table>
+<h3 id="consultant-testing-sessions">Consultant Testing Sessions</h3>
+<table>
+<thead>
+<tr>
+<th>Session</th>
+<th>Date</th>
+<th>Purpose</th>
+<th>Participants</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Testing 1</strong></td>
+<td>Week of Mar 16</td>
+<td>Early feedback on UI flow, questionnaire usability</td>
+<td>1 consultant + Kamari</td>
+</tr>
+<tr>
+<td><strong>Testing 2</strong></td>
+<td>Week of Mar 30</td>
+<td>Validate refinements, test full recommendation flow</td>
+<td>1 consultant + Kamari</td>
+</tr>
+<tr>
+<td><strong>Testing 3</strong></td>
+<td>Week of Apr 6</td>
+<td>Final validation, PDF review, edge cases</td>
+<td>1-2 consultants + Kamari</td>
+</tr>
+</tbody>
+</table>
+<p><em>Consultants to be identified by Ryan/Todd. Ideally mix of newer consultant (fresh eyes) and experienced consultant (knows edge cases).</em></p>
+<h3 id="phase-1-deliverables">Phase 1 Deliverables</h3>
+<ul>
+<li>[ ] Consultant web application (mobile-first)</li>
+<li>[ ] Questionnaire UI matching Ryan's flowchart</li>
+<li>[ ] Production deployment</li>
+<li>[ ] PDF generation verified</li>
+<li>[ ] Consultant testing completed (3 sessions)</li>
+</ul>
+<hr />
+<h2 id="whats-already-complete">What's Already Complete</h2>
+<p>The following work has been completed ahead of schedule, reducing Phase 0-1 duration:</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Status</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Recommendation engine</td>
+<td>✅ Complete</td>
+<td>Scorer, filters, thresholds working</td>
+</tr>
+<tr>
+<td>Product rules</td>
+<td>✅ Complete</td>
+<td>90+ rules extracted from transcripts</td>
+</tr>
+<tr>
+<td>Product catalog</td>
+<td>✅ Complete</td>
+<td>31 products loaded</td>
+</tr>
+<tr>
+<td>Competitor catalog</td>
+<td>✅ Complete</td>
+<td>Upgrade path detection working</td>
+</tr>
+<tr>
+<td>PDF generation</td>
+<td>✅ Complete</td>
+<td>WeasyPrint integration done</td>
+</tr>
+<tr>
+<td>API endpoints</td>
+<td>✅ Complete</td>
+<td>Sessions, recommendations, products</td>
+</tr>
+<tr>
+<td>Database schema</td>
+<td>✅ Complete</td>
+<td>Postgres models ready</td>
+</tr>
+</tbody>
+</table>
+<h3 id="remaining-work">Remaining Work</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Phase</th>
+<th>Effort</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DigitalOcean deployment</td>
+<td>Phase 0</td>
+<td>Infrastructure provisioning</td>
+</tr>
+<tr>
+<td>Ryan's questioning flowchart</td>
+<td>Phase 0</td>
+<td>Discovery sessions</td>
+</tr>
+<tr>
+<td>Rule validation with Ryan</td>
+<td>Phase 0</td>
+<td>Review sessions</td>
+</tr>
+<tr>
+<td>Consultant web UI</td>
+<td>Phase 1</td>
+<td>Frontend development</td>
+</tr>
+<tr>
+<td>Production deployment</td>
+<td>Phase 1</td>
+<td>DevOps</td>
+</tr>
+<tr>
+<td>Consultant testing</td>
+<td>Phase 1</td>
+<td>3 sessions</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="what-we-need-from-you">What We Need From You</h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Needed By</th>
+<th>From</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ryan availability (4 sessions)</td>
+<td>Feb 16, 2026</td>
+<td>Ryan</td>
+</tr>
+<tr>
+<td>Domain DNS (subdomain pointing to app)</td>
+<td>Before go-live</td>
+<td>Todd</td>
+</tr>
+<tr>
+<td>Consultant(s) for testing (1-2 people)</td>
+<td>Mar 9, 2026</td>
+<td>Ryan/Todd</td>
+</tr>
+<tr>
+<td>Final sign-off on flowchart</td>
+<td>Mar 6, 2026</td>
+<td>Ryan</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="risk-mitigation">Risk Mitigation</h2>
+<table>
+<thead>
+<tr>
+<th>Risk</th>
+<th>Mitigation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ryan availability</td>
+<td>Sessions condensed to 2 weeks; async review via recorded walkthroughs if needed</td>
+</tr>
+<tr>
+<td>Consultant testing scheduling</td>
+<td>Identify backup consultants; testing can be remote</td>
+</tr>
+<tr>
+<td>UI scope creep</td>
+<td>Fixed questionnaire flow from Ryan's flowchart; cosmetic changes only after Phase 1</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="contact">Contact</h2>
+<p><strong>Kamari Wright</strong><br />
+Essential<br />
+kamari@buildessential.tech</p>
+</body>
+</html>
